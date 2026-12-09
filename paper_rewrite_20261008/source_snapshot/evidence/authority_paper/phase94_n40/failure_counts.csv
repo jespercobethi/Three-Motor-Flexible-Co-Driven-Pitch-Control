@@ -1,0 +1,4 @@
+method,denominatorN,numeric,reportedNumeric,nonfiniteRequiredMetrics,optimization,current,voltage,speed,tracking,any,physical
+static_capacity_ladrc,40,0,0,0,0,0,0,0,0,0,0
+dynamic_capacity_ladrc,40,0,0,0,0,0,0,0,0,0,0
+observer_torque_pi_v1,40,0,0,0,0,0,0,0,0,0,0

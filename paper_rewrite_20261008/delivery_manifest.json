@@ -1,0 +1,29 @@
+{
+  "final_outputs": [
+    {
+      "path": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables\\三电机共同叶片变桨协调控制论文_20261009.md",
+      "bytes": 49745,
+      "sha256": "3adf0cfd7544cca79a4ff269b93ec4b13dd27780437d05f04cc61bb6932dba68"
+    },
+    {
+      "path": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables\\三电机共同叶片变桨协调控制论文_20261009.docx",
+      "bytes": 768078,
+      "sha256": "b07d308d693afe6ea3e3756db90eb39ae927204bbfe845ab7432857f96ef5851"
+    },
+    {
+      "path": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\论文完整交付包_20261009.zip",
+      "bytes": 1481993,
+      "sha256": "3a427fe25714910d50f05b3142f991005d261eb2ae7ed78876bff0df6b42448f"
+    }
+  ],
+  "source_snapshot_count": 46,
+  "source_snapshot_matches": true,
+  "final_layout_pages": 17,
+  "verification_reports": [
+    "phase5_citations/final_citation_audit.md",
+    "phase7_format/numeric_evidence_audit.md",
+    "phase7_format/layout_verification.json",
+    "phase7_format/DELIVERY_QA.md"
+  ],
+  "delivery_complete": true
+}

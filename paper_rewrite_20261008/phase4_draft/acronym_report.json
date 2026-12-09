@@ -1,0 +1,127 @@
+{
+  "checker": "ars-acronym-check/1.0",
+  "input": "paper_rewrite_20261008\\phase4_draft\\draft.md",
+  "input_sha256": "1b754fa6cc7a93fce9be187aed4553a9263ceedba8a1a81c7329a84fa19e3ddd",
+  "status": "checked",
+  "allowlist": {
+    "default": 29,
+    "user": [
+      "BU",
+      "BvU",
+      "FF",
+      "VQ"
+    ]
+  },
+  "coverage": {
+    "body": "checked",
+    "abstract_en": "not_requested",
+    "abstract_zh": "not_requested"
+  },
+  "scope_lines": {
+    "body": [
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        18,
+        33
+      ],
+      [
+        35,
+        65
+      ],
+      [
+        67,
+        75
+      ],
+      [
+        77,
+        77
+      ],
+      [
+        79,
+        127
+      ],
+      [
+        129,
+        149
+      ],
+      [
+        151,
+        203
+      ],
+      [
+        205,
+        227
+      ],
+      [
+        229,
+        247
+      ],
+      [
+        249,
+        249
+      ],
+      [
+        251,
+        266
+      ],
+      [
+        268,
+        285
+      ],
+      [
+        287,
+        303
+      ],
+      [
+        305,
+        309
+      ],
+      [
+        311,
+        311
+      ],
+      [
+        313,
+        333
+      ],
+      [
+        335,
+        343
+      ],
+      [
+        345,
+        372
+      ],
+      [
+        374,
+        380
+      ],
+      [
+        382,
+        398
+      ],
+      [
+        400,
+        410
+      ],
+      [
+        412,
+        417
+      ]
+    ]
+  },
+  "unread_sections": [],
+  "coverage_limits": [],
+  "findings": []
+}

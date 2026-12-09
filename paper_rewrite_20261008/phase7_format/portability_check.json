@@ -1,0 +1,198 @@
+{
+  "schema": "delivery_portability_check_v1",
+  "check_date": "2026-10-09",
+  "archive": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\论文完整交付包_20261009.zip",
+  "deliverables": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables",
+  "archive_bytes": 1481993,
+  "archive_sha256": "3a427fe25714910d50f05b3142f991005d261eb2ae7ed78876bff0df6b42448f",
+  "crc": {
+    "entry_count": 8,
+    "all_match": true,
+    "testzip_bad_entry": null,
+    "errors": []
+  },
+  "entry_path_safety": {
+    "all_relative_without_parent": true,
+    "unsafe_entries": [],
+    "case_insensitive_duplicate_entries": []
+  },
+  "entries": [
+    {
+      "entry": "figures/fig_information_flow.png",
+      "directory": false,
+      "uncompressed_bytes": 278911,
+      "crc32_expected": "7ea8b529",
+      "crc32_actual": "7ea8b529",
+      "crc_match": true,
+      "sha256": "9a08c65ba917ad97828f51f5893481a2119b6b0abbe4ecb00b052ca565fd6ebc"
+    },
+    {
+      "entry": "figures/fig_structure_three_branch.png",
+      "directory": false,
+      "uncompressed_bytes": 177141,
+      "crc32_expected": "a7a332ff",
+      "crc32_actual": "a7a332ff",
+      "crc_match": true,
+      "sha256": "914162dd861523112c316cbc107354915f8fec839c9cbd7ae223b5116ff04f54"
+    },
+    {
+      "entry": "figures/phase96_methods.png",
+      "directory": false,
+      "uncompressed_bytes": 49114,
+      "crc32_expected": "883500b2",
+      "crc32_actual": "883500b2",
+      "crc_match": true,
+      "sha256": "b6ec03ba6e7b036b523f48d62b14dc48f255a1e5738565803cadaf0c3525f573"
+    },
+    {
+      "entry": "figures/primary_zoom.png",
+      "directory": false,
+      "uncompressed_bytes": 49961,
+      "crc32_expected": "e3e22049",
+      "crc32_actual": "e3e22049",
+      "crc_match": true,
+      "sha256": "d4fb4864cc59b89a846f110b69fdb494bf1b577c621669303bbc21ad2d0a6fe0"
+    },
+    {
+      "entry": "figures/representative_trajectories.png",
+      "directory": false,
+      "uncompressed_bytes": 224967,
+      "crc32_expected": "e04d051f",
+      "crc32_actual": "e04d051f",
+      "crc_match": true,
+      "sha256": "de89ca640bf1c6a92cf3f69f10f7d86e8859a442002b9e2d83ffb28919b59535"
+    },
+    {
+      "entry": "三电机共同叶片变桨协调控制论文_20261009.docx",
+      "directory": false,
+      "uncompressed_bytes": 768078,
+      "crc32_expected": "8957b30f",
+      "crc32_actual": "8957b30f",
+      "crc_match": true,
+      "sha256": "b07d308d693afe6ea3e3756db90eb39ae927204bbfe845ab7432857f96ef5851"
+    },
+    {
+      "entry": "三电机共同叶片变桨协调控制论文_20261009.md",
+      "directory": false,
+      "uncompressed_bytes": 49745,
+      "crc32_expected": "75a8046f",
+      "crc32_actual": "75a8046f",
+      "crc_match": true,
+      "sha256": "3adf0cfd7544cca79a4ff269b93ec4b13dd27780437d05f04cc61bb6932dba68"
+    },
+    {
+      "entry": "交付说明.txt",
+      "directory": false,
+      "uncompressed_bytes": 907,
+      "crc32_expected": "25d37725",
+      "crc32_actual": "25d37725",
+      "crc_match": true,
+      "sha256": "d81ae04e93f114638716f57f33471a788105914129396fb3c7b34a49b9ee693e"
+    }
+  ],
+  "artifact_matches": [
+    {
+      "kind": "markdown",
+      "relative_file": "三电机共同叶片变桨协调控制论文_20261009.md",
+      "zip_entry": "三电机共同叶片变桨协调控制论文_20261009.md",
+      "current_bytes": 49745,
+      "zip_bytes": 49745,
+      "current_sha256": "3adf0cfd7544cca79a4ff269b93ec4b13dd27780437d05f04cc61bb6932dba68",
+      "zip_sha256": "3adf0cfd7544cca79a4ff269b93ec4b13dd27780437d05f04cc61bb6932dba68",
+      "match": true
+    },
+    {
+      "kind": "docx",
+      "relative_file": "三电机共同叶片变桨协调控制论文_20261009.docx",
+      "zip_entry": "三电机共同叶片变桨协调控制论文_20261009.docx",
+      "current_bytes": 768078,
+      "zip_bytes": 768078,
+      "current_sha256": "b07d308d693afe6ea3e3756db90eb39ae927204bbfe845ab7432857f96ef5851",
+      "zip_sha256": "b07d308d693afe6ea3e3756db90eb39ae927204bbfe845ab7432857f96ef5851",
+      "match": true
+    }
+  ],
+  "markdown_links": {
+    "archive": [
+      "figures/fig_structure_three_branch.png",
+      "figures/fig_information_flow.png",
+      "figures/primary_zoom.png",
+      "figures/representative_trajectories.png",
+      "figures/phase96_methods.png"
+    ],
+    "current": [
+      "figures/fig_structure_three_branch.png",
+      "figures/fig_information_flow.png",
+      "figures/primary_zoom.png",
+      "figures/representative_trajectories.png",
+      "figures/phase96_methods.png"
+    ],
+    "same": true,
+    "count": 5
+  },
+  "image_matches": [
+    {
+      "markdown_target": "figures/fig_structure_three_branch.png",
+      "safe_relative": true,
+      "zip_entry": "figures/fig_structure_three_branch.png",
+      "current_exists": true,
+      "zip_exists": true,
+      "current_sha256": "914162dd861523112c316cbc107354915f8fec839c9cbd7ae223b5116ff04f54",
+      "zip_sha256": "914162dd861523112c316cbc107354915f8fec839c9cbd7ae223b5116ff04f54",
+      "match": true,
+      "resolves_from_markdown_parent": true
+    },
+    {
+      "markdown_target": "figures/fig_information_flow.png",
+      "safe_relative": true,
+      "zip_entry": "figures/fig_information_flow.png",
+      "current_exists": true,
+      "zip_exists": true,
+      "current_sha256": "9a08c65ba917ad97828f51f5893481a2119b6b0abbe4ecb00b052ca565fd6ebc",
+      "zip_sha256": "9a08c65ba917ad97828f51f5893481a2119b6b0abbe4ecb00b052ca565fd6ebc",
+      "match": true,
+      "resolves_from_markdown_parent": true
+    },
+    {
+      "markdown_target": "figures/primary_zoom.png",
+      "safe_relative": true,
+      "zip_entry": "figures/primary_zoom.png",
+      "current_exists": true,
+      "zip_exists": true,
+      "current_sha256": "d4fb4864cc59b89a846f110b69fdb494bf1b577c621669303bbc21ad2d0a6fe0",
+      "zip_sha256": "d4fb4864cc59b89a846f110b69fdb494bf1b577c621669303bbc21ad2d0a6fe0",
+      "match": true,
+      "resolves_from_markdown_parent": true
+    },
+    {
+      "markdown_target": "figures/representative_trajectories.png",
+      "safe_relative": true,
+      "zip_entry": "figures/representative_trajectories.png",
+      "current_exists": true,
+      "zip_exists": true,
+      "current_sha256": "de89ca640bf1c6a92cf3f69f10f7d86e8859a442002b9e2d83ffb28919b59535",
+      "zip_sha256": "de89ca640bf1c6a92cf3f69f10f7d86e8859a442002b9e2d83ffb28919b59535",
+      "match": true,
+      "resolves_from_markdown_parent": true
+    },
+    {
+      "markdown_target": "figures/phase96_methods.png",
+      "safe_relative": true,
+      "zip_entry": "figures/phase96_methods.png",
+      "current_exists": true,
+      "zip_exists": true,
+      "current_sha256": "b6ec03ba6e7b036b523f48d62b14dc48f255a1e5738565803cadaf0c3525f573",
+      "zip_sha256": "b6ec03ba6e7b036b523f48d62b14dc48f255a1e5738565803cadaf0c3525f573",
+      "match": true,
+      "resolves_from_markdown_parent": true
+    }
+  ],
+  "whole_package_relocation": {
+    "preserve_directory_structure": true,
+    "relative_image_links_resolve": true,
+    "conclusion": "PASS: relocation with the entire package preserves all five Markdown image paths"
+  },
+  "all_pass": true,
+  "scope": "Read-only ZIP CRC/path checks and exact byte SHA-256 comparison against current deliverables; no manuscript edits, archive extraction, D-drive writes, simulation or statistical recalculation."
+}
+

@@ -1,0 +1,170 @@
+{
+  "date": "2026-10-09",
+  "markdown_sha256": "3adf0cfd7544cca79a4ff269b93ec4b13dd27780437d05f04cc61bb6932dba68",
+  "docx_sha256": "b07d308d693afe6ea3e3756db90eb39ae927204bbfe845ab7432857f96ef5851",
+  "render_pdf_sha256": "abbe88457ef88622629887d9ac679f0e3596598e4327a2d886a48eb373b87f4e",
+  "render_engine": "installed WPS kwps.Application ExportAsFixedFormat, offline",
+  "canonical_documents_renderer": "attempted on probe; unavailable because soffice.exe missing; Windows temp cleanup also returned WinError 5",
+  "alternative_render": "WPS export succeeded for probe and final; Poppler 150dpi page PNGs inspected at original resolution",
+  "final_pages": 17,
+  "visually_inspected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "inspection_status": "all inspected; no observed clipping, overlap, missing glyphs, detached table headers or equation-number truncation",
+  "equations_native_omml": 22,
+  "figures_embedded": 5,
+  "body_data_tables": 6,
+  "appendix_source_tables": 1,
+  "font_design": "宋体 Chinese, Times New Roman Latin, Cambria Math equations; A4 single column",
+  "pages": [
+    {
+      "page": 1,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-01.png",
+      "sha256": "d3e1620d501b9501b02ddd0ed3ed10aff3e693311553d90744168dbc4190fcc6",
+      "status": "visually_checked",
+      "note": "双语题名、中文摘要、216词英文摘要与关键词，无标题边框残留"
+    },
+    {
+      "page": 2,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-02.png",
+      "sha256": "6f61286d2692a8f0c494f34aacd6ebd2890c9fbf02f847e47fe8ac0a39454856",
+      "status": "visually_checked",
+      "note": "引言引用顺序与公式1"
+    },
+    {
+      "page": 3,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-03.png",
+      "sha256": "7c6e72c57251acd1b1dc30733acd1d701b5cf00a1541c76b1b0c9667f3f12ebf",
+      "status": "visually_checked",
+      "note": "结构图、力矩定义与14状态公式2"
+    },
+    {
+      "page": 4,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-04.png",
+      "sha256": "4ca630d9709bb482e4b00f91959ecf7fa6dfd3e8f025eb3d212a8f9202cc80b5",
+      "status": "visually_checked",
+      "note": "完整表1与信息流图，表格不跨页"
+    },
+    {
+      "page": 5,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-05.png",
+      "sha256": "d0aa96aba346ac43b3802b01eca4fad08cda46d1499515ac47f0b76a7ee45988",
+      "status": "visually_checked",
+      "note": "动量重构、ESO及参考治理公式3至7"
+    },
+    {
+      "page": 6,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-06.png",
+      "sha256": "925b31b80baaaa53ca2b314440bee35d788498f2266d493717c9d6cb40de8d22",
+      "status": "visually_checked",
+      "note": "公式8分行后编号可见，能力集合与矩阵10至11"
+    },
+    {
+      "page": 7,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-07.png",
+      "sha256": "616d159b00e9688352eebd3c6994c3966ff1ba45e80c965c57f007295f8c33ff",
+      "status": "visually_checked",
+      "note": "预测输出、QP与PI和纯前馈公式12至16"
+    },
+    {
+      "page": 8,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-08.png",
+      "sha256": "59d39ed2dcec56e51ece9cea3ea3aaef499340a07132443c6196ae3c790b6965",
+      "status": "visually_checked",
+      "note": "限定分析与公式17至19，训练代价完整可读"
+    },
+    {
+      "page": 9,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-09.png",
+      "sha256": "948b61598526f224aad7fe85e7510e94f91731c2b8ba02704c5577bc445e7e2d",
+      "status": "visually_checked",
+      "note": "工况、完整表2、指标定义引入"
+    },
+    {
+      "page": 10,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-10.png",
+      "sha256": "d69a01847473c39ff38437aa468ece99f7ea3369e8bd0e0afa56371aeaaa95fc",
+      "status": "visually_checked",
+      "note": "完整指标公式20、失败与统计范围"
+    },
+    {
+      "page": 11,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-11.png",
+      "sha256": "a41a0875ee9164ebd2ed64a5640c915ca4d8599e255762846cd0dfb8dd09fdc7",
+      "status": "visually_checked",
+      "note": "完整表3、主区间图与主要结果"
+    },
+    {
+      "page": 12,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-12.png",
+      "sha256": "7fd19cd3d6ec395e8f95280c35df9738dcb34255bfb60da2d9a902bc2903f727",
+      "status": "visually_checked",
+      "note": "四类完整轨迹图和反例讨论"
+    },
+    {
+      "page": 13,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-13.png",
+      "sha256": "42f9f11ff329d03fc1b453cad774e305ef7593e4cb90f01d1d50f3860322ed8b",
+      "status": "visually_checked",
+      "note": "完整表4至5、全部40组图形、纯前馈讨论"
+    },
+    {
+      "page": 14,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-14.png",
+      "sha256": "a6dc61ab16b8d79ab9a57110cd647ddc3b59f492c8a0c71d921bba3ea2cb6ed7",
+      "status": "visually_checked",
+      "note": "补充比较、完整表6、耗时与历史不利结果"
+    },
+    {
+      "page": 15,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-15.png",
+      "sha256": "7e6ef5498cb7427974b9e8e592b8bc4276fe2f7f2002d7499a991dac65413e73",
+      "status": "visually_checked",
+      "note": "完整局限与结论，假设和统计边界保留"
+    },
+    {
+      "page": 16,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-16.png",
+      "sha256": "b739032f17536a83615d0d42b525ef885d0e0ad2e68cca9ef95b58c6bf13515f",
+      "status": "visually_checked",
+      "note": "完整七条参考文献、来源缺失说明与证据表"
+    },
+    {
+      "page": 17,
+      "png": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\phase7_format\\full_render\\final_pages\\page-17.png",
+      "sha256": "8897474636a239f62beb5df980376951334d31e8899b20664eb20493fba40047",
+      "status": "visually_checked",
+      "note": "文献访问边界、本地电流环21至22、窗口说明与AI辅助范围"
+    }
+  ],
+  "scope_limits": [
+    "pagination is verified in WPS, not a separate Microsoft Word run",
+    "missing old run directories and unresolved physical electrical conventions remain disclosed",
+    "no independent peer review, canonical ARS full-run certificate or complete retraction screening is claimed"
+  ],
+  "meaningful_repairs": [
+    "caption matching restricted to actual captions",
+    "data tables kept together with captions",
+    "equations8/19 broken into readable rows",
+    "built-in title border residue removed",
+    "English subtitle italic residue removed",
+    "2019 platform description aligned with abstract"
+  ],
+  "no_simulation_rerun": true
+}

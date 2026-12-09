@@ -1,0 +1,66 @@
+name,pass,value,criterion
+phase95_atomic_rows_vs_csv_schema,1,1,identical ordered columns and row count
+phase95_atomic_rows_vs_csv_angle_rmse_deg,1,4.71844785465692e-16,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_angle_peak_deg,1,4.88498130835069e-15,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_final_error_deg,1,4.87890977618477e-19,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_share_rms_Nm,1,5.00222085975111e-12,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_tau_peak_Nm,1,5.0931703299284e-11,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_current_peak_A,1,4.9737991503207e-14,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_voltage_peak_V,1,4.9737991503207e-14,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_motor_speed_peak_rpm,1,5.11590769747272e-13,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_saturation_fraction,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_current_excess_A,1,4.16333634234434e-16,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_tail_rmse_deg,1,4.77048955893622e-18,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_true_current_excess_peak_A,1,4.16333634234434e-16,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_true_current_excess_after_grace_A,1,4.16333634234434e-16,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_excess_integral_A_s,1,4.85722573273506e-17,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_local_reference_violation_A,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_drive_limit_delay_A,1,1.26217744835362e-29,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_energy_input_J,1,5.00222085975111e-12,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_fallback_count,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_constraint_residual_Nm,1,3.87740912134232e-26,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_shortfall_impulse_Nms,1,4.94765117764473e-10,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_solver_p95_ms,1,1.11022302462516e-16,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_capacity_share_rms_Nm,1,5.00222085975111e-12,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_observer_rmse_Nm,1,5.00222085975111e-12,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_case_id,1,1,text values and order identical
+phase95_atomic_rows_vs_csv_method_id,1,1,text values and order identical
+phase95_atomic_rows_vs_csv_numeric_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_optimization_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_current_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_voltage_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_speed_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_tracking_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_physical_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_failure,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_status,1,1,text values and order identical
+phase95_atomic_rows_vs_csv_cost,1,4.88498130835069e-15,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_atomic_rows_vs_csv_wall_seconds,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_selection_and_paired_configurations,1,1,each method uses frozen selected controller; exact submitted config; plant/scenario/noise paired by case_id
+phase95_frozen_method_summary_schema,1,1,identical ordered columns and row count
+phase95_frozen_method_summary_method,1,1,text values and order identical
+phase95_frozen_method_summary_metric,1,1,text values and order identical
+phase95_frozen_method_summary_mean,1,3.41060513164848e-13,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_method_summary_std,1,9.09494701772928e-13,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_method_summary_p5,1,7.38964445190504e-13,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_method_summary_p50,1,8.86757334228605e-12,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_method_summary_p95,1,6.3664629124105e-12,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_schema,1,1,identical ordered columns and row count
+phase95_frozen_paired_comparisons_comparisonKind,1,1,text values and order identical
+phase95_frozen_paired_comparisons_metric,1,1,text values and order identical
+phase95_frozen_paired_comparisons_methodA,1,1,text values and order identical
+phase95_frozen_paired_comparisons_methodB,1,1,text values and order identical
+phase95_frozen_paired_comparisons_denominatorN,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_finitePairs,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_meanDifference,1,5.6843418860808e-13,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_ciLower95,1,9.09494701772928e-13,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_ciUpper95,1,6.82121026329696e-13,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_aWorseCount,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_aBetterCount,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_bootstrapSeed,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_frozen_paired_comparisons_bootstrapReplicates,1,0,abs <= 1e-09 + 1e-10*abs(reference); NaN/Inf masks identical
+phase95_metadata_seed_and_N,1,951999,original metadata seed and paired_N match explicit phase protocol
+phase95_metadata_method_identities,1,3,metadata method identities match explicit phase definitions
+phase95_frozen_paired_values,1,5.00222085975111e-12,atomic required metrics equal frozen paired_data after explicit method/case alignment
+phase95_frozen_bootstrap_uniforms,1,0,identical frozen shared bootstrap uniforms; deterministic marginal percentile intervals
+phase95_separate_full_denominators,1,40,separate N40 full failure denominators; no cross-phase pooling

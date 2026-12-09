@@ -1,0 +1,21 @@
+{
+  "workflow": "academic-paper",
+  "execution": "cross-session continuation with scoped inline drafting, citation audit, abstract and formatting",
+  "research_scope": "three PMSM elastic branches driving one common blade; hypothetical model; frozen evidence",
+  "body_language": "zh-CN",
+  "abstract_languages": ["zh-CN", "en"],
+  "body_target_han_characters": [8000, 10000],
+  "citation_style": "numbered in order of first appearance; generic Chinese engineering journal bibliography",
+  "outputs": ["Markdown", "DOCX"],
+  "journal": null,
+  "simulation_rerun_authorized": false,
+  "author_instruction": "请先读取 D:\\Three motors journal\\PAPER_REWRITE_HANDOFF_20261008.md，再读取 NEXT_CHAT_CONTEXT.md 和现有论文文件。使用 academic-research-suite 继续论文重写。我已确认：简体中文正文约8000–10000字、英文摘要、顺序编码引用，同时交付完整Markdown与Word稿。沿用现有研究范围和冻结证据，保留假设、反例和统计边界。不要重复询问已确认的写作配置，不要重跑已完成仿真。先核对实际文件状态，再完成全文写作、引用检查、Word排版与可用的逐页渲染核验。",
+  "authority": "current user message; seven-chapter continuation and full rewrite explicitly authorized",
+  "canonical_ars_output_language_pair": "omitted; zh-CN is an explicit user override, not a claim of registry support",
+  "material_passport": "no prior passport or ARS run directory found; no canonical full-pipeline certificate claimed",
+  "review_provenance": "shared-context editorial self-check; bounded source-verification subagent; no independent or cross-model peer-review claim",
+  "evidence_root": "D:/Three motors journal/results/s7_reproduce_20261008_122133_202/paper",
+  "source_runs": ["s6_formal_20260930_172819_449", "s6_observer_pi_full_20261001_124335_395", "s95_pi_lowerbound_full_20261002_141721_894", "s96_pure_feedforward_full_20261007_175401_272"],
+  "source_snapshots_preserved": true,
+  "output_root": "C:/Users/xuan1/Documents/ChatGPT/三电机驱动/paper_rewrite_20261008"
+}

@@ -1,0 +1,13 @@
+# 论文交付状态
+
+全文Markdown、Word和含图便携包已完成。主要文件与SHA-256见delivery_manifest.json。
+
+引用核对：phase5_citations/final_citation_audit.md，首次1–7、零孤立条目；原始来源支持与访问深度见source_verification.md和bibliography.json。
+
+数字核对：phase7_format/numeric_evidence_audit.md及numeric_evidence_locations.json，共225项定位，未发现数值不一致；仍保留5项旧原始来源不可核和1项物理电参数约定未闭合。
+
+Word核验：phase7_format/layout_verification.json及DELIVERY_QA.md；最终17页全部查看，22个原生公式和5个嵌入图。核验引擎为WPS与本地Poppler，不声称另行运行Microsoft Word。
+
+冻结复现资料：source_snapshot/evidence下46项现存来源副本，consumed_sources.json记录字节、SHA与源路径。原稿和原交接文件副本仍在source_snapshot根目录，D盘原文件未修改。
+
+写作期间无仿真或bootstrap运行；未投稿。后续入口见NEXT_CHAT_CONTEXT.md。

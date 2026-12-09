@@ -1,0 +1,12 @@
+{
+  "schema": "pdf_read_preflight/1",
+  "verdict": "PASS",
+  "file": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\research_notes\\liben_thesis_20261009\\source_readonly.pdf",
+  "sha256": "ce16c603df5b5864ff0b77cbd4d411469704c50855f147d92051a3b020b78408",
+  "declared_page_count": 93,
+  "enumerated_page_count": 93,
+  "reader_page_count": 93,
+  "warnings": [],
+  "generated_at": "2026-10-09T08:20:05.018449+00:00",
+  "tool": "pdf_read_preflight/1.0.0"
+}

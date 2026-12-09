@@ -1,0 +1,12 @@
+{
+  "schema": "pdf_read_preflight/1",
+  "verdict": "PASS",
+  "file": "D:\\Three motors journal\\docs\\literature_sources\\review_20261001\\gambier2025_pdf.pdf",
+  "sha256": "218780b8fa377e99fe6420527bbc3a4505842d48f13105c24213c70d64f7b39d",
+  "declared_page_count": 26,
+  "enumerated_page_count": 26,
+  "reader_page_count": 26,
+  "warnings": [],
+  "generated_at": "2026-10-08T13:06:41.643494+00:00",
+  "tool": "pdf_read_preflight/1.0.0"
+}

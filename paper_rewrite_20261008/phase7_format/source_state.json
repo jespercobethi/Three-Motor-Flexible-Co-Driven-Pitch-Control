@@ -1,0 +1,30 @@
+{
+  "checked_date": "2026-10-09",
+  "adopted_authority": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202",
+  "adopted_authority_exists": true,
+  "historical_source_directories": [
+    {
+      "name": "s5r_20260930_165438_315",
+      "current_exists": false
+    },
+    {
+      "name": "s6_formal_20260930_172819_449",
+      "current_exists": false
+    },
+    {
+      "name": "s6_observer_pi_full_20261001_124335_395",
+      "current_exists": false
+    },
+    {
+      "name": "s95_pi_lowerbound_full_20261002_141721_894",
+      "current_exists": false
+    },
+    {
+      "name": "s96_pure_feedforward_full_20261007_175401_272",
+      "current_exists": false
+    }
+  ],
+  "not_rerun": true,
+  "source_mat_reverified": false,
+  "current_copies_scope": "existing exported evidence, not recovery of missing original runs"
+}

@@ -1,0 +1,3 @@
+case_id,method,reason,peak_rpm,duration_s,raw_file
+C08,master_torque_pi,motor speed exceeds frozen 600 rpm screening envelope,700.044024280535,0.1637,D:\Three motors journal\results\s5_20260929_213515_089\C08_master_torque_pi.mat
+C08,equal_torque_pi,motor speed exceeds frozen 600 rpm screening envelope,734.370980025624,0.1857,D:\Three motors journal\results\s5_20260929_213515_089\C08_equal_torque_pi.mat

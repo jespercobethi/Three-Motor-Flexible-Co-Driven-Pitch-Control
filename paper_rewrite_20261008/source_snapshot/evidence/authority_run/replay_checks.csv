@@ -1,0 +1,3 @@
+label,job_index,method_id,status,state_err,tau_err,time_err,angle_metric_err,share_metric_err,duration_s,reference_duration_s,finite,config_ok,time_grid_ok,duration_ok,state_ok,tau_ok,metrics_ok,pass,raw_path,reference_path,exception_id,exception_message
+test_s001_m4,4,static_capacity_ladrc,PASS,0,0,0,0,0,6,6,1,1,1,1,1,1,1,1,D:\Three motors journal\results\s7_reproduce_20261008_122133_202\replay\job_000004_raw.mat,D:\Three motors journal\results\s6_formal_20260930_172819_449\test_s001_m4.mat,,
+test_s001_m5,5,dynamic_capacity_ladrc,PASS,0,0,0,0,0,6,6,1,1,1,1,1,1,1,1,D:\Three motors journal\results\s7_reproduce_20261008_122133_202\replay\job_000005_raw.mat,D:\Three motors journal\results\s6_formal_20260930_172819_449\test_s001_m5.mat,,

@@ -1,0 +1,11 @@
+## 摘要
+
+针对三电机经柔性支路共驱同一叶片时指令份额与实际传递力矩不一致的问题，构建使用测量、报告驱动能力和固定名义参数的协调控制方法。通过动量力矩重构与共同运动环形成总请求，以能力及变化率约束限定指令集合，利用名义柔性预测和三变量二次规划协调实际支路出力。在假设14状态对象的冻结200组配对样本中，动态相对同共同环强静态分配的实际份额偏差均方根（root mean square，RMS）平均差为−395.861 N·m，边际95%配对区间为[−425.496，−366.691] N·m。在独立40组真正无分配积分的纯前馈确认中，对应差为−356.750 N·m，区间为[−422.606，−292.461] N·m。两项匹配比较的角度区间均跨零，动态角度分别在56/200及11/40组更差；相对容量主从的份额优势未确认。结果支持所测假设分布中的出力协调收益，没有确认额外跟踪优势。历史回算记忆版本、瞬时电流超限及速度失败均保留；结论不外推为实物性能、整机容错或硬实时保证。
+
+关键词：共同叶片；柔性传动；报告驱动能力；支路力矩；受约束分配；配对自助法
+
+## Abstract
+
+Three motors driving a common blade through elastic transmission branches may follow similar pitch trajectories while delivering unequal branch loads. This study develops a coordination method that uses measured motion and currents, reported drive capacity, and fixed nominal parameters. Momentum-based torque reconstruction and a common motion loop generate the total request. Capacity and command-rate limits define the feasible set, while nominal elastic prediction and a three-variable quadratic program coordinate transmitted branch torque. Frozen paired simulations were evaluated on a hypothetical 14-state model. Across 200 paired samples, dynamic allocation reduced the mean root mean square (RMS) deviation from reported-capacity torque shares by 395.861 N·m relative to matched strong static allocation; the marginal 95% interval for dynamic minus static was [−425.496, −366.691] N·m. In a separate 40-pair comparison with allocation feedforward without integral or projection-back-calculation memory, the mean difference was −356.750 N·m, with an interval of [−422.606, −292.461] N·m. Angle-error intervals crossed zero in both matched comparisons, and dynamic angle error was higher in 56/200 and 11/40 pairs, respectively. A sharing advantage over capacity-aware master control was unconfirmed. The results support branch-output coordination within the assumed sampled distribution, without establishing additional tracking superiority. Historical memory-based controls, transient overcurrent, and earlier speed failures remain documented. The evidence does not establish hardware performance, whole-turbine fault tolerance, or hard real-time execution.
+
+Keywords: common blade; elastic transmission; reported drive capacity; branch torque; constrained allocation; paired bootstrap

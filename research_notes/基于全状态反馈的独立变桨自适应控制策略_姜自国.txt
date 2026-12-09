@@ -1,0 +1,873 @@
+PAGE 1
+S H I P  E N G I N E E R I N G                                                                                        船 舶 工 程 
+V o l . 4 7  N o .  1 1  2 0 2 5                                                                                     总第 47 卷，2025 年第 11期 
+--------------------------------------------------------- 
+收稿日期：2025-02-09；修回日期：2025-04-27 
+作者简介：姜自国（1978—），男，高级工程师。研究方向：新能源发电技术与安全管理。  
+— 177 — 
+ 
+基于全状态反馈的独立变桨自适应控制策略 
+ 
+姜自国 1，刘宝军 2，王  毅 3，张新国 1，王文祥 1 
+（1. 华能新能源股份有限公司 四川分公司，成都  610095 ；2. 沈阳东北电力调节技术有限公司，沈阳  110179 ； 
+3. 沈阳工业大学 电气工程学院，沈阳  110870 ） 
+ 
+摘  要：[目的]为解决风电机组在运行过程中承受的不平衡载荷和变桨控制系统易受外部干扰导
+致输出功率不稳定的问题，[方法]提出了一种基于全状态反馈的独立变桨自适应控制策略。 对非线性
+风电机组进行全局线性化处理，引入扰动校正控制（DAC）来消除风扰动对系统的动态影响。对全
+域风速进行分组，并在不同工作点单独设计全状态反馈控制器，根据每个风速区间的特定控制目标
+优化控制器增益。选取统一的桨距角和塔架前后位移作为调度参数，采用高斯径向基神经网络
+（RBFNN）对 2 个参数进行训练。通过基于 RBFNN 输出的增益值，自适应地调整全状态反馈控制
+器，并选择最优控制器进行输出。通过 FAST 和 Simulink 对 NREL 5 MW 风力机进行仿真。[结果]
+结果表明， 与基准控制器和DAC 独立变桨控制器相比， 所提出的控制策略能够保证风电机组输出功
+率平稳，同时还进一步降低了叶片和塔架的载荷，[结论]延长了风力机的使用寿命。 
+关键词：独立变桨控制；状态反馈；扰动校正控制；径向基神经网络（RBFNN） 
+中图分类号：U671.99    文献标志码：A    【DOI】10.13788/j.cnki.cbgc.2025.11.18 
+ 
+Independent Variable Pitch Adaptive Control Strategy 
+Based on Full State Feedback  
+ 
+JIANG Ziguo1, LIU Baojun2, WANG Yi3, ZHANG Xinguo1, WANG Wenxiang1 
+(1. Sichuan Branch, Huaneng New Energy Co. Ltd., Che ngdu 610095, China; 2. Shenyang Northeast Electric Power 
+Control Co. Ltd., Shenyang 110179, China; 3. School of El ectrical Engineering, Shenyang University of Technology, 
+Shenyang 110870, China) 
+ 
+Abstract:  [Purpose] To solve the problems of unbalanced loads borne by wind turbines during operation 
+and unstable output power caused by external interference in the pitch control system, [Method] an 
+independent pitch adaptive control strategy based on full state feedback is proposed. The nonlinear 
+dynamics of the wind turbines are globally linear ized, and disturbance accommodating control (DAC) is 
+implemented to mitigate the dynamic effects of wind disturbances on the system. Next, the full range of 
+wind speeds is categorized, and full-state feedback controllers are designed for different operating points to 
+optimize controller gains based on specific control objectives within each wi nd speed interval. The 
+collective pitch angle and tower fo re-aft displacement are selected as scheduling parameters, with a 
+Gaussian radial basis function neural network (RBFNN) employed to train these parameters. Finally, the 
+full-state feedback controller is adaptively tuned based on the gain values from the RBFNN output, and the 
+optimal controller is selected for operation. The NREL 5 MW wind turbine is simulated using FAST and 
+Simulink. [Result] The results demonstrate that the proposed control strategy ensures stable output power 
+compared to both the baseline controller and the DAC independent pitch controller. It also further reduces 
+the loads on the blades and tower, [Conclusion] thereby extending the turbine's service life. 
+Key words:  independent pitch control; status feedback; disturbance accommodating control; radial basis 
+function neural network (RBFNN)
+
+PAGE 2
+海洋工程 
+— 178 —                                                                                                
+0  引言 
+独立变桨（Individual Pitch Control, IPC ）控制
+技术作为一种有效降低机组载荷的手段，成为载荷
+主动控制中的研究热点
+[1]。传统的IPC主要采用比例
+-积分-微分（ Proportion Integration Differentiation, 
+PID）控制方法，相较于统一的变桨控制（Collective 
+Pitch Control, CPC ），其控制策略更加灵活且能够
+有效减轻结构负载并提升能量捕获效率。然而，由
+于风力发电机组具有高度的非线性和时变特性，以
+及复杂多变的风况， 且传统的IPC参数调整复杂、适
+应性差，在机组轮毂处仍存在较大的不平衡载荷，
+这会产生疲劳累积、缩短使用寿命至引发事故
+[2]。 
+诸多研究人员通过智能算法 （如麻雀搜索算法、
+蚁群算法、鲸鱼群算法和遗传粒子群算法等[3-6]）来
+优化PID参数，并结合PID等优化控制策略，得到比
+传统控制更优的效果，但仍忽略了倾覆力矩控制闭
+环和偏航力矩控制闭环之间的固有耦合。状态空间
+法作为一种最优控制方式，能从根本上解决上述耦
+合问题，可处理多输入多输出、时变或非时变、线
+性或非线性的最优问题，因此其非常适合于风电机
+组主动载荷控制的设计
+[7]。此外，在风电机组中，
+持续性的风扰动对系统运行的影响是不可忽视的。
+为有效抵消这些风扰动带来的动态影响，约翰逊于
+1976年首次提出扰动校正控制器的概念，并将其成
+功应用于风电机组的速度调节 [8]。该概念后来扩展
+到多变量控制设计方法，以解决持续风速扰动的问
+题[9-10]。文献[11]提出基于状态空间法处理风电机组
+的动态耦合，采用扰动校正控制（ Disturbance 
+Accommodating Control, DAC）来消除风扰动对整个
+系统动态的影响，以调节转速稳定功率输出，但没
+有考虑叶片挥舞和叶片边缘的载荷。文献[12-13]提
+出的独立变桨控制，用于调节转子转速和降低1P不
+对称叶片在额定工作点的挥舞载荷，但没有考虑系
+统的周期性载荷。上述控制器都是针对风力机特定
+工作点进行设计的，对于偏离特定工作点的工况控
+制效果不佳。而实际风力机的工作点不是静态的，
+而是随风速变化的。因此，为提升系统鲁棒性和稳
+定性，本文采用自适应控制策略，设计基于不同工
+作点的控制器组，每次启动最符合条件的控制器连
+接到输出，并综合考虑减少转子转速波动、塔架与
+叶片载荷的多目标控制。 
+本文在上述研究的基础上提出一种基于状态反
+馈和扰动校正独立变桨自适应控制策略，采用扰动
+校正控制来消除风扰动对系统的动态影响，并设计 
+1组IPC控制器，选用径向基（Radial Basis Function, 
+RBF）神经网络进行增益调度参数调整，输出值与
+控制器组合进行不同工作点的切换，确保了变桨控
+制系统性能和鲁棒性之间的适当权衡。将 FAST与
+Simulink对NREL 5 MW风力机仿真，并在不同风况
+下与基准控制器和DAC-IPC控制器进行比较。仿真
+结果表明，本文提出的控制策略能够保证风电机组
+输出功率稳定，减轻塔架与叶片的结构载荷。 
+1  风电机组系统模型 
+OpenFAST采用假设模态法对柔性部件进行动
+力学建模，使用叶素动量理论计算气动载荷。对于
+三桨叶水平轴风力机，OpenFAST采用24个自由度进
+行建模。为降低模型的复杂度，本文选取6个自由度
+来捕捉最重要的动态特性，这些特性对于实现结构
+负载减轻和发电机速度的预期闭环控制性能至关重
+要。被控模型涉及传动链柔性旋转模态和发电机转
+矩、各叶片挥舞1阶模态、塔架前后弯曲1阶模态。
+非线性风电机组的广义运动方程表示为
+[14] 
+ () ( ),, ,,, , 0 dMt q f qt +=qu q uu      （1） 
+式中：M为质量矩阵系数；q=[q1 q2 q3 qt qv qg]为矢量
+位移，其中q1、q2、q3为对应桨叶挥舞方向的角位移，
+qt为塔架前后顶端x方向位移，qv为传动系扭转位移，
+qq为发电机转角； f为非线性函数； q  为矢量速度；
+q  为加速度；u为控制输入矢量；ud为风扰动输入矢
+量；t为时间。 
+选用NREL 5 MW风力机作为仿真对象，并在风
+速vop=12 m/s 、转子速度 ωrop=12.1 r/min 、桨距角
+βop=4.06°的稳定工作点处对式（ 1）进行线性化处   
+理[14]。为降低垂直风切变引起的周期性气动载荷影
+响，选择36个等距方位角进行线性化。然后，将36
+个周期性模型通过方位角平均处理，获得用于控制
+器设计的小扰动线性化模型，其状态空间表达式为 
+ 
+dd
+dd
+x xu u
+yx u u
+=+ Δ + Δ■
+■ =+ Δ + Δ■
+AB B
+CD D
+ 
+ （2） 
+式中： A∈R11×11为线性化系统状态矩阵； B∈R11×3
+为控制输入矩阵；Bd∈R11×1为扰动矩阵；C∈R4×11、
+D∈R11×3、Dd∈R11×1为输出相关的矩阵； Δu∈R3×1
+为受扰动的独立桨距角[Δβ1 Δβ2 Δβ3]T；Δud∈R1×1为
+受扰动轮毂风速Δv，输出测量y∈R4×1为发电机转速
+ωg和叶片桨距角β1、β2、β3。 
+使用多叶片坐标（Multiblade Coordinate, MBC）
+变换将单个叶片动力学变换到非旋转坐标系，能够
+促进IPC控制器的设计，消除方位角对风速的影响，
+从而减少周期性对控制系统的影响，提高线性时不
+变模型的精度。MBC坐标变换为 
+ 
+() () ()
+() ()
+2
+33
+2
+33
+12 1212
+2 cos coscos
+3 sin sin sin
+T φφφφ
+φφ φ
+π4 π
+π4 π
+■■
+|| ++= ||
+|| ++■■
+（3） 
+式中：φ为基准叶片的方位角。 
+
+PAGE 3
+姜自国等，基于全状态反馈的独立变桨自适应控制策略 
+                                                                                                — 179 —   
+2  全状态反馈控制器设计 
+2.1  线性二次型调节控制 
+为实现全状态反馈控制，确定系统所有闭环系
+统极点的位置及其动态响应，采用线性二次型最小
+二次性能指标设计方法，对式（2）设计目标函数： 
+ ( )
+TT
+QR 0
+dii iiJ xQ x uR u t
+∞
+=+∫  （4） 
+设计控制增益矩阵： 
+ 
+1T
+iR -=K BP  （5） 
+用黎卡提方程来求解对称正定矩阵P。黎卡提方
+程为 
+ T1 T 0ii i iAA B R B -+- + =PP P PQ  （6） 
+假设(Ai Bi )是完全可控的。Q和R分别为对称正
+定状态矩阵和控制输入加权矩阵。Q和R矩阵能满足
+减轻叶片载荷和调节转子速度方面所需的动态响应。 
+对于不能测量的状态，需使用已知测量值来构
+建观测器系统。考虑到小波变换的动态特性是由随
+机风场激励的，且测量信号通常含有噪声，利用卡
+尔曼状态观测器获得估计状态
+ˆix ，以实现全状态反
+馈控制。假设过程噪声d和测量噪声v是不相关的零
+均值高斯白噪声，具有过程干扰协方差矩阵 Qf=(w 
+wT)和测量噪声协方差矩阵Rf=(v vT)。 
+确定所有(Ai Ci)都是完全可观测的情况下，通过
+最小化状态估计协方差误差 () ()
+T
+ˆˆii iiEx x x x■■ ---■■
+来设计观测器增益 1T
+fiLP C R -= ，同时求解滤波器： 
+ 
+TT 1 0i f fi fi f i f fAP P P R CP Q -+- + =AC  （7） 
+式中：指数f为基于观测器的系统，Pf=PT≥0是式（7）
+的解。利用估计的状态 ˆii iuK x=- ，实现最优全状态
+反馈控制。 
+由于风电机组模型中存在不确定扰动量 ud，仅
+采用线性二次型调节（ Linear Quadratic Regulator, 
+LQR）控制并不能很好地调节发电机转速，因此，
+引入扰动校正控制（ Disturbance Accommodating 
+Control, DAC），DAC是一种基于状态观测器来重
+构扰动模型的方法，重构的扰动变量作为状态反馈
+的一部分来抵消扰动产生的影响
+[15]。扰动校正控制
+的整体控制框图见图1。 
+ 
+图 1  扰动校正控制框图 
+Fig. 1  Disturbance Accommodating Control 
+Block Diagram 
+2.2  扰动状态观测器 
+转子有效风速的波动影响功率输出质量以及风
+力机组部件的不平衡载荷。为抵消这些影响，将假
+设的风扰动模型添加到线性模型式（2）中设计DAC
+控制器，该DAC控制器估计风扰动状态
+xd并通过控
+制其增益消除扰动影响。假设线性扰动波形模型为 
+ 
+d
+dd
+dx
+x Fx
+θ=■
+■ =■    （8） 
+式中：xd为风扰动状态；θ和F为已知扰动状态空间
+模型。 
+假设阶跃扰动模型近似于突然的均匀转子有效
+风速波动，扰动状态空间矩阵选择为θ=1和F=0。模
+型式（2）被扩展为包括风扰动模型： 
+[]
+00
+0
+d
+dd
+d
+xx A BB uxx F
+xyC x
+θ■ ■■ ■■ ■■ ■ ■=+| || || || | |■■ ■ ■|■ ■ ■ ■■ ■■| = ||| ■■■
+ 
+ 
+   （9） 
+式（9）的可观测性是降阶模型式（2）的扩展，
+假设式（9）是完全可观测的，通过设计扩展观测器
+来估计系统和干扰状态： 
+()
+[]
+ˆ ˆ ˆˆ00ˆ
+ˆˆ 0 ˆ
+d
+dd
+d
+xx AB B uL yyxFx
+xyC x
+θ■ ■■ ■■■■ ■ ■| =+ + -|| |||| | || || ■■ ■ ■ ■■■■■
+| ■■=| ||■■■
+ 
+ 
+（10） 
+式中：状态观测器增益 L通常使用极点配置或 LQR
+方法来计算。估计的状态用于实现全状态反馈控制： 
+ ˆ ˆx dx d duu u K xK x=+= - -  （11） 
+式中：Kx为用于实现转子速度调节和塔架载荷减轻
+控制目标的全状态反馈控制器增益；Kd为干扰抑制
+控制器增益，两者被单独设计以消除风干扰影响。 
+3  自适应独立变桨系统设计 
+3.1  RBF 神经网络架构 
+典型的RBF神经网络拓扑结构由输入层、径向
+基函数激励的隐含层、输出层结合而成。由于 RBF
+神经网络具备快速的学习速度，简单的结构以及对
+任何非线性系统的最佳逼近能力等优点，使用 RBF
+神经网络对增益调度参数进行学习和优化，能够明
+显提升系统的整体性能。本文使用统一的桨距角和
+塔架前后位移作为训练RBF神经网络的输入参数。
+图2为RBF神经网络结构示意图。 
+在RBF神经网络的架构中，
+T
+12[, , , ] mH hh h= …
+是径向基向量， T
+12[, , , ] mX xx x= … 是输入向量，hi
+是高斯函数。 
+ 
+
+
+PAGE 4
+海洋工程 
+— 180 —                                                                                                
+ 
+图 2  RBF 神经网络结构示意图 
+Fig. 2  Schematic Diagram of RBF  
+Neural Network Structure 
+ 
+ 
+2
+2
+|| ||exp 2
+1, 2, ,
+i
+i
+i
+XCh b
+im
+■ ■■ -=-| ||■ ■■| =■ …
+ （12） 
+式中：
+T
+12[, , , ] mbb b=B … 为基本宽度向量。网络输
+出向量表达式如下： 
+ () 11 2 2mm my kh h hωω ω=+ + + …  （13） 
+式中： T
+12[, ,, ] mωω ω=W … 为权重向量。 
+为保证RBF神经网络训练的准确性，选择线性
+化的统一桨距角和塔架前后位移作为输入。隐藏层
+采用径向基函数，而输出层对输入做出响应，对隐
+含层神经元输出的信息进行线性加权后，输出可变
+桨距角和塔架前后位移。采用标准化输出以促进控
+制器的设计，并且最终输出选取可运行控制器的值。
+该训练过程的重点是确定RBF神经网络的中心、方
+差和学习权重。在训练过程中，更新步长设置为     
+2 000，采样时间
+T=0.012 5 s ，这与整个MATLAB/ 
+Simulink 2023仿真系统中使用的时间步长一致。 
+首先，随机选取h个聚类中心进行初始化，通过
+迭代优化不断更新聚类中心，并将数据点重新分配
+到最近的聚类中心，直至获得最优的聚类效果。对
+于高斯核的径向基函数，使用式（14）确定方差。 
+ 
+max
+2
+1, 2, ,
+i
+c
+h
+ih
+σ■ =|■
+| =■ …
+ （14） 
+式中：cmax为所选取中心点之间的最大距离。 
+使用k-means算法对输入数据进行聚类来确定
+隐藏神经元的中心。然后计算每个聚类中心到其分
+配的数据点的平均距离，用σ表示。算法实现的具体
+步骤如下： 
+1）随机初始化聚类中心和权重矩阵。 
+2）进入循环并检查是否有剩余数据需要处理。 
+3）根据式（13）计算隐含神经元的激活值和输
+出值。 
+4）根据式（14）计算均方误差。若均方误差超
+过1，则遍历每个数据点以更新中心。 
+5）评估激活值并更新临时聚类中心。 
+6）返回至步骤3）并重复计算，直到聚类中心
+和权重满足指定条件。 
+已知隐含层基函数的中心与方差后，使用最小
+二乘法求解线性方程组，并计算出权重向量。将隐
+藏层获取输出并与权重向量线性组合以找到实现目
+标值的增益，并与独立变桨控制器结合选择输出合
+适的工作点。RBF神经网络算法实现流程见图3。 
+图 3  RBF 神经网络算法实现流程图 
+Fig. 3  Flowchart of Implementation of RBF Neural Network Algorithm
+3.2  自适应独立变桨控制系统设计 
+风电机组在运行过程中，风速的变化会引起气
+动载荷的变化，从而影响风力机的稳定性和瞬态响
+应。尤其是在阵风或极端气候条件下，风速的快速
+变化可能导致机械结构承受较大冲击，甚至造成疲
+劳损伤。因此，使用增益调度控制在不同风速下设
+计不同的控制器，并根据风速改变控制器增益，以
+利用一系列最能代表风电机组的线性化模型。用于
+设计各个独立变桨控制器的线性模型是从表 1所示
+的不同工作点的非线性风电机组模型（1）中提取出
+来的。恒定的风速和相关的叶片桨距角定义了用于
+获得每个独立变桨控制器的线性模型工作点。 
+ 
+
+
+PAGE 5
+姜自国等，基于全状态反馈的独立变桨自适应控制策略 
+                                                                                                — 181 —   
+表 1  不同工作点 IPC 控制器设计 
+Tab. 1  IPC Controller Design for Different Working Points 
+控制器 风速/(m/s) 桨距角/(°) 转子速度/(r/min) 
+1 12  3.83 12.1 
+2 14  8.72 12.1 
+3 16 12.06 12.1 
+4 18 14.92 12.1 
+5 20 17.47 12.1 
+6 22 19.94 12.1 
+7 24 22.35 12.1 
+ 
+表1在风速12 m/s ～25 m/s 的区域内分别设计 7
+个独立变桨控制器，为获取工作点增益，引入径向
+基函数神经网络来预测逼近线性工作点。为更好地
+与增益调度相结合，选用统一的桨距角和塔架前后
+位移2个参数作为径向基神经网络的输入来预测风
+电机组适合运行的工作点。2个调度参数都可以直接
+由转子速度得出，从线性化中获取参数值，并将其
+作为径向神经网络的输入x
+RBF：
+ 
+0
+RBF
+3.960 8.520 11.80 14.57 17.63 19.82 22.36
+0.307 0.237 0.201 0.178 0.152 0.136 0.113
+β
+γ
+■■ ■■==|| ||■■■■
+x  （15） 
+ 
+式中：β0为统一变桨距角；γ为塔架前后位移。 
+选择高斯函数作为径向基函数进行神经网络训
+练，为了更容易选取控制器，将输出设置为开启控
+制器的值，具体范围从(1, 7)。将训练完成的神经网
+络模型导成Simulink可视化模型，以便与独立变桨
+控制器结合调用。 
+独立变桨控制系统的结构见图4。
+ 
+图 4  RBF 神经网络独立变桨控制系统框图 
+Fig. 4  Block Diagram of RBF Neural Networ k Independent Variable Pitch Control System
+扰动校正状态反馈控制回路经MBC变换，将测
+量输出转子速度通过低通滤波器并用作控制器的输
+入，控制器根据式（ 10）和式（ 11）更新输出 Δβc
+和Δβs。将IPC控制器组与RBF神经网络训练回路组
+合以形成自适应独立变桨控制（ Adaptive 
+Independent Pitch Control, AIPC），输出经MBC逆变
+
+
+PAGE 6
+海洋工程 
+— 182 —                                                                                                
+换后与桨距角稳态工作点参考值βref相加。经过桨距
+角饱和模块和速度限制模块，获得桨距输入信号β1、
+β2、β3。独立变桨距角修正统一变桨距信号以产生用
+于FAST风力涡轮机模型的控制输入。由于IPC控制
+增益是为确保闭环稳定性和针对特定目标的控制方
+法设计的，因此其保证了 RBF+AIPC组合控制策略
+的鲁棒性和稳定性。零极点对比见图5。 
+ 
+图 5  零极点对比图 
+Fig. 5  Zero-Pole Contrast Diagram 
+4  仿真试验与结果分析 
+4.1  独立变桨控制仿真分析 
+风力发电机组的状态空间控制精度与建模的动
+态状态、数量和种类相关。选用 NREL 5 MW 风力
+机模型进行仿真。该模型仿真参数见表2[16]。 
+表 2  5 MW 风电机组仿真参数 
+Tab. 2  Simulation Parameters of 5 MW Wind Turbine 
+参数 取值 单位 
+额定功率 5 MW 
+轮毂高度 90 m 
+风轮直径 126 m 
+轮毂质量 56 780 kg 
+轮毂半径 1.5 m 
+塔架高度 87.4 m 
+切入风速 3 m/s 
+切除风速 25 m/s 
+额定风速 11.4 m/s 
+风轮额定转速 12.1 r/min 
+齿轮箱增速比 19 7 ∶  — 
+桨距角 0 ～90 (°) 
+发电机额定转矩 43 093.6 N/m 
+发电机额定转速 1 173.7 r/min 
+ 
+相对于9状态模型的控制系统，本文选用的11状
+态模型的控制系统考虑了塔架的阻尼力。为减少风
+力机塔架的载荷并进行主动控制，在9状态模型基础
+上增加2种状态：塔架的前后位移及其导数。因此，
+得到了一个11状态模型。状态矩阵 A为11×11矩阵，
+输入矩阵B为11×3矩阵。分析状态矩阵A给出开环极
+点 −0.37、 1.9±13.8i、 −2.03±4.22i、 −2.04±2.79i、
+−2.05±5.32i和−0.13±2.08i。 
+分析开环极点的特征向量，经 LQR控制优化，
+得出控制器增益Kx是3×11的矩阵，在复杂的平面中
+将极点进一步向左移动，以改善阻尼和瞬时响应，
+从而得出系统的闭环极点。系统极点配置见表3。 
+表 3  系统极点配置 
+Tab. 3  System Pole Assignment 
+系统模态 LQR 极点配置前 LQR 极点配置后 
+转子转速 −0.37 −0.6 
+传动链模态 1.9±13.8i −1.92±13.86i 
+叶片 1 
+挥舞模态 −2.03±4.22i −2.04±2.79i 
+叶片 2 
+挥舞模态 −2.04±2.79i −2.05±5.32i 
+叶片 3 
+挥舞模态 −2.05±5.32i −2.09±4.25i 
+塔架前后 
+模态 −0.13±2.08i −0.67±2.13i 
+ 
+为实现全状态反馈控制，必须测量全状态反馈
+控制律式（11）中包含的所有状态。这在现实应用
+中是难以实现的，因此设计一个状态观测器来执行
+与状态反馈控制器相同的功能。关于观测器设计可
+查看
+3.2节。选用闭环系统状态的极点位置分别为
+−0.6、 −0.67±2.13i、 −1.92±13.86i、 −2.04±2.79i、
+−2.05±5.32i和−2.09±4.25i。选择状态估计器极点，
+使得其在复平面中的位置比被估计的状态更靠左。
+经LQR控制优化，得出控制器增益Kd的3×11矩阵。
+得出系统估计的闭环极点位置是−0.15、−1.54±2.39i、
+−1.86±13.84、−1.94±4.27i、−2.04±2.81i和−2.05±5.32i。 
+根据系统估计闭环极点位置，推导出系统闭环
+传递函数为
+() () () ( ) ( ) ( ) ( )
+() () ( ) () () ( )
+22 2 2 2
+22 222
+0.1 3 8.01 3.6 196.44 3.8 23.49 4 11.84 4 33.89
+0.15 3.08 8.976 3.72 191.55 3.88 21.83 4.08 11.40 4.1 33.21
+ss s s s s s s s s s
+Ts
+ss s s s s s s s s s
+++ + + + + + + + + +
+=
+++ + + + + + + + + +
+ 
+（16） 
+ 
+根据传递函数画出系统伯德图并对其进行分析。 由图6可知，在相位接近 −180°的频率处，幅值
+
+
+PAGE 7
+姜自国等，基于全状态反馈的独立变桨自适应控制策略 
+                                                                                                — 183 —   
+曲线明显高于0 dB线，表明系统具有正的增益裕度；
+在进入高频段时，幅值开始下降，表明系统对高频
+信号的增益较低，有助于抑制高频干扰。分析图 7
+可得，在幅值穿过0 dB线的频率处，相位曲线明显
+高于−180°，表明系统具有正的相位裕度，综上可得
+系统的稳定性较好。 
+           
+图 6  幅频特性曲线                          图 7  相频特性曲线 
+Fig. 6  Amplitude Frequency Characteristic Curve    Fig. 7  Phase Frequency Characteristic Curve 
+为评估在改变工作点时 DAC-IPC控制器的闭环
+控制性能，使用图8所示的阶跃风。轮毂高度风速为
+14 m/s～22 m/s，步长为2 m/s，仿真时间为200 s。 
+具体仿真结果见图8和图9，其能够非常平稳地
+调节转子转速，使转子转速保持在12.1 r/min，对风
+速变化具有一定的鲁棒性。同时，桨距角保持在合
+理波动范围内。此外，还评估了塔架的结构载荷缓
+解性能。
+ 
+        
+图 8  阶跃风                                        图 9  转子速度 
+F i g .  8   S t e p  W i n d                                      F i g .  9   R o t o r  S p e e d  
+ 
+图10为桨距角时间变化曲线。图 11为塔架俯仰
+弯矩变化曲线。如图11所示，与9状态控制器相比，
+使用11状态控制器能显著减小塔架振动。因此，
+DAC-IPC控制器不仅能够调节转子的转速，还能有
+效减小塔架的载荷。
+        
+图 10  桨距角                                 图 11  塔架俯仰弯矩 
+F i g .  1 0   B l a d e  P i t c h  A n g l e                        F i g .  1 1   T o w e r  P i t c h i n g  M o m e n t
+
+
+PAGE 8
+海洋工程 
+— 184 —                                                                                                
+为验证RBF神经网络自适应独立变桨控制器，
+实施2种不同的方案来评估控制器的可行性。第一种
+方案为DLC1.1工况，根据国际电工委员会 61400-1
+标准，用Turbsim生成不同风速、湍流强度和随机种
+子组合的湍流风。将湍流风应用于风电机组中，并
+分析其在湍流场运行时的响应并评估叶片和塔架的
+疲劳载荷。第二种方案为
+DLC1.3工况，其由IECWind
+生成的极端工作阵风（EOG）组成，其中阵风发生
+在风电机组的切入和切出速度内，以便评估其动态
+特性。 
+4.2  RBF-AIPC 的 DLC1.1 工况分析 
+利用TurbSim生成湍流风模型。仿真选用的湍流
+风见图12，其平均风速为16 m/s，湍流强度为14.9%，
+风剪切系数为0.2，仿真时间为400 s。
+         
+图 12  湍流风                                          图 13  转子速度 
+F i g .  1 2   T u r b u l e n t  W i n d                                    F i g .  1 3   R o t o r  S p e e d
+图12中的湍流风速剧烈波动，变化范围较大，
+这反映了风力机运行条件的不确定性，并激发了变
+桨系统的非线性特性。基于16 m/s的平均风速，并
+使用线性模型设计单独的 IPC控制器试验，以评估
+RBF-AIPC控制策略的有效性。如图13和图14所示，
+与基准控制器和 DAC-IPC控制器相比，所提出的
+RBF神经网络自适应独立变桨控制器能够调节转子
+转速在12.1 r/min，并减少转子转矩波动，从而保持
+发电机的稳定运行。 
+ 
+图 14  转子转矩 
+Fig. 14  Rotor Torque  
+ 
+塔架减载性能见图 15。与基准控制器相比，
+DAC-IPC控制器和 RBF-AIPC控制器的塔架弯矩波
+动显著减轻，RBF-AIPC控制器相对于DAC-IPC控制
+器的标准差降低了31.61%，显著提升了塔架负载缓
+解性能。叶片根部挥舞弯矩控制性能表现见图16。
+与基准控制器和 DAC-IPC控制器相比， RBF-AIPC
+控制器的叶片根部挥舞力矩标准差分别降低了
+13.89%和38.48%。 
+ 
+图 15  塔架俯仰弯矩 
+Fig. 15  Tower Pitching Moment 
+ 
+图 16  叶片根部挥舞弯矩 
+Fig. 16  Bladed F-W Bending Moment 
+ 
+表 4为在不同控制器下塔架俯仰弯矩和叶片根
+部挥舞弯矩的控制性能指标。 
+
+
+PAGE 9
+姜自国等，基于全状态反馈的独立变桨自适应控制策略 
+                                                                                                — 185 —   
+表 4  控制性能指标 
+Tab. 4  Control Performance Index 
+参数 控制器 平均值 标准差 
+塔架俯仰弯矩/104 
+基准控制器 4.910 2.872 
+DAC+IPC 3.992 1.626 
+RBF+AIPC 4.118 1.112 
+叶片根部挥舞弯矩 
+基准控制器 7 260 3 643 
+DAC+IPC 5 919 3 137 
+RBF+AIPC 5 655 2 241 
+ 
+4.3  RBF-AIPC 的 DLC1.3 工况分析 
+利用IECWind生成的极端工作阵风见图 17，仿
+真时间为200 s，仿真时间为105 s时遇到极端风，风
+速突然增大。 
+图18和图19显示了在极端风力条件下转子速度
+和转矩随时间的变化。 
+ 
+图 17  极端工作阵风 
+Fig. 17  Extreme Work Gusts 
+ 
+图 18  转子速度 
+Fig. 18  Rotor Speed 
+相关统计分析表明，与基准控制器和 DAC-IPC
+控制器相比，该转子速度的标准差分别降低了44.38%
+和16.09%，RBF-AIPC控制器的转子转矩波动较小，
+且能够迅速恢复，基准控制器表现出更大的过冲和
+更慢的动态响应，而DAC-IPC控制器表现出更好的
+动态性能，但具有显著的稳态误差。虽然RBF-AIPC
+控制器也具有一定的稳态误差，但其动态响应比
+DAC-IPC控制器快。表5给出了不同控制器在遭遇极
+端风况下的比较参数。 
+以上结果表明，所提出的控制器具有较好自适
+应和抗干扰能力，能够有效维持发电机的运行。图
+18和图19给出了叶尖表面的内、外弯曲位移的反应。 
+表 5  转子控制性能指标 
+Tab. 5  Rotor Control Performance Index 
+参数 控制器 最大值 最小值 
+转子 
+速度/ 
+(r/min) 
+基准控制器 14.08 10.61 
+DAC-IPC 13.77 11.47 
+RBF-AIPC 13.59 11.66 
+转子 
+转矩/ 
+(kN·m) 
+基准控制器 4 838 3 140 
+DAC-IPC 4 802 3 454 
+RBF-AIPC 4 660 3 959 
+ 
+图 19  转子转矩 
+Fig. 19  Rotor Torque 
+ 
+如图20所示，在3个控制器之间，叶尖表面的内
+部弯曲位移的最大值没有显著差异。 
+ 
+图 20  叶尖面内弯曲位移 
+Fig. 20  Tip Surface Bending Displacement 
+ 
+然而，图21表明，DAC-IPC控制器的外部位移
+的最大值波动较为显著。所提出的控制器与基准控
+制器相比，叶尖面外弯曲位移的标准偏差降低了
+61.3%。这表明了在遭遇极端风况条件下， 该系统的
+鲁棒性更强，能有效缓解叶片的波动和冲击载荷。 
+
+
+PAGE 10
+海洋工程 
+— 186 —                                                                                                
+ 
+图 21  叶尖面外弯曲位移 
+Fig. 21  Outward Bendi ng Displacement  
+of Blade Tip Surface 
+ 
+塔架减载性能见图 22和图 23。与基准控制器相
+比，RBF-AIPC 控制器的塔架纵向载荷标准差降低
+50.92%，显著提升塔架对冲击负载的缓解性能。表
+明 RBF-AIPC 控制器在极端风干扰期间，能有效减
+少塔架不平衡载荷和振动，增强塔架抗干扰性能。 
+ 
+图 22  塔架俯仰弯矩                                    
+Fig. 22  Tower Pitching Moment      
+ 
+图 23  塔架纵向载荷 
+Fig. 23  Longitudinal Load of Tower Frame 
+ 
+表6为叶尖弯曲位移控制性能指标。表 7为塔基
+控制性能指标。 
+ 
+表 6  叶尖弯曲位移控制性能指标 
+Tab. 6  Performance Index of Tip Bending 
+Displacement Control 
+参数 控制器 最大值 最小值 
+面内弯曲 
+位移 
+基准控制器  7.603 −0.244 
+DAC-IPC  7.431 −1.471 
+RBF-AIPC  7.412  2.120 
+面外弯曲 
+位移 
+基准控制器  0.086 −1.481 
+DAC-IPC  0.532 −1.481 
+RBF-AIPC −0.517 −1.217 
+表 7  塔基控制性能指标 
+Tab. 7  Tower Control Performance Indicators 
+参数 控制器 最大值 最小值 
+塔架俯仰
+弯矩/104 
+基准控制器   12.25  −2.39 
+DAC-IPC   12.43  −4.59 
+RBF-AIPC    9.99   2.64 
+塔架纵向 
+载荷 
+基准控制器 1 391.00 −274.4 
+DAC-IPC 1 409.00 −514.4 
+RBF-AIPC 1 114.00  296.6 
+ 
+5  结论 
+为提高系统的稳定性和鲁棒性，采用多目标控
+制策略，并综合考虑转子转速波动、塔架和叶片载
+荷，提出了一种基于全状态反馈和扰动校正的独立
+变桨自适应控制策略，建立合适的线性时不变状态
+空间方程，采用扰动校正控制来消除风扰动对系统
+的影响。此外，针对不同的工作点，设计一组
+IPC
+控制器，且每个IPC控制器都满足在高于额定运行的
+指定风速范围内有效。采用RBF神经网络对调度参
+数进行训练，两者结合形成一个自适应控制回路。
+仿真结果表明，该策略在减小结构载荷和控制速度
+方面具有优越的综合性能。对风电机组建模，其误
+差和非线性都具有鲁棒性，能较好地适应由风扰动
+引起的工作点变化，同时降低了塔架和叶片载荷，
+提高了风电机组运行的稳定性。
+ 
+本文的主要局限性在于控制器设计过程中使用
+线性化降阶模型，不能完全考虑闭环系统的稳定性
+和不确定性，且未详细分析非结构化不确定性。在
+实际风电机组操作中，叶片桨距致动器的调整速率
+是至关重要的，尤其是在高风速和湍流条件下。未
+来的工作可以探索使用鲁棒控制器和开发适当的加
+权函数，以降低叶片中的
+1P频率并增强控制性能。
+此外，为了更好地表征不确定性，未来的研究可纳
+入额外的系统参数不确定性，特别是风电机组在额
+定功率以下运行时，以增强控制鲁棒性。
+ 
+
+
+PAGE 11
+姜自国等，基于全状态反馈的独立变桨自适应控制策略 
+                                                                                                — 187 —   
+参考文献： 
+[1] LIO H W. Blade Pitch Control for Wind Turbine Load 
+Reductions[M]. Berlin: Springer International 
+Publishing, 2018. 
+[2] LIO W H, JONES B L, ROSSITER J A. Estimation and 
+Control of Wind Turbine Tower Vibrations Based on 
+Individual Blade-Pitch Strategies[J]. IEEE Transactions 
+on Control Systems Technology, 2019, 27(4): 
+1820-1828.  
+[3] 孙欣宇, 向东, 丁伟, 等. 基于麻雀搜索算法的风电
+机组独立变桨控制研究[J]. 太阳能学报, 2023, 44(10): 
+266-274. 
+SUN X Y，XIANG D，DING W，et al. Research on 
+Independent Pitch Control of Wind Turbine Based on 
+Sparrow Search Algorithm[J]. Acta Energiae Solaris 
+Sinica, 2023, 44(10): 266-274. 
+[4] 周腊吾, 邓宁峰, 陈浩, 等. 基于 ACA-PID 算法的风
+机独立变桨控制 [J]. 电力系统保护与控制 , 2016, 
+44(15): 99-105. 
+ ZHOU L W, DENG N F, CHEN H, et al. Individual 
+Pitch Control Strategy Based on ACA-PID Controller in 
+Wind Turbine[J]. Power System Protection and Control, 
+2016, 44(15): 99-105.  
+[5] 曾冰, 黄凌翔, 彭郎军, 等. 基于鲸鱼群算法的 PID
+独立变桨控制参数整定方法 [J]. 船舶工程 , 2020, 
+42(增刊 1): 550-553. 
+ ZENG B, HUANG L X, PENG L J, et al. Tuning 
+Method of PID Independent Pitch Control Parameters 
+Based on Whale Swarm Algorithm[J]. Ship Engineering, 
+2020, 42(Suppl. 1): 550-553.  
+[6] 刘颖明, 张书源, 王晓东, 等. 基于遗传粒子群算法
+风电机组变速与变桨系统 PI 控制器设计[J]. 科学技
+术与工程, 2023, 23(31): 13375-13386. 
+ LIU Y M, ZHANG S Y , WANG X D, et al. Design of PI 
+Controller for Wind Turbine Variable Speed and 
+Variable Pitch System Based on Genetic Particle Swarm 
+Optimization Algorithm[J]. Science Technology and 
+Engineering, 2023, 23(31): 13375-13386.  
+[7] 田德, 方建驹, 刘枫, 等. 大型风电机组模型预测独
+立变桨控制器设计 [J]. 太阳能学报 , 2022, 43(4): 
+461-467. 
+ TIAN D ，FANG J J ，LIU F, et al. Design of Model 
+Predictive Individual Blade Pi tch Controller for Large 
+Wind Turbines[J]. Acta Energiae Solaris Sinica, 2022, 
+43(4): 461-467. 
+[8] DO M H, SÖFFKER D. Wind Turbine Robust 
+Disturbance Accommodating Control Using Non- 
+Smooth H
+∞ Optimization[J]. Wind Energy, 2021, 25(1): 
+107-124.  
+[9] IMRAN R M, AKBAR HUSSAIN D M, SOLTANI M. 
+DAC with LQR Control Design for Pitch Regulated 
+Variable Speed Wind Turbine[C]//2014 IEEE 36th 
+International Telecommunications Energy Conference. 
+2014. 
+[10] GIRSANG I P, DHUPIA J S. Collective Pitch Control of 
+Wind Turbines Using St ochastic Di sturbance 
+Accommodating Control[J]. Wind Eng, 2013, 37(5): 
+517-533. 
+[11] NOV AES MENEZES E J, ARAÚJO A M, ROHATGI J 
+S, et al. Active Load Control of Large Wind Turbines 
+Using State-Space Met hods and Disturbance 
+Accommodating Control[J]. Energy, 2018, 150: 
+310-319.  
+[12] WANG N, WRIGHT A D, JOHNSON K E. Independent 
+Blade Pitch Controller Design for a Three-Bladed 
+Turbine Using Disturbance Accommodating 
+Control[C]//2016 American Control Conference (ACC). 
+2016.  
+[13] WANG N, WRIGHT A D, BALAS M J. Disturbance 
+Accommodating Control Design for Wind Turbines 
+Using Solvability Conditions [J]. Journal of Dynamic 
+Systems, Measurement, and Control, 2017, 139(4): 
+041007.  
+[14] ABBAS J N, ZALKIND S D, LUCY P, et al. A 
+Reference Open-Source Controller for Fixed and 
+Floating Offshore Wind Turbines[J]. Wind Energy 
+Science, 2022, 7(1): 53-73. 
+[15] 刘军, 张泽秋, 甘乾煜, 等. 基于随机干扰校正的风
+力机独立变桨优化控制 [J]. 控制理论与应用 , 2025, 
+42(3): 635-641. 
+LIU J, ZHANG Z Q, GAN Q Y , et al. Optimal Control 
+of Wind Turbine Independent Pitch Based on Random 
+Disturbance Correction[J]. Control Theory and 
+Applications, 2025, 46(3): 635-641. 
+[16] KIPCHIRCHIR E, DO M H, NJ IRI J G, et al. Adaptive 
+Robust Observer-Based Control for Structural Load 
+Mitigation and Speed Regulation in Commercial Wind 
+Turbines[J]. IEEE Access, 2024, 12: 38335-38350. 
+ 

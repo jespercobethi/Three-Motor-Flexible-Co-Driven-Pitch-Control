@@ -1,0 +1,32 @@
+{
+  "checker": "ars-acronym-check/1.0",
+  "input": "paper_rewrite_20261008\\phase5_abstract\\abstract.md",
+  "input_sha256": "9bf782f1a949afcf165ed8f0aa804705a03b1f8052adcea1a5390a9a904da32c",
+  "status": "checked",
+  "allowlist": {
+    "default": 29,
+    "user": []
+  },
+  "coverage": {
+    "body": "not_requested",
+    "abstract_en": "checked",
+    "abstract_zh": "checked"
+  },
+  "scope_lines": {
+    "abstract_en": [
+      [
+        8,
+        11
+      ]
+    ],
+    "abstract_zh": [
+      [
+        2,
+        6
+      ]
+    ]
+  },
+  "unread_sections": [],
+  "coverage_limits": [],
+  "findings": []
+}

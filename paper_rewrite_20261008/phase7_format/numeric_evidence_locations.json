@@ -1,0 +1,2045 @@
+{
+ "schema": "static_numeric_evidence_locations_v1",
+ "audit_date": "2026-10-09",
+ "verification_status": "ANALYZED",
+ "manuscript": "C:/Users/xuan1/Documents/ChatGPT/三电机驱动/paper_rewrite_20261008/deliverables/三电机共同叶片变桨协调控制论文_20261009.md",
+ "manuscript_sha256": "3adf0cfd7544cca79a4ff269b93ec4b13dd27780437d05f04cc61bb6932dba68",
+ "source_root": "D:/Three motors journal/results/s7_reproduce_20261008_122133_202/paper/",
+ "historical_root": "D:/Three motors journal/results/",
+ "source_path_rule": "Relative source paths resolve from source_root; historical: paths resolve from historical_root; ZIP row_selector identifies read-only archived entry.",
+ "scope": "Shared-context machine audit of existing Markdown/CSV/archived source expressions; no MATLAB, simulation, bootstrap, changed definition, new experiment estimate, manuscript edit, or old raw MAT verification.",
+ "status_counts": {
+  "MATCH_ARCHIVED_SPEC": 13,
+  "MATCH": 200,
+  "MATCH_RECORD": 6,
+  "UNVERIFIED_OLD_RAW": 5,
+  "UNVERIFIED_PHYSICAL_CONVENTION": 1
+ },
+ "checks": [
+  {
+   "claim": "表1 L68 极对数p",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.p",
+   "full_value": "3",
+   "display_value": "3",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L69 相电阻Rₛ",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.Rs",
+   "full_value": "0.0313903",
+   "display_value": "0.0313903",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L70 电感Lᵈ、Lᑫ",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.Ld;p.Lq",
+   "full_value": "1.29424/(2*pi*58);1.35672/(2*pi*58)",
+   "display_value": "1.29424/(2π·58)、1.35672/(2π·58)",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L71 磁链ψ",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.psi",
+   "full_value": "136.189*sqrt(2/3)/(2*pi*58)",
+   "display_value": "136.189√(2/3)/(2π·58)",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L72 减速比N",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.N",
+   "full_value": "600",
+   "display_value": "600",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L73 电机惯量J、摩擦b",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.J;p.b",
+   "full_value": ".06;.002",
+   "display_value": "0.06、0.002",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L74 叶片惯量Jᵦ、摩擦bᵦ",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.Jbeta;p.bbeta",
+   "full_value": "1e5;3000",
+   "display_value": "100000、3000",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L75 支路刚度k、阻尼c",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.k;p.c",
+   "full_value": "2e7;2e5",
+   "display_value": "2×10⁷、2×10⁵",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表1 L76 名义母线电压、电流参考界",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m",
+   "field": "p.Udc;p.Imax",
+   "full_value": "200;80",
+   "display_value": "200、80",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表3 L334 容量投影主从PI角度均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=master_capacity_pi;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.140470187373143",
+   "display_value": "0.140470",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L334 容量投影主从PI份额均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=master_capacity_pi;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "816.784913135841",
+   "display_value": "816.785",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L334 容量投影主从PI有限轨迹数",
+   "source": "method_summary.csv",
+   "row_selector": "method=master_capacity_pi;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L334 容量投影主从PI协议失败数",
+   "source": "failure_counts.csv",
+   "row_selector": "method=master_capacity_pi",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L335 容量投影偏差耦合适配角度均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=v2_capacity_adapted;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.110199471756593",
+   "display_value": "0.110199",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L335 容量投影偏差耦合适配份额均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=v2_capacity_adapted;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "2972.75066796283",
+   "display_value": "2972.751",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L335 容量投影偏差耦合适配有限轨迹数",
+   "source": "method_summary.csv",
+   "row_selector": "method=v2_capacity_adapted;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L335 容量投影偏差耦合适配协议失败数",
+   "source": "failure_counts.csv",
+   "row_selector": "method=v2_capacity_adapted",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L336 容量投影均衡PI角度均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=balance_capacity_pi;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.172605695351115",
+   "display_value": "0.172606",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L336 容量投影均衡PI份额均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=balance_capacity_pi;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "2878.04957191142",
+   "display_value": "2878.050",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L336 容量投影均衡PI有限轨迹数",
+   "source": "method_summary.csv",
+   "row_selector": "method=balance_capacity_pi;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L336 容量投影均衡PI协议失败数",
+   "source": "failure_counts.csv",
+   "row_selector": "method=balance_capacity_pi",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L337 共同强静态分配角度均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=static_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.0645888455002137",
+   "display_value": "0.064589",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L337 共同强静态分配份额均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=static_capacity_ladrc;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "1196.60314223209",
+   "display_value": "1196.603",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L337 共同强静态分配有限轨迹数",
+   "source": "method_summary.csv",
+   "row_selector": "method=static_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L337 共同强静态分配协议失败数",
+   "source": "failure_counts.csv",
+   "row_selector": "method=static_capacity_ladrc",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L338 共同动态分配角度均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=dynamic_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.0645845104389052",
+   "display_value": "0.064585",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L338 共同动态分配份额均值",
+   "source": "method_summary.csv",
+   "row_selector": "method=dynamic_capacity_ladrc;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "800.742371637554",
+   "display_value": "800.742",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L338 共同动态分配有限轨迹数",
+   "source": "method_summary.csv",
+   "row_selector": "method=dynamic_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表3 L338 共同动态分配协议失败数",
+   "source": "failure_counts.csv",
+   "row_selector": "method=dynamic_capacity_ladrc",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L366 冻结动态分配角度均值",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=dynamic_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.0625983437899126",
+   "display_value": "0.062598344",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L366 冻结动态分配份额均值",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=dynamic_capacity_ladrc;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "783.950892769696",
+   "display_value": "783.950893",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L366 冻结动态分配有限轨迹数",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=dynamic_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L366 冻结动态分配协议失败数",
+   "source": "phase96_n40/failure_counts.csv",
+   "row_selector": "method=dynamic_capacity_ladrc",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L367 历史零增益回算记忆版角度均值",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=observer_torque_pi_v2_ext;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.0626007559734397",
+   "display_value": "0.062600756",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L367 历史零增益回算记忆版份额均值",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "1149.72865286557",
+   "display_value": "1149.728653",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L367 历史零增益回算记忆版有限轨迹数",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=observer_torque_pi_v2_ext;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L367 历史零增益回算记忆版协议失败数",
+   "source": "phase96_n40/failure_counts.csv",
+   "row_selector": "method=observer_torque_pi_v2_ext",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L368 无分配积分纯前馈角度均值",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "mean",
+   "full_value": "0.062601494601543",
+   "display_value": "0.062601495",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L368 无分配积分纯前馈份额均值",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "mean",
+   "full_value": "1140.70078742523",
+   "display_value": "1140.700787",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L368 无分配积分纯前馈有限轨迹数",
+   "source": "phase96_n40/method_summary.csv",
+   "row_selector": "method=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "finiteN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表4 L368 无分配积分纯前馈协议失败数",
+   "source": "phase96_n40/failure_counts.csv",
+   "row_selector": "method=capacity_feedforward_v3",
+   "field": "any",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L293 主试验S6确认规模",
+   "source": "../rebuilt_paired_metrics.csv",
+   "row_selector": "group by case_id;method_id",
+   "field": "uniqueCases;uniqueMethods",
+   "full_value": "200 groups x 5 methods = 1000 rows",
+   "display_value": "200组×5方法",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L293 主试验S6样本种子规则",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+study/sample.m",
+   "field": "seed=base.test+index",
+   "full_value": "930400+[1..200]",
+   "display_value": "930401～930600",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表2 L293 主试验S6重采样种子",
+   "source": "primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "bootstrapSeed",
+   "full_value": "930999",
+   "display_value": "930999",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L294 补充Phase94确认规模",
+   "source": "phase94_n40/paired_metrics_copy.csv",
+   "row_selector": "group by case_id;method_id",
+   "field": "uniqueCases;uniqueMethods",
+   "full_value": "40 groups x 3 methods = 120 rows",
+   "display_value": "40组×3方法",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L294 补充Phase94样本种子规则",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=run_phase94_sample.m",
+   "field": "seed=base.test+index",
+   "full_value": "941400+[1..40]",
+   "display_value": "941系列",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表2 L294 补充Phase94重采样种子",
+   "source": "phase94_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg",
+   "field": "bootstrapSeed",
+   "full_value": "941999",
+   "display_value": "941999",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L295 补充Phase95确认规模",
+   "source": "phase95_n40/paired_metrics_copy.csv",
+   "row_selector": "group by case_id;method_id",
+   "field": "uniqueCases;uniqueMethods",
+   "full_value": "40 groups x 3 methods = 120 rows",
+   "display_value": "40组×3方法",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L295 补充Phase95样本种子规则",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=run_phase95_sample.m",
+   "field": "seed=base.test+index",
+   "full_value": "951400+[1..40]",
+   "display_value": "951系列",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表2 L295 补充Phase95重采样种子",
+   "source": "phase95_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg",
+   "field": "bootstrapSeed",
+   "full_value": "951999",
+   "display_value": "951999",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L296 补充Phase96确认规模",
+   "source": "phase96_n40/paired_metrics_copy.csv",
+   "row_selector": "group by case_id;method_id",
+   "field": "uniqueCases;uniqueMethods",
+   "full_value": "40 groups x 3 methods = 120 rows",
+   "display_value": "40组×3方法",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表2 L296 补充Phase96样本种子规则",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=run_phase96_sample.m",
+   "field": "seed=base.test+index",
+   "full_value": "961400+[1..40]",
+   "display_value": "961系列",
+   "status": "MATCH_ARCHIVED_SPEC"
+  },
+  {
+   "claim": "表2 L296 补充Phase96重采样种子",
+   "source": "phase96_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "bootstrapSeed",
+   "full_value": "961999",
+   "display_value": "961999",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L376 动态减纯前馈 份额RMS/(N·m)平均差",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-356.749894655531",
+   "display_value": "−356.749895",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L376 动态减纯前馈 ciLower95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-422.605516170788",
+   "display_value": "−422.605516",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L376 动态减纯前馈 ciUpper95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "-292.461064599162",
+   "display_value": "−292.461065",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L376 动态减纯前馈 A更差数",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "aWorseCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L376 动态减纯前馈完整分母",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L376 动态减纯前馈有限对",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L377 动态减纯前馈 角度RMSE/°平均差",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "meanDifference",
+   "full_value": "-3.15081163043841e-06",
+   "display_value": "−3.150812×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L377 动态减纯前馈 ciLower95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "ciLower95",
+   "full_value": "-9.68919201882327e-06",
+   "display_value": "−9.689192×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L377 动态减纯前馈 ciUpper95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "ciUpper95",
+   "full_value": "4.48370988538025e-06",
+   "display_value": "4.483710×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L377 动态减纯前馈 A更差数",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "aWorseCount",
+   "full_value": "11",
+   "display_value": "11",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L377 动态减纯前馈完整分母",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L377 动态减纯前馈有限对",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L378 纯前馈减记忆版 份额RMS/(N·m)平均差",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_pure_minus_memory;cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-9.02786544033978",
+   "display_value": "−9.027865",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L378 纯前馈减记忆版 ciLower95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_pure_minus_memory;cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-16.192479961338",
+   "display_value": "−16.192480",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L378 纯前馈减记忆版 ciUpper95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_pure_minus_memory;cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "-3.43391361685332",
+   "display_value": "−3.433914",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L378 纯前馈减记忆版 A更差数",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_pure_minus_memory;cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "aWorseCount",
+   "full_value": "9",
+   "display_value": "9",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L378 纯前馈减记忆版完整分母",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_pure_minus_memory;cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L378 纯前馈减记忆版有限对",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_pure_minus_memory;cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L379 动态减记忆版 份额RMS/(N·m)平均差",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_dynamic_minus_memory;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-365.77776009587",
+   "display_value": "−365.777760",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L379 动态减记忆版 ciLower95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_dynamic_minus_memory;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-430.535095470967",
+   "display_value": "−430.535095",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L379 动态减记忆版 ciUpper95",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_dynamic_minus_memory;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "-302.222742907732",
+   "display_value": "−302.222743",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L379 动态减记忆版 A更差数",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_dynamic_minus_memory;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "aWorseCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L379 动态减记忆版完整分母",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_dynamic_minus_memory;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表5 L379 动态减记忆版有限对",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary_dynamic_minus_memory;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L403 容量投影主从PI max_instantaneous_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=master_capacity_pi",
+   "field": "max_instantaneous_current_excess_A",
+   "full_value": "0.228513394269427",
+   "display_value": "0.228513",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L403 容量投影主从PI max_after_grace_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=master_capacity_pi",
+   "field": "max_after_grace_current_excess_A",
+   "full_value": "0.228513394269427",
+   "display_value": "0.228513",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L403 容量投影主从PI mean_excess_integral_A_s",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=master_capacity_pi",
+   "field": "mean_excess_integral_A_s",
+   "full_value": "0.00720025142704103",
+   "display_value": "0.007200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L403 容量投影主从PI max_trial_solver_p95_ms",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=master_capacity_pi",
+   "field": "max_trial_solver_p95_ms",
+   "full_value": "NaN",
+   "display_value": "未采集",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L404 容量投影偏差耦合适配 max_instantaneous_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=v2_capacity_adapted",
+   "field": "max_instantaneous_current_excess_A",
+   "full_value": "10.9130746237048",
+   "display_value": "10.913075",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L404 容量投影偏差耦合适配 max_after_grace_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=v2_capacity_adapted",
+   "field": "max_after_grace_current_excess_A",
+   "full_value": "0.287364860505718",
+   "display_value": "0.287365",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L404 容量投影偏差耦合适配 mean_excess_integral_A_s",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=v2_capacity_adapted",
+   "field": "mean_excess_integral_A_s",
+   "full_value": "0.00994972360652437",
+   "display_value": "0.009950",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L404 容量投影偏差耦合适配 max_trial_solver_p95_ms",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=v2_capacity_adapted",
+   "field": "max_trial_solver_p95_ms",
+   "full_value": "NaN",
+   "display_value": "未采集",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L405 容量投影均衡PI max_instantaneous_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=balance_capacity_pi",
+   "field": "max_instantaneous_current_excess_A",
+   "full_value": "1.89725418927254",
+   "display_value": "1.897254",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L405 容量投影均衡PI max_after_grace_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=balance_capacity_pi",
+   "field": "max_after_grace_current_excess_A",
+   "full_value": "0.282868251482931",
+   "display_value": "0.282868",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L405 容量投影均衡PI mean_excess_integral_A_s",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=balance_capacity_pi",
+   "field": "mean_excess_integral_A_s",
+   "full_value": "0.00723534417975261",
+   "display_value": "0.007235",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L405 容量投影均衡PI max_trial_solver_p95_ms",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=balance_capacity_pi",
+   "field": "max_trial_solver_p95_ms",
+   "full_value": "NaN",
+   "display_value": "未采集",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L406 共同强静态分配 max_instantaneous_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=static_capacity_ladrc",
+   "field": "max_instantaneous_current_excess_A",
+   "full_value": "0.306738957463438",
+   "display_value": "0.306739",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L406 共同强静态分配 max_after_grace_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=static_capacity_ladrc",
+   "field": "max_after_grace_current_excess_A",
+   "full_value": "0.306738957463438",
+   "display_value": "0.306739",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L406 共同强静态分配 mean_excess_integral_A_s",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=static_capacity_ladrc",
+   "field": "mean_excess_integral_A_s",
+   "full_value": "0.00896697058187953",
+   "display_value": "0.008967",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L406 共同强静态分配 max_trial_solver_p95_ms",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=static_capacity_ladrc",
+   "field": "max_trial_solver_p95_ms",
+   "full_value": "0.998",
+   "display_value": "0.9980",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L407 共同动态分配 max_instantaneous_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=dynamic_capacity_ladrc",
+   "field": "max_instantaneous_current_excess_A",
+   "full_value": "0.306675296526109",
+   "display_value": "0.306675",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L407 共同动态分配 max_after_grace_current_excess_A",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=dynamic_capacity_ladrc",
+   "field": "max_after_grace_current_excess_A",
+   "full_value": "0.306675296526109",
+   "display_value": "0.306675",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L407 共同动态分配 mean_excess_integral_A_s",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=dynamic_capacity_ladrc",
+   "field": "mean_excess_integral_A_s",
+   "full_value": "0.00905562114713377",
+   "display_value": "0.009056",
+   "status": "MATCH"
+  },
+  {
+   "claim": "表6 L407 共同动态分配 max_trial_solver_p95_ms",
+   "source": "constraint_cost_profile.csv",
+   "row_selector": "method=dynamic_capacity_ladrc",
+   "field": "max_trial_solver_p95_ms",
+   "full_value": "0.9187",
+   "display_value": "0.9187",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200摘要及L328/429 meanDifference",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-395.860770594535",
+   "display_value": "−395.861",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200摘要及L328/429 ciLower95",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-425.496242919208",
+   "display_value": "−425.496",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200摘要及L328/429 ciUpper95",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "-366.690950847706",
+   "display_value": "−366.691",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200 L344 角度 meanDifference，显示系数×10⁻⁶",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "meanDifference",
+   "full_value": "-4.33506130852674e-06",
+   "display_value": "−4.335×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200 L344 角度 ciLower95，显示系数×10⁻⁶",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "ciLower95",
+   "full_value": "-1.29271206552421e-05",
+   "display_value": "−12.927×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200 L344 角度 ciUpper95，显示系数×10⁻⁶",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg",
+   "field": "ciUpper95",
+   "full_value": "4.97873543190424e-06",
+   "display_value": "4.979×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200 L346 动态减容量主从份额 meanDifference",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-16.0425414982873",
+   "display_value": "−16.043",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200 L346 动态减容量主从份额 ciLower95",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-33.2071488125789",
+   "display_value": "−33.207",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200 L346 动态减容量主从份额 ciUpper95",
+   "source": "paired_comparisons.csv",
+   "row_selector": "comparisonKind=secondary;cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "1.31903237544614",
+   "display_value": "1.319",
+   "status": "MATCH"
+  },
+  {
+   "claim": "主N200 L328 方法均值之比降低33.082%",
+   "source": "result_material.md",
+   "row_selector": "Primary dynamic minus strong static paragraph",
+   "field": "ratio of method means decrease percent",
+   "full_value": "33.082043",
+   "display_value": "33.082%",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main 确认有限总轨迹数",
+   "source": "../rebuilt_paired_metrics.csv",
+   "row_selector": "all rows",
+   "field": "row_count",
+   "full_value": "1000",
+   "display_value": "1000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main L344逐样本反例",
+   "source": "../rebuilt_paired_metrics.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg;aligned by case_id",
+   "field": "count(A>B);finite pairs",
+   "full_value": "56/200",
+   "display_value": "56/200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-static_capacity_ladrc angle_rmse_deg denominatorN",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "denominatorN",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-static_capacity_ladrc angle_rmse_deg finitePairs",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "finitePairs",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-static_capacity_ladrc angle_rmse_deg excludedNonfinitePairs",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-static_capacity_ladrc angle_rmse_deg failureAffectedPairs",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-static_capacity_ladrc angle_rmse_deg bootstrapReplicates",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-static_capacity_ladrc angle_rmse_deg 区间解释",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=static_capacity_ladrc;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main L346逐样本反例",
+   "source": "../rebuilt_paired_metrics.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm;aligned by case_id",
+   "field": "count(A>B);finite pairs",
+   "full_value": "87/200",
+   "display_value": "87/200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-master_capacity_pi capacity_share_rms_Nm denominatorN",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm;comparisonKind=secondary",
+   "field": "denominatorN",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-master_capacity_pi capacity_share_rms_Nm finitePairs",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm;comparisonKind=secondary",
+   "field": "finitePairs",
+   "full_value": "200",
+   "display_value": "200",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-master_capacity_pi capacity_share_rms_Nm excludedNonfinitePairs",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm;comparisonKind=secondary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-master_capacity_pi capacity_share_rms_Nm failureAffectedPairs",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm;comparisonKind=secondary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-master_capacity_pi capacity_share_rms_Nm bootstrapReplicates",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm;comparisonKind=secondary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "main dynamic_capacity_ladrc-master_capacity_pi capacity_share_rms_Nm 区间解释",
+   "source": "paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;dynamicMethod=dynamic_capacity_ladrc;comparatorMethod=master_capacity_pi;metric=capacity_share_rms_Nm;comparisonKind=secondary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 确认有限总轨迹数",
+   "source": "phase94_n40/paired_metrics_copy.csv",
+   "row_selector": "all rows",
+   "field": "row_count",
+   "full_value": "120",
+   "display_value": "120",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg逐样本aWorseCount",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "aWorseCount",
+   "full_value": "9",
+   "display_value": "9",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg逐样本aBetterCount",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "aBetterCount",
+   "full_value": "31",
+   "display_value": "31",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg逐样本tieCount",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "tieCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg denominatorN",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg finitePairs",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg excludedNonfinitePairs",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg failureAffectedPairs",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg bootstrapReplicates",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 angle_rmse_deg 区间解释",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm逐样本aWorseCount",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "aWorseCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm逐样本aBetterCount",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "aBetterCount",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm逐样本tieCount",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "tieCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm denominatorN",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm finitePairs",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm excludedNonfinitePairs",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm failureAffectedPairs",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm bootstrapReplicates",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 dynamic_capacity_ladrc-observer_torque_pi_v1 capacity_share_rms_Nm 区间解释",
+   "source": "phase94_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 确认有限总轨迹数",
+   "source": "phase95_n40/paired_metrics_copy.csv",
+   "row_selector": "all rows",
+   "field": "row_count",
+   "full_value": "120",
+   "display_value": "120",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg逐样本aWorseCount",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "aWorseCount",
+   "full_value": "12",
+   "display_value": "12",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg逐样本aBetterCount",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "aBetterCount",
+   "full_value": "28",
+   "display_value": "28",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg逐样本tieCount",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "tieCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg denominatorN",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg finitePairs",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg excludedNonfinitePairs",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg failureAffectedPairs",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg bootstrapReplicates",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext angle_rmse_deg 区间解释",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本aWorseCount",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "aWorseCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本aBetterCount",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "aBetterCount",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本tieCount",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "tieCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm denominatorN",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm finitePairs",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm excludedNonfinitePairs",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm failureAffectedPairs",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm bootstrapReplicates",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm 区间解释",
+   "source": "phase95_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 确认有限总轨迹数",
+   "source": "phase96_n40/paired_metrics_copy.csv",
+   "row_selector": "all rows",
+   "field": "row_count",
+   "full_value": "120",
+   "display_value": "120",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg逐样本aWorseCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "aWorseCount",
+   "full_value": "11",
+   "display_value": "11",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg逐样本aBetterCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "aBetterCount",
+   "full_value": "29",
+   "display_value": "29",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg逐样本tieCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "tieCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg denominatorN",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg finitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg excludedNonfinitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg failureAffectedPairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg bootstrapReplicates",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 angle_rmse_deg 区间解释",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=angle_rmse_deg;comparisonKind=primary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm逐样本aWorseCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "aWorseCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm逐样本aBetterCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "aBetterCount",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm逐样本tieCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "tieCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm denominatorN",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm finitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm excludedNonfinitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm failureAffectedPairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm bootstrapReplicates",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-capacity_feedforward_v3 capacity_share_rms_Nm 区间解释",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm;comparisonKind=primary",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本aWorseCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "aWorseCount",
+   "full_value": "9",
+   "display_value": "9",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本aBetterCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "aBetterCount",
+   "full_value": "21",
+   "display_value": "21",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本tieCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "tieCount",
+   "full_value": "10",
+   "display_value": "10",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm denominatorN",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm finitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm excludedNonfinitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm failureAffectedPairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm bootstrapReplicates",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 capacity_feedforward_v3-observer_torque_pi_v2_ext capacity_share_rms_Nm 区间解释",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=capacity_feedforward_v3;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_pure_minus_memory",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本aWorseCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "aWorseCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本aBetterCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "aBetterCount",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm逐样本tieCount",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "tieCount",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm denominatorN",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "denominatorN",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm finitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "finitePairs",
+   "full_value": "40",
+   "display_value": "40",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm excludedNonfinitePairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "excludedNonfinitePairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm failureAffectedPairs",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "failureAffectedPairs",
+   "full_value": "0",
+   "display_value": "0",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm bootstrapReplicates",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "bootstrapReplicates",
+   "full_value": "2000",
+   "display_value": "2000",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase96 dynamic_capacity_ladrc-observer_torque_pi_v2_ext capacity_share_rms_Nm 区间解释",
+   "source": "phase96_n40/paired_comparisons.csv",
+   "row_selector": "cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm;comparisonKind=secondary_dynamic_minus_memory",
+   "field": "coverage",
+   "full_value": "marginal_95_percent_unadjusted",
+   "display_value": "边际95%；未校正多重比较",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 L389 capacity_share_rms_Nm meanDifference",
+   "source": "phase94_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-602.846982202639",
+   "display_value": "−602.847",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 L389 capacity_share_rms_Nm ciLower95",
+   "source": "phase94_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-685.456812578022",
+   "display_value": "−685.457",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 L389 capacity_share_rms_Nm ciUpper95",
+   "source": "phase94_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "-524.297143380589",
+   "display_value": "−524.297",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 L389 angle_rmse_deg meanDifference",
+   "source": "phase94_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg",
+   "field": "meanDifference",
+   "full_value": "-8.88317317106102e-06",
+   "display_value": "−8.883×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 L389 angle_rmse_deg ciLower95",
+   "source": "phase94_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg",
+   "field": "ciLower95",
+   "full_value": "-3.80123956675995e-05",
+   "display_value": "−38.012×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase94 L389 angle_rmse_deg ciUpper95",
+   "source": "phase94_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v1;metric=angle_rmse_deg",
+   "field": "ciUpper95",
+   "full_value": "2.00086444629908e-05",
+   "display_value": "20.009×10⁻⁶",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 L391 capacity_share_rms_Nm meanDifference",
+   "source": "phase95_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-426.4031027239",
+   "display_value": "−426.403",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 L391 capacity_share_rms_Nm ciLower95",
+   "source": "phase95_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-482.645517775476",
+   "display_value": "−482.646",
+   "status": "MATCH"
+  },
+  {
+   "claim": "phase95 L391 capacity_share_rms_Nm ciUpper95",
+   "source": "phase95_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=observer_torque_pi_v2_ext;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "-367.845969543737",
+   "display_value": "−367.846",
+   "status": "MATCH"
+  },
+  {
+   "claim": "Phase96摘要及L429 meanDifference",
+   "source": "phase96_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "meanDifference",
+   "full_value": "-356.749894655531",
+   "display_value": "−356.750",
+   "status": "MATCH"
+  },
+  {
+   "claim": "Phase96摘要及L429 ciLower95",
+   "source": "phase96_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "ciLower95",
+   "full_value": "-422.605516170788",
+   "display_value": "−422.606",
+   "status": "MATCH"
+  },
+  {
+   "claim": "Phase96摘要及L429 ciUpper95",
+   "source": "phase96_n40/primary_comparison.csv",
+   "row_selector": "comparisonKind=primary;cohort=all_outcomes_finite_pairs;methodA=dynamic_capacity_ladrc;methodB=capacity_feedforward_v3;metric=capacity_share_rms_Nm",
+   "field": "ciUpper95",
+   "full_value": "-292.461064599162",
+   "display_value": "−292.461",
+   "status": "MATCH"
+  },
+  {
+   "claim": "历史C08 L411 master_torque_pi速度",
+   "source": "historical:s5_review_20260929_214704_711/failure_analysis.csv",
+   "row_selector": "case_id=C08;method=master_torque_pi",
+   "field": "peak_rpm",
+   "full_value": "700.044024280535",
+   "display_value": "700.044",
+   "status": "MATCH"
+  },
+  {
+   "claim": "历史C08 L411 equal_torque_pi速度",
+   "source": "historical:s5_review_20260929_214704_711/failure_analysis.csv",
+   "row_selector": "case_id=C08;method=equal_torque_pi",
+   "field": "peak_rpm",
+   "full_value": "734.370980025624",
+   "display_value": "734.371",
+   "status": "MATCH"
+  },
+  {
+   "claim": "历史确定性 L409 单步最大耗时",
+   "source": "historical:s5_review_20260929_214704_711/extended_metrics.csv",
+   "row_selector": "case_id=C02;method=coordinated_qp",
+   "field": "solver_max_ms",
+   "full_value": "4.7412",
+   "display_value": "4.7412",
+   "status": "MATCH"
+  },
+  {
+   "claim": "历史容量压力 L411 实际瞬时电流超限",
+   "source": "historical:capacity_stress_20260929_213700_481/metrics.csv",
+   "row_selector": "single row",
+   "field": "true_current_excess_peak_A",
+   "full_value": "12.3563350262493",
+   "display_value": "12.356",
+   "status": "MATCH"
+  },
+  {
+   "claim": "历史九类确定性诊断 L411 38/40通过且整体FAIL",
+   "source": "historical:s5_review_20260929_214704_711/metadata.json",
+   "row_selector": "primary_acceptance",
+   "field": "primary_acceptance",
+   "full_value": "38/40 FAIL retained",
+   "display_value": "38/40通过；整体失败",
+   "status": "MATCH_RECORD"
+  },
+  {
+   "claim": "附录A L462 历史复现passed",
+   "source": "../metadata.json",
+   "row_selector": "stage=S7 corrected named-comparison reconstruction",
+   "field": "passed",
+   "full_value": "663",
+   "display_value": "663",
+   "status": "MATCH_RECORD"
+  },
+  {
+   "claim": "附录A L462 历史复现total",
+   "source": "../metadata.json",
+   "row_selector": "stage=S7 corrected named-comparison reconstruction",
+   "field": "total",
+   "full_value": "663",
+   "display_value": "663",
+   "status": "MATCH_RECORD"
+  },
+  {
+   "claim": "附录A L462 历史复现source_hash_count",
+   "source": "../metadata.json",
+   "row_selector": "stage=S7 corrected named-comparison reconstruction",
+   "field": "source_hash_count",
+   "full_value": "1486",
+   "display_value": "1486",
+   "status": "MATCH_RECORD"
+  },
+  {
+   "claim": "附录A L462 历史复现evidence_number_count",
+   "source": "../metadata.json",
+   "row_selector": "stage=S7 corrected named-comparison reconstruction",
+   "field": "evidence_number_count",
+   "full_value": "636",
+   "display_value": "636",
+   "status": "MATCH_RECORD"
+  },
+  {
+   "claim": "附录A L462 历史统一测试121/121",
+   "source": "historical:s7_tests_20261008_115752_931/metadata.json",
+   "row_selector": "suite=all",
+   "field": "passed;total",
+   "full_value": "121/121",
+   "display_value": "121/121",
+   "status": "MATCH_RECORD"
+  },
+  {
+   "claim": "附录A 历史来源s6_formal_20260930_172819_449",
+   "source": "historical:s6_formal_20260930_172819_449",
+   "row_selector": "directory existence",
+   "field": "exists",
+   "full_value": "false",
+   "display_value": "当前缺失；未重新核验旧原始MAT",
+   "status": "UNVERIFIED_OLD_RAW"
+  },
+  {
+   "claim": "附录A 历史来源s6_observer_pi_full_20261001_124335_395",
+   "source": "historical:s6_observer_pi_full_20261001_124335_395",
+   "row_selector": "directory existence",
+   "field": "exists",
+   "full_value": "false",
+   "display_value": "当前缺失；未重新核验旧原始MAT",
+   "status": "UNVERIFIED_OLD_RAW"
+  },
+  {
+   "claim": "附录A 历史来源s95_pi_lowerbound_full_20261002_141721_894",
+   "source": "historical:s95_pi_lowerbound_full_20261002_141721_894",
+   "row_selector": "directory existence",
+   "field": "exists",
+   "full_value": "false",
+   "display_value": "当前缺失；未重新核验旧原始MAT",
+   "status": "UNVERIFIED_OLD_RAW"
+  },
+  {
+   "claim": "附录A 历史来源s96_pure_feedforward_full_20261007_175401_272",
+   "source": "historical:s96_pure_feedforward_full_20261007_175401_272",
+   "row_selector": "directory existence",
+   "field": "exists",
+   "full_value": "false",
+   "display_value": "当前缺失；未重新核验旧原始MAT",
+   "status": "UNVERIFIED_OLD_RAW"
+  },
+  {
+   "claim": "附录A 历史来源s5r_20260930_165438_315",
+   "source": "historical:s5r_20260930_165438_315",
+   "row_selector": "directory existence",
+   "field": "exists",
+   "full_value": "false",
+   "display_value": "当前缺失；未重新核验旧原始MAT",
+   "status": "UNVERIFIED_OLD_RAW"
+  },
+  {
+   "claim": "表1及正文磁链/转矩常数线量相量、峰值均方根约定",
+   "source": "../source_snapshot.zip",
+   "row_selector": "entry=source/+pitch/parameters.m; legacy/original/01_motor_design/motor_parameters.m",
+   "field": "electrical convention validity",
+   "full_value": "nominal conversion assumption; no identified-machine source closure",
+   "display_value": "线量均方根换算假设，来源未闭合",
+   "status": "UNVERIFIED_PHYSICAL_CONVENTION"
+  }
+ ]
+}

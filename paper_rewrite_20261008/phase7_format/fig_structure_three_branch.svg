@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8" fill="#283d50"/></marker></defs>
+<rect width="1200" height="560" fill="white"/>
+<g font-family="Microsoft YaHei, SimSun, sans-serif" text-anchor="middle" fill="#172b3c">
+<text x="600" y="38" font-size="30" font-weight="bold">三条柔性支路共驱同一片叶片</text>
+<g stroke="#526e83" stroke-width="2">
+<rect x="45" y="80" width="160" height="85" rx="10" fill="#eef4f8"/>
+<rect x="45" y="225" width="160" height="85" rx="10" fill="#eef4f8"/>
+<rect x="45" y="370" width="160" height="85" rx="10" fill="#eef4f8"/>
+<rect x="290" y="70" width="260" height="105" rx="10" fill="#faf5eb"/>
+<rect x="290" y="215" width="260" height="105" rx="10" fill="#faf5eb"/>
+<rect x="290" y="360" width="260" height="105" rx="10" fill="#faf5eb"/>
+<rect x="690" y="180" width="260" height="180" rx="12" fill="#eef5ef"/>
+<rect x="1040" y="220" width="145" height="105" rx="10" fill="#f3f3f3"/>
+</g>
+<g font-size="28">
+<text x="125" y="132">电机 1</text><text x="125" y="277">电机 2</text><text x="125" y="422">电机 3</text>
+<text x="420" y="111">柔性支路 1</text><text x="420" y="146">N₁　k₁　c₁　τ₁</text>
+<text x="420" y="256">柔性支路 2</text><text x="420" y="291">N₂　k₂　c₂　τ₂</text>
+<text x="420" y="401">柔性支路 3</text><text x="420" y="436">N₃　k₃　c₃　τ₃</text>
+<text x="820" y="228">共同叶片</text><text x="820" y="268">β　ν　Jβ　bβ</text><text x="820" y="315" font-size="25">Στ − Mload − bβν</text>
+<text x="1112" y="262" font-size="26">外载荷</text><text x="1112" y="300" font-size="24">Mload(t)</text>
+</g>
+<g fill="none" stroke="#283d50" stroke-width="2.5" marker-end="url(#a)">
+<path d="M205 123H290"/><path d="M205 268H290"/><path d="M205 413H290"/>
+<path d="M550 123L690 230"/><path d="M550 268H690"/><path d="M550 413L690 310"/>
+<path d="M1040 272H950"/>
+</g>
+<text x="600" y="516" font-size="25">实际支路力矩 τ 用于离线评价　指令 U 经电流环与驱动限制后实现</text>
+<text x="600" y="550" font-size="24">机械参数为研究假设　真实随机参数不作为控制器输入</text>
+</g></svg>

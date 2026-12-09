@@ -1,0 +1,278 @@
+[
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\constraint_cost_profile.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\constraint_cost_profile.csv",
+    "bytes": 696,
+    "sha256": "ba5b84cf14273352418b15d5db418b90eac84fb0ff9c23b8fe97a9f898469393"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\evidence_numbers.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\evidence_numbers.csv",
+    "bytes": 321835,
+    "sha256": "054973fee9cfdd435d2584239df4b6913e681ae72e7ce7ed20c1283a65f02497"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\failure_counts.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\failure_counts.csv",
+    "bytes": 337,
+    "sha256": "f794db812b0a49664d9293d7eb513ee9c7358071bcbb10ee51b7333857cd1414"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\method_information.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\method_information.csv",
+    "bytes": 397,
+    "sha256": "b0eaeb10f4c391a0a6b3be23e802c86262d54f1a23f42ba53fd631b82cc04839"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\method_summary.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\method_summary.csv",
+    "bytes": 1491,
+    "sha256": "f2611eed4cc116dc0a190e07c1ad2eabbba05a2009a10d845a31e74b2ac9895c"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\paired_comparisons.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\paired_comparisons.csv",
+    "bytes": 5017,
+    "sha256": "e02fa0a767d2e11a8b87740d6d4583763be31644ab4f9707ef5ad4c673308914"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\primary_comparison.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\primary_comparison.csv",
+    "bytes": 881,
+    "sha256": "0c5d06a47cba3433908b5006f5301e5f4d861f7c03a4bc85ef3dfa818f4c94ab"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase94_n40\\checks.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase94_n40\\checks.csv",
+    "bytes": 10240,
+    "sha256": "f5fe9d94d758fda08735c74f377b092e83eada6cc4b93fc711b38cf2af328af7"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase94_n40\\evidence_numbers.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase94_n40\\evidence_numbers.csv",
+    "bytes": 85198,
+    "sha256": "df1a7bf66029f04748d0209ec1c8614bf2168e84084f3c5cf19264646a17413f"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase94_n40\\failure_counts.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase94_n40\\failure_counts.csv",
+    "bytes": 266,
+    "sha256": "2f647958120ae97fa921cc8afbb9751ecfd77f31fac2fcf67ee6a0a8d4ae8499"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase94_n40\\method_summary.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase94_n40\\method_summary.csv",
+    "bytes": 950,
+    "sha256": "f87a982062aad523fa0c3c86ef9a3e5a8478ba47458d8fead8ce282d9fbace0e"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase94_n40\\paired_comparisons.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase94_n40\\paired_comparisons.csv",
+    "bytes": 2865,
+    "sha256": "e6e0f4e9c111d8bbc4aaf21962bb1603a20caca7f0484714271a41c31d0bb112"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase94_n40\\paired_metrics_copy.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase94_n40\\paired_metrics_copy.csv",
+    "bytes": 44873,
+    "sha256": "87f8ca92287a320e5f19dab29de64080593959d2aab3da604234b50d9c82ce11"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase94_n40\\primary_comparison.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase94_n40\\primary_comparison.csv",
+    "bytes": 944,
+    "sha256": "e25353e9b9b88e95daf25528759d08c94708521c88b74b74c364aaf6ef9cc3d7"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase95_n40\\checks.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase95_n40\\checks.csv",
+    "bytes": 7406,
+    "sha256": "0b13e18da3e53734ee9169bbd9620d1d73cf01ee541cec16d4ed8f2f41a56714"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase95_n40\\evidence_numbers.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase95_n40\\evidence_numbers.csv",
+    "bytes": 110673,
+    "sha256": "bd634a962b4dc6070e5eb396cbcb8933c35a35859197e3fc3bf34a2f9d08722e"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase95_n40\\failure_counts.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase95_n40\\failure_counts.csv",
+    "bytes": 270,
+    "sha256": "4b993645445a1ee806ef89c1446989b11e84608263aee320381c617cf67809da"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase95_n40\\method_summary.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase95_n40\\method_summary.csv",
+    "bytes": 960,
+    "sha256": "9910f9a35bb017286b000d9ea6e419e97b7a471d7f4207a465d54878234b4543"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase95_n40\\paired_comparisons.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase95_n40\\paired_comparisons.csv",
+    "bytes": 4175,
+    "sha256": "2484e217784647eae778f0132c65c06776ba38f4712b86463e29d37889c3547a"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase95_n40\\paired_metrics_copy.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase95_n40\\paired_metrics_copy.csv",
+    "bytes": 45159,
+    "sha256": "39ac32b86479820479cbecfc375600d869b5a0a1742add8546391a1e4b4142cc"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase95_n40\\primary_comparison.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase95_n40\\primary_comparison.csv",
+    "bytes": 952,
+    "sha256": "50701a8c603da89602d5aaa57cd527a59db16a4b02d82c71432c557b83794351"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\checks.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase96_n40\\checks.csv",
+    "bytes": 10511,
+    "sha256": "e0a7f46e991e342eff807409091c05b32dc0875298d51c1358b2ded931f79235"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\evidence_numbers.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase96_n40\\evidence_numbers.csv",
+    "bytes": 113246,
+    "sha256": "6340bfead6d65a572dbb5b15b628ea88702e0f312098b3dc229928b02c88452b"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\failure_counts.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase96_n40\\failure_counts.csv",
+    "bytes": 272,
+    "sha256": "2ea9a3c750ceea959c8658615535636317825d7bf281dc9a545cd2a0a13ba5e5"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\method_summary.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase96_n40\\method_summary.csv",
+    "bytes": 962,
+    "sha256": "226adfd3c5ac459ed0c958f8d0781043aa96683604d57e7fc01572f85191be6d"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\paired_comparisons.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase96_n40\\paired_comparisons.csv",
+    "bytes": 4423,
+    "sha256": "5e66c14cc5d9cae1e57a51815f34a2889c11e78378f906f9a2281d06079982af"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\paired_metrics_copy.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase96_n40\\paired_metrics_copy.csv",
+    "bytes": 45146,
+    "sha256": "d54e64dd97341cd4a849d096e48a8fb692d727a069c7f2c004d026c1681eb9f1"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\primary_comparison.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_paper\\phase96_n40\\primary_comparison.csv",
+    "bytes": 951,
+    "sha256": "3adf33ab19d764ba03b7aa72989985c2acbfbe8b22fbd17fc20bc64ced4bdfe8"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\rebuilt_paired_metrics.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\rebuilt_paired_metrics.csv",
+    "bytes": 337062,
+    "sha256": "1f3767f231d7d48d137ad8e6b157fed72170e2c7d649e1ad145fb4cd70751c53"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\metadata.json",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\metadata.json",
+    "bytes": 10806,
+    "sha256": "370cafebaedeab33d65746f952c6d40a4c92d45e7ac69e8e3bd7029f66529aae"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\source_manifest_before.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\source_manifest_before.csv",
+    "bytes": 284647,
+    "sha256": "7dcf25a69f2f92ce74dd2ed2ddd64b2182b0d559d49dded6c720ecc4c358234e"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\source_manifest_after.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\source_manifest_after.csv",
+    "bytes": 284647,
+    "sha256": "7dcf25a69f2f92ce74dd2ed2ddd64b2182b0d559d49dded6c720ecc4c358234e"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\source_snapshot.zip",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\source_snapshot.zip",
+    "bytes": 197796,
+    "sha256": "29563e7c699b160b8ba520b7c94081346611732bcf53a537f398a05ed8b595a3"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\replay_checks.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\replay_checks.csv",
+    "bytes": 747,
+    "sha256": "ab4a965d607641c0300ccdc5e252a1eaac34c088d25708422286382319bc88bd"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\tests.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\tests.csv",
+    "bytes": 70493,
+    "sha256": "4403e91f418f58c39000194a564368c6f6a63195dba0ef103618c8c2cfd73d57"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\SUCCESS.txt",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\SUCCESS.txt",
+    "bytes": 101,
+    "sha256": "4519017ffe98f15adb999f2d1734bdc9a3cb8d020da37cf494a7df0fd4e68b00"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\run.log",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\authority_run\\run.log",
+    "bytes": 1094,
+    "sha256": "85c7f4802560a02b17fa123f52aa1d39f6d622aa69a0e954fcdf64db9ad72396"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s5_review_20260929_214704_711\\failure_analysis.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\results\\s5_review_20260929_214704_711\\failure_analysis.csv",
+    "bytes": 410,
+    "sha256": "93dadca1e5f2a3f09500c0b48567a64e13f63d9dadefa987ad13154e85aba406"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s5_review_20260929_214704_711\\extended_metrics.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\results\\s5_review_20260929_214704_711\\extended_metrics.csv",
+    "bytes": 7542,
+    "sha256": "d7c83837a8fb64f9c0e4b6d5451f7656c8aae24050fe2609bec206762cdef3cc"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s5_review_20260929_214704_711\\metadata.json",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\results\\s5_review_20260929_214704_711\\metadata.json",
+    "bytes": 434,
+    "sha256": "48c9032a508d8d2be54e3086b5470b8d8e8350b220c0ec4b7370927ae4ce7379"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\capacity_stress_20260929_213700_481\\metrics.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\results\\capacity_stress_20260929_213700_481\\metrics.csv",
+    "bytes": 786,
+    "sha256": "dbee0c1b42f5dc05ae44130648e545745d1a1e2b77967cbaffa8886678869b3e"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_tests_20261008_115752_931\\metadata.json",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\results\\s7_tests_20261008_115752_931\\metadata.json",
+    "bytes": 10003,
+    "sha256": "95d4a4e72312700f69d0004d79f877f4a299a00e0159ad2d3b0b93e7aae0a877"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_tests_20261008_115752_931\\tests.csv",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\results\\s7_tests_20261008_115752_931\\tests.csv",
+    "bytes": 12885,
+    "sha256": "f4456bc3a21e80fdcc113823bcb8c71779bdd0d4b8500845ce1628cab9eaeb80"
+  },
+  {
+    "source": "D:\\Three motors journal\\docs\\parameter_final_table.md",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\docs\\parameter_final_table.md",
+    "bytes": 3453,
+    "sha256": "14715caf1e45acba0c0c36e4b859959d0407d336b0182ec1457fbae79eb7f6e1"
+  },
+  {
+    "source": "D:\\Three motors journal\\docs\\phase70_report.md",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\docs\\phase70_report.md",
+    "bytes": 5945,
+    "sha256": "d9d65089bd8a0471882134840a82d11cc110c3bfbfc2351c2d747cbdc3f8b51e"
+  },
+  {
+    "source": "D:\\Three motors journal\\docs\\correction_completion_20261008.md",
+    "snapshot": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\source_snapshot\\evidence\\other_frozen_material\\docs\\correction_completion_20261008.md",
+    "bytes": 4633,
+    "sha256": "4d35c66d3e42b17406fc46c1dcc0038b112ca60b06adf8c5fda9803e9f3b3694"
+  }
+]

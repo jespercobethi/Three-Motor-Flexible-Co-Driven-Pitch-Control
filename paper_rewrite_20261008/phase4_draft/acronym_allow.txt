@@ -1,0 +1,6 @@
+# Mathematical vector/product tokens defined by the model, not acronyms.
+VQ
+BU
+BvU
+# Literal English figure legend from the frozen plot; caption maps it to pure feedforward.
+FF

@@ -1,0 +1,6 @@
+method,denominatorN,numeric,reportedNumeric,nonfiniteRequiredMetrics,optimization,current,voltage,speed,tracking,any
+master_capacity_pi,200,0,0,0,0,0,0,0,0,0
+v2_capacity_adapted,200,0,0,0,0,0,0,0,0,0
+balance_capacity_pi,200,0,0,0,0,0,0,0,0,0
+static_capacity_ladrc,200,0,0,0,0,0,0,0,0,0
+dynamic_capacity_ladrc,200,0,0,0,0,0,0,0,0,0

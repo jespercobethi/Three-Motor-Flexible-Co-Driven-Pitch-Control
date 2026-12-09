@@ -1,0 +1,373 @@
+PAGE 1
+S H I P  E N G I N E E R I N G                                                                                        ԯ ѷ ۽ ӱ 
+V o l . 4 1  S u p p l e m e n t  1  2 0 1 9                                                                              ֻ41 जđ2019 ୍ᄹ़ 1 
+— 288 —                                                                                                
+
+ႋႨ
+
+᧍
+ඳđᇗ౩  4 0 1 1 2 2Ď 
+ 
+ᅋေğ࿹ᇅ๷ԛն
+Ⴟ10 MWj12 MWđ ွ
+љ
+ׄ
+ႋႨb
+b 
+Սğඌ
+ğU661.43
+    ໓ངѓᆽ઒ğA     }DOI~10.13788/j.cnki.cbgc.2019.S1.070
+ 
+Research and Prospect of Dual Drive Technology in 
+Wind Turbine Pitch System 
+ 
+WANG Shijun, LYU Bin, LIU Yalin, HAN Huali, DU Wei 
+(CSIC Haizhuang Windpower Co., Ltd., Chongqing 401122, China) 
+ 
+Abstract:  Global offshore wind turbines are stepping into the era of large generators. Domestic and foreign wind 
+turbine manufactures have developed and launched high-power offshore wind turbines. For the 10 MW~12 MW level of 
+wind turbine pitch control system technology, with the increase of power level load of the equipment, blade lengthening 
+and load increasing sharply, so the output power of the drive needed also increases, and the volume and weight of system 
+components are increased sharply. In the design of pitch system of such big wind turbine, the difficulty of system design, 
+installation and manufacturing process, volume and weight, and the convenience of later maintenance will be the key 
+factors to be considered. For the Chinese market, electric pitch systems are mostly used, while hydraulic pitch systems 
+are mostly used in foreign countries, as well as the application of electric pitch technology. The application and prospect 
+of electric dual- drive pitch technology in wind power are mainly discussed. 
+Key words:  wind turbine; pitch system; dual drive technology 
+ 
+0  ႄ࿽ 
+ݓ
+ڄ
+ቆbऌ༑đօચDong Energy֥ؿ8 MW
+ልѩൌགྷѩຩ
+ĠVestas֥ؿ9 MW๧ೆ
+ঔಸູ9.5 MWࠏ׈ؿ
+ࣉ8 MWቆđ္Ⴕ҆
+അၘष൓ളӁል஥8 MW࡯ܱ֥
+b 
+ඌᇶေթᄝ2ࠧ
+ඌb২ೂğVESTASaDong 
+EnergyaSGطGEaSenviona
+Nordexቆ
+č7M Wࢁ
+ွோ
+ඌਫ਼
+ൈсಖေ૫ਢ
+ज़ีb 
+ 
+1  ඌ 
+1.1  ඌ 
+ 
+ğ຦ൗनč1985༢๤b 
+
+PAGE 2
+ႋႨ 
+                                                                                                —  289 —   
+ᆃ20ਔӻ
+֤
+ӌ
+ଆႋႨb 
+ֆ
+෿ཙႋ
+đွோᇠӵ໭ླԂಁđ໭
+ွ
+ٓ
+ቆč7 MW༢๤
+ቆVestas 9.5 MWࢁ
+༢๤
+[1]b 
+1.2  ׄ࡯ܱࢁ 
+1ߌ߁ 
+๨
+੽ᦿđᇅᄯ
+ਫ਼္ಸၞӁള྄੐གྷའđ
+ຓ
+႕ཙ
+[2]࣢ߌؓ
+đ၁࿢
+b 
+2࠹ 
+aྐྵି
+༢๤
+ӉbၹՎđᄝ༢๤ഡ
+ᇠ
+đၛൡႋ༢๤ಆ൰ଁᇛ௹ᄎྛb 
+ 
+2  ඌ 
+2.1  ඌ 
+་
+ቆ
+ඌದ
+ᄎྛົ
+ᄹնđ
+đ
+Ӈ൫đ๝ൈ္Ⴕ
+b 
+2.2  ඌ 
+ቆಸਈᄹնđ
+đ೏Ґ
+ᇏ
+ᇠӵԂ૫ջট
+؎
+նa
+֥
+Ԥഈđ
+؟ࠇ
+஛aূղਵთᄪၘ
+ބ
+ડቀ൐Ⴈླ
+ඌ[3]b 
+2.3  ׄ࡯ܱ 
+1ཬᇠӵԂ੽൳৯ 
+a
+ᇠӵ
+b 
+ࢁ2ࠏ׈׮
+ࡨ
+ᇠӵԂ૫ᄯӮ
+ק۳
+ఖҐ
+ੀଆൔĎđᇶ౺
+֥
+॥ᇅҦ੻
+ᆴ৯
+หྟb 
+2νಆॖौྟ 
+༢
+࠹
+ྛห൹ഡ
+౦
+ЌᆣఃऎႵაֆ౺
+νಆॖौྟb 
+3๝҄หྟ 
+ູ2ࠏ׈׮
+෎དb2ط
+ӱ
+ݖٳ
+႕ཙđ๝ൈ္
+ॖौྟb 
+
+3  ඌંᆣ 
+3.1  ܒࢲ 
+ွႨ2ކ2ࠏ׈
+ࠣ2Ӯ7ࠇ݊10݊
+׈ࠩ
+ಸູ 2ູ3
+ೂ๭1 ෮ൕb 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+๭ 1  ܒࢲ 
+
+
+PAGE 3
+ႋႨ 
+— 290 —                                                                                                
+3.2  ༢๤॥ᇅྟି 
+॥ᇅྟିđᄝ
+॥
+ު
+֒
+[4]b 
+3.3  ๝҄หྟ 
+๭ 2ච
+ᄎྛൈ2ཙႋ౷ཌđ
+ఃᇏğ1ੀཙႋ౷ཌđ2ԛѓᆽđ
+3đ4b Ֆ๭
+ࡗ
+ष൓ཙႋჿླ120 msཙႋླ
+ࠏ׈׮
+ੀཌྷҵჿ1 Aࢠ
+๝҄ྟ[5]b 
+
+
+
+
+
+
+
+a)  ӱ   b )   ӱ 
+๭ 2  ච౺๝҄หྟҩ൫౷ཌ 
+ 
+4  ࢠ 
+ቆਵთऎ
+aള
+ऎႪਜb
+4.1  ҵၳ 
+1৯ჷa ॥ᇅ༢
+э
+෎
+ࡥࡆ۷ܒࢲ
+ᄖb 
+2नॖൌགྷཌྷ
+ٓ؇࢘ק
+đೂ 0j100°ࢫט
+ऌླေᄝ0j360°ט
+a
+ьb 
+3ഈऎС2৫
+่
+ഈ๝ဢऎႵ2ਫ਼Ġᄝ೫Ӛ
+đ
+ൔđཙႋ
+ॹb 
+4༢๤ӮЧ
+ಆ൰ଁᇛ௹ଽđ၁࿢
+ߐ۷4j5֥
+ߐ۷2j3ಸđ
+༯đ၁࿢
+༢๤b 
+4.2  ҵၳ 
+1ࢠ
+đ၁࿢Ⴒ๙ӈૄ5
+ੲ
+๙ӈ҂
+b 
+2࿽đ
+ᅰ
+༢๤໭ૼཁҵ
+đ
+b 
+3ऎđ
+۽׈
+ॖb 
+4.3  ඌ࿼࿃ྟ 
+1؟
+޹
+గa၁࿢ህ
+ଃ෬b 
+2ᇅჿđ ၁࿢э
+ؿ
+Ⴎຓሧఒြิ
+đ
+঒଴b 
+3
+ڄࠩ
+đೂ Vestasa
+Dong EnergyaGEaSenvionb 
+ڄ
+࠯ࢁ
+ؿ
+ႋႨb 
+ 
+5  ં 
+࿽đनॖൌགྷն
+ؿ
+׮׈
+ቆष
+ႋႨb 
+ 
+ҕॉ໓ངğ 
+[1] ᶈ. ࣮[D]. ්
+໭༌: ଲն࿐, 2008. 
+ֻ294်Ď   
+
+
+PAGE 4
+مٚ 
+— 294 —                                                                                                
+()
+(1 ( ) ) g p
+baqx a x
+c
+
+
+                     č5Ď 
+ൔᇏğaabacagapҕඔb 
+ਔ၂
+҄
+༂ҵҵएၧ҂
+഻၂Ԕb 
+౼
+č๭8Ď
+ҕඔ(ູ95%ࡗ)љູğ 
+a=2 230(2131, 2329) 
+b=33.41(18.02, 48.81) 
+c=13.01(8.791, 17.23) 
+g=3.874(3.566, 4.182) 
+p=3.607(−0.3478, 7.563) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+๭ 8  ๭ 
+ 
+2.2.2  ࢠ 
+ӱ୅
+ཬđ֌ඹҕඔଆ
+ၞđҕ
+ॹ
+ӱଆ྘bі1ބ
+๭ 9 ູ 2ෘa
+ٚࠠ
+b
+ 
+і 1  бі 
+مٚކ ކ ކ 
+ෘ ၞ ᄖ 
+ҕඔඔਈ ഒ ᇏ 
+ᇏ౵თ ؊ ౵თ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+๭ 9  б๭ 
+ 
+3  ં 
+ڄ֥
+ྛყ
+б
+߁
+ඹҕඔઆ
+b
+֥
+ੱ
+౷ཌb 
+ 
+ҕॉ໓ངğ 
+[1] ޏ ,ݽת ,ܻ࠿ .༅ა
+ྩᆞ[J]. ඌ, 2009(8): 28-32. 
+[2] Ϣྖᇑ, ᠯ, ࿐, ֩ .ڛ
+႕ཙ[J]. ৯, 2009, 42(12): 73-76. 
+[3] ૹ, ڏ .ؿ[J]. ৯, 
+2006, 23(2): 76-79. 
+[4] IEC. Wind Turbines Generator Systems Part 12: Wind turbine 
+Power Performance Testing[S]. 2000. 
+[5] ৓૔࿻, ࢭ ,૜ᄹ఼. مٚ
+࣮[J]. ඌ, 2012(3): 1-5. 
+[6] BURTON T, SHARPE D, JENKINS N. Wind Energy 
+Handbook[M]. NewYork: John Wiley & Sons Ltd, 2001. 
+[7] ңԊ, રනგ, ᇛᶈ. ࿹
+࣮[J]. ৯, 2011(5): 29-33. 
+[8] ੌ, ࡄ ,ޚ ,֩  .ቆඔऌౢ
+م[J]. ߄׮2016(10): 116-121. 
+ 
+ֻࢤ290်Ď 
+[2] ӧဗ. MWބ
+࣮[D]. ༆ν: ն࿐, 2009. 
+[3] ᪶, ѯ. ๝҄॥ᇅ[J]. ॥ᇅ
+ӱ, 2005, 12(4): 398-400. 
+[4] ޡ ,৙ুЏ. ა
+൫ဒ[J]. ӱ, 2011(24): 2908-2914. 
+[5] ੃Ӯᇑ. ႋ
+Ⴈ[J]. ߄׮2008(9): 146-147. 
+ 
+෎/(m·s−1) 
+ੱ/kW 
+෎/(m·s−1)
+ੱ/kW 

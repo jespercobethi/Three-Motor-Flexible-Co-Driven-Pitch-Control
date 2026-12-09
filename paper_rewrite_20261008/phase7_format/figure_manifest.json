@@ -1,0 +1,49 @@
+[
+  {
+    "source": "D:\\Three motors journal\\paper\\figures\\fig_structure_three_branch.png",
+    "source_sha256": "5866320950a8410a8959a4ee3e92111881f74a7ebd0da392c86607cdd05cf8a2",
+    "delivered": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables\\figures\\fig_structure_three_branch.png",
+    "delivered_sha256": "914162dd861523112c316cbc107354915f8fec839c9cbd7ae223b5116ff04f54",
+    "bytes": 177141,
+    "kind": "diagram_redraw",
+    "editable_source": "paper_rewrite_20261008\\phase7_format\\fig_structure_three_branch.svg",
+    "note": "layout redraw from existing structural and information-flow definitions; no statistical curve changes"
+  },
+  {
+    "source": "D:\\Three motors journal\\paper\\figures\\fig_information_flow.png",
+    "source_sha256": "91a48ebe94c23f7e8324c83b8e594f59d77f2b30e7b487bff76c55d61f06eab3",
+    "delivered": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables\\figures\\fig_information_flow.png",
+    "delivered_sha256": "9a08c65ba917ad97828f51f5893481a2119b6b0abbe4ecb00b052ca565fd6ebc",
+    "bytes": 278911,
+    "kind": "diagram_redraw",
+    "editable_source": "paper_rewrite_20261008\\phase7_format\\fig_information_flow.svg",
+    "note": "layout redraw from existing structural and information-flow definitions; no statistical curve changes"
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\primary_zoom.png",
+    "source_sha256": "d4fb4864cc59b89a846f110b69fdb494bf1b577c621669303bbc21ad2d0a6fe0",
+    "delivered": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables\\figures\\primary_zoom.png",
+    "delivered_sha256": "d4fb4864cc59b89a846f110b69fdb494bf1b577c621669303bbc21ad2d0a6fe0",
+    "bytes": 49961,
+    "kind": "byte_identical_frozen_plot",
+    "byte_identical": true
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\representative_trajectories.png",
+    "source_sha256": "de89ca640bf1c6a92cf3f69f10f7d86e8859a442002b9e2d83ffb28919b59535",
+    "delivered": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables\\figures\\representative_trajectories.png",
+    "delivered_sha256": "de89ca640bf1c6a92cf3f69f10f7d86e8859a442002b9e2d83ffb28919b59535",
+    "bytes": 224967,
+    "kind": "byte_identical_frozen_plot",
+    "byte_identical": true
+  },
+  {
+    "source": "D:\\Three motors journal\\results\\s7_reproduce_20261008_122133_202\\paper\\phase96_n40\\methods_compare.png",
+    "source_sha256": "b6ec03ba6e7b036b523f48d62b14dc48f255a1e5738565803cadaf0c3525f573",
+    "delivered": "C:\\Users\\xuan1\\Documents\\ChatGPT\\三电机驱动\\paper_rewrite_20261008\\deliverables\\figures\\phase96_methods.png",
+    "delivered_sha256": "b6ec03ba6e7b036b523f48d62b14dc48f255a1e5738565803cadaf0c3525f573",
+    "bytes": 49114,
+    "kind": "byte_identical_frozen_plot",
+    "byte_identical": true
+  }
+]

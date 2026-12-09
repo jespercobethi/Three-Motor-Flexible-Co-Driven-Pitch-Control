@@ -1,0 +1,154 @@
+[
+  {
+    "key": "Gambier2025",
+    "title": "Synchronised Control of Multiple Actuators of Wind Turbines",
+    "authors": ["Adrian Gambier"],
+    "year": 2025,
+    "journal": "Actuators",
+    "volume": "14",
+    "issue": "6",
+    "pages": "264",
+    "doi": "10.3390/act14060264",
+    "url": "https://www.mdpi.com/2076-0825/14/6/264",
+    "access_depth": "出版者官方索引题录/摘要；已保存官方PDF及全文文本中相关节段的本轮阅读（4.3、4.4、6），非逐页通读声明",
+    "claim_support": {
+      "supported": ["同叶片多变桨执行器的间接转矩同步", "不同叶片跟随统一变桨指令的角度同步", "多变桨执行器同步已有直接近邻研究"],
+      "does_not_support": ["偏航同步已在本篇完成验证", "首次三执行器共驱同一叶片", "本研究报告能力、柔性支路或配对统计的原创性已被证明"],
+      "evidence": ["https://www.mdpi.com/3331374", "官方摘要给出同叶片与分叶片两种同步情形；全文4.3/4.4是两个变桨算例；第6节把偏航同步列为下一研究步骤", "D:/Three motors journal/docs/literature_sources/review_20261001/gambier2025_pdf.pdf", "D:/Three motors journal/docs/literature_sources/review_20261001/gambier2025_pdf_text.txt:1094,1210,1484"]
+    },
+    "unresolved": ["当前规范URL打开失败；官方数值短链接的搜索索引可返回题录与内容。未把失败打开算作新的在线全文下载", "264为文章编号而非页码范围", "未完成完整撤稿数据库筛查"]
+  },
+  {
+    "key": "Geng2017",
+    "title": "双电机刚性齿轮传动系统转矩均衡控制",
+    "authors": ["耿强", "单长帅", "刘涛", "夏长亮"],
+    "year": 2017,
+    "journal": "电工技术学报",
+    "volume": "32",
+    "issue": "15",
+    "pages": "17-26",
+    "doi": "10.19595/j.cnki.1000-6753.tces.160615",
+    "url": "https://dgjsxb.ces-transaction.com/CN/abstract/abstract4617.shtml",
+    "access_depth": "官方网页搜索索引题录/摘要；保存官方扫描PDF的本轮选页图像核验（PDF1、4、5，对应印刷17、20、21），加已提供公式核对记录；非本轮全10页通读声明",
+    "claim_support": {
+      "supported": ["双电机刚性齿轮传动中的交叉耦合转矩均衡", "同步误差E(s)=Te1(s)-Te2(s)，式(10)", "两电机转矩参考由耦合系数分别作减/加补偿，式(16)-(17)"],
+      "does_not_support": ["本文份额误差PI等于Geng2017控制律复现", "把电磁转矩均衡直接等同于柔性支路实际传递力矩的报告能力份额协调", "首次提出交叉耦合转矩均衡"],
+      "evidence": ["官方页题录与摘要", "geng2017_page-01.png显示题名、四位作者、卷期和DOI", "geng2017_page-04.png印刷p.20式(10)", "geng2017_page-05.png印刷p.21式(16)-(17)", "D:/Three motors journal/docs/geng2017_formula_notes.md"]
+    },
+    "unresolved": ["当前官方网页打开失败；当前官方索引与已保存原始扫描页一致", "公式核对不等于完成文献控制律的程序复现", "未完成完整撤稿数据库筛查"]
+  },
+  {
+    "key": "Geng2019",
+    "title": "改进型偏差耦合多电机转速同步控制",
+    "authors": ["耿强", "王少炜", "周湛清", "史婷娜", "夏长亮"],
+    "year": 2019,
+    "journal": "电工技术学报",
+    "volume": "34",
+    "issue": "3",
+    "pages": "474-482",
+    "doi": "10.19595/j.cnki.1000-6753.tces.180152",
+    "url": "https://dgjsxb.ces-transaction.com/CN/abstract/abstract5637.shtml",
+    "access_depth": "官方题录/摘要级（当前搜索索引及已保存官方网页）；未取得全文PDF",
+    "claim_support": {
+      "supported": ["改进型偏差耦合结构用于多电机转速同步", "摘要说明同步性能与跟踪性能的解耦调节、速度环输出选择器", "摘要说明在三台永磁电机平台上进行仿真和实验"],
+      "does_not_support": ["全文公式或参数已核实", "文献级控制律复现已完成", "三柔性支路共驱叶片、报告能力降额和迟报已在该文研究"],
+      "evidence": ["官方摘要与引用本文区域", "https://dgjsxb.ces-transaction.com/CN/volumn/volumn_1323.shtml", "D:/Three motors journal/docs/literature_sources/review_20261001/geng2019_official_text.txt"]
+    },
+    "unresolved": ["严格保留摘要访问边界；不得把摘要级核验写成全文阅读或公式级复现", "未完成完整撤稿数据库筛查"]
+  },
+  {
+    "key": "Li2026Input",
+    "title": "海上大型风机双驱电动变桨系统研究",
+    "authors": ["李奔"],
+    "year": 2026,
+    "journal": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "url": null,
+    "access_depth": "用户提供的原始旧版DOC；前置题名区连续Unicode文本及4.4.3输入摘录；尚未渲染题名页或核验机构馆藏记录",
+    "claim_support": {
+      "supported": ["原文件前置题名区自标湖南工程学院、硕士学位论文、李奔、2026年6月；这些信息来自文件内部而非文件名", "输入文档存在4.4.3扩展至三台电机时同步性能分析"],
+      "does_not_support": ["机构已正式授予学位", "文档已公开出版或存入官方机构仓储", "可由文件名断言题名页元数据"],
+      "evidence": ["D:/论文下载/文献/2026.6.7-李奔-海上大型风机双驱电动变桨系统研究-最终修改.doc", "SHA256:ca76844d8bd09229555cdb8e619d8c342be0d4fb404bdb2a0b8272e02df88f8e", "前置中文题名区和英文题名区均出现湖南工程学院/Hunan Institute of Engineering与2026年6月/June, 2026", "D:/Three motors journal/docs/literature_sources/review_20261001/thesis_443_binary_text_excerpt.txt"]
+    },
+    "unresolved": ["机构：湖南工程学院；仅核验原DOC自标信息，不能据此宣称学位授予已核实", "未作Word结构解析、题名页渲染、出版状态或馆藏核验", "建议退出正式编号文献，改入输入来源附录；原稿正文没有[4]编号", "无DOI不代表该文献伪造或损坏；本轮未发现可核验公开URL"]
+  },
+  {
+    "key": "HanY2023",
+    "title": "载荷优化的海上漂浮式风电机组二阶滑模变桨控制",
+    "authors": ["韩耀振", "李淑祯", "杜翠齐", "杨仁明", "侯明冬"],
+    "year": 2023,
+    "journal": "太阳能学报",
+    "volume": "44",
+    "issue": "1",
+    "pages": "313-319",
+    "doi": "10.19912/j.0254-0096.tynxb.2021-0951",
+    "url": "https://www.tynxb.org.cn/CN/10.19912/j.0254-0096.tynxb.2021-0951",
+    "access_depth": "官方网页题录/中英文摘要；本轮未阅读全文PDF",
+    "claim_support": {
+      "supported": ["漂浮式风机二阶滑模统一变桨策略，用于平台运动、功率波动与载荷抑制", "摘要说明采用FAST与MATLAB/Simulink联合仿真，并与传统PI比较"],
+      "does_not_support": ["本文实际柔性支路出力份额收益", "该文给出了本研究报告能力约束、降额/迟报或三电机出力分配", "本文已有气弹载荷或疲劳寿命证据"],
+      "evidence": ["官方页作者区域和引用本文区域", "官方中文摘要与关键词包含统一变桨控制"]
+    },
+    "unresolved": ["2021-0951为DOI后缀，不是出版年份；出版卷期为2023", "英文摘要含Experiments表述，中文摘要明确联合仿真；本轮只按中文摘要写为仿真，不把它改写成硬件实验", "未完成完整撤稿数据库筛查"]
+  },
+  {
+    "key": "Liu2026",
+    "title": "基于改进麻雀搜索算法的独立变桨主动阻尼控制参数优化",
+    "authors": ["刘颖明", "焦一飞", "王晓东", "马振洪", "李清", "李长川"],
+    "year": 2026,
+    "journal": "太阳能学报",
+    "volume": "47",
+    "issue": "1",
+    "pages": "432-440",
+    "doi": "10.19912/j.0254-0096.tynxb.2024-1489",
+    "url": "https://www.tynxb.org.cn/CN/10.19912/j.0254-0096.tynxb.2024-1489",
+    "access_depth": "官方网页题录/中英文摘要；本轮未阅读全文PDF",
+    "claim_support": {
+      "supported": ["NREL 5 MW对象上的独立变桨PI参数与主动阻尼增益协调优化", "使用改进麻雀搜索算法，目标为不平衡载荷抑制与功率稳定"],
+      "does_not_support": ["同一片叶片内三电机支路力矩份额分配", "本研究具有主动阻尼或整机疲劳寿命改善证据", "报告能力约束或本研究完整控制律的验证"],
+      "evidence": ["官方页完整六位作者、卷期页和引用本文区域", "官方摘要说明叶根载荷、叶尖加速度、正交初值整定和ISSA参数优化"]
+    },
+    "unresolved": ["2024-1489为DOI后缀，不是出版年份；出版卷期为2026", "马振洪姓名以官方中文作者区为准", "未完成完整撤稿数据库筛查"]
+  },
+  {
+    "key": "Bossanyi2003",
+    "title": "Individual Blade Pitch Control for Load Reduction",
+    "authors": ["E. A. Bossanyi"],
+    "year": 2003,
+    "journal": "Wind Energy",
+    "volume": "6",
+    "issue": "2",
+    "pages": "119-128",
+    "doi": "10.1002/we.76",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/we.76",
+    "access_depth": "出版者题录/摘要及其PDF搜索索引的前部内容；本轮未下载或通读全部PDF",
+    "claim_support": {
+      "supported": ["通过分别向各叶片发送不同桨距需求实现独立变桨减载", "独立变桨载荷减缓为本文同一叶片多执行器分配之外的相关问题"],
+      "does_not_support": ["同叶片多电机实际传递力矩的报告能力份额协调", "本研究已验证整机减载、疲劳寿命或真实机型效益"],
+      "evidence": ["出版者页Volume 6 Issue 2与How to cite区域", "https://onlinelibrary.wiley.com/doi/pdf/10.1002/we.76", "https://onlinelibrary.wiley.com/toc/10991824/2003/6/2"]
+    },
+    "unresolved": ["首次在线发布2002-10-08，但正式卷期为2003年4-6月；顺序编码题录采用2003", "未完成完整撤稿数据库筛查"]
+  },
+  {
+    "key": "HanJ2009",
+    "title": "From PID to Active Disturbance Rejection Control",
+    "authors": ["Jingqing Han"],
+    "year": 2009,
+    "journal": "IEEE Transactions on Industrial Electronics",
+    "volume": "56",
+    "issue": "3",
+    "pages": "900-906",
+    "doi": "10.1109/TIE.2008.2011621",
+    "url": "https://ieeexplore.ieee.org/document/4796887/",
+    "access_depth": "IEEE官方搜索索引题录/摘要；完整姓名以机构托管论文的参考文献补核；未取得本篇全文",
+    "claim_support": {
+      "supported": ["ADRC结合状态观测与总扰动估计/补偿的标准思想", "可支持本文把共同运动环的ADRC思想列为既有方法"],
+      "does_not_support": ["本文特定共同ESO递推、动量观测器或QP分配来自该文", "本文完整柔性三支路闭环具有全局稳定性", "本研究LADRC参数已由该文验证"],
+      "evidence": ["IEEE官方索引的Published in、Page(s)、DOI及Abstract区域", "https://lsc.amss.ac.cn/~yhuang/lib/2009ACC.pdf 中参考文献[11]为Jingqing Han，题名、期刊、卷期页与IEEE记录一致", "https://jas.ia.ac.cn/article/doi/10.1109/JAS.2020.1003264 中参考文献[29]确认J. Q. Han与DOI"]
+    },
+    "unresolved": ["IEEE当前直接打开显示反机器人验证，部分备用路径返回418；不计为本篇全文取得", "姓名补核使用机构托管原研究论文的书目，不把该补充来源当成本篇方法全文", "2008为DOI后缀，不是正式卷期年；使用2009", "未完成完整撤稿数据库筛查"]
+  }
+]

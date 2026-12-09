@@ -1,0 +1,26 @@
+CHECK core_figure_1_exported: 1 (1)
+CHECK core_figure_2_exported: 1 (1)
+CHECK core_figure_3_exported: 1 (1)
+CHECK core_figure_4_exported: 1 (1)
+CHECK core_figure_5_exported: 1 (1)
+CHECK core_figure_6_exported: 1 (1)
+CHECK core_figure_7_exported: 1 (1)
+CHECK core_figure_8_exported: 1 (1)
+CHECK core_figure_9_exported: 1 (1)
+CHECK core_figure_10_exported: 1 (1)
+CHECK phase94_section_verified: 1 (1)
+CHECK phase94_not_pooled: 1 (40)
+CHECK phase95_section_verified: 1 (1)
+CHECK phase95_not_pooled: 1 (40)
+CHECK phase96_section_verified: 1 (1)
+CHECK phase96_not_pooled: 1 (40)
+CHECK number_identifiers_unique: 1 (636)
+REPLAY_START test_s001_m4 job=4 requested_Tend=6 s
+REPLAY_END test_s001_m4 status=PASS state=0 tau=0 angle=0 share=0
+REPLAY_START test_s001_m5 job=5 requested_Tend=6 s
+REPLAY_END test_s001_m5 status=PASS state=0 tau=0 angle=0 share=0
+CHECK six_second_config_replay: 1 (0)
+CHECK all_consumed_frozen_sources_unchanged: 1 (1)
+CHECK code_unchanged_during_reproduction: 1 (1)
+S7_REPRODUCTION D:\Three motors journal\results\s7_reproduce_20261008_122133_202
+FINAL 663/663 PASS 46.303s
