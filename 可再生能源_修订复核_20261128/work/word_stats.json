@@ -1,0 +1,28 @@
+{
+  "word": "16.0",
+  "docx": {
+    "saveformat": 12,
+    "words": 7959,
+    "chars": 17654,
+    "words_abstract_with_label": 260,
+    "singlecol": 1,
+    "math": 228,
+    "shapes": 5,
+    "tables": 5,
+    "comments": 0,
+    "revisions": 0
+  },
+  "doc": {
+    "saveformat": 0,
+    "words": 7750,
+    "chars": 14785,
+    "words_abstract_with_label": 259,
+    "singlecol": 1,
+    "math": 0,
+    "shapes": 459,
+    "tables": 5,
+    "comments": 0,
+    "revisions": 0
+  },
+  "bytes": 5489152
+}

@@ -1,0 +1,318 @@
+{
+  "result": "EXPORTED",
+  "application": "Microsoft Word",
+  "version": "16.0",
+  "cached_page_count": 22,
+  "cached_page_count_note": "The exported PDF page count is authoritative for visual QA.",
+  "math_objects": 248,
+  "figures": 6,
+  "table_count": 7,
+  "tables": [
+    {
+      "number": 1,
+      "rows": 10,
+      "columns": 3,
+      "positions": [
+        {
+          "row": 1,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 122.75
+        },
+        {
+          "row": 2,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 137.55
+        },
+        {
+          "row": 3,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 153.25
+        },
+        {
+          "row": 4,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 165.7
+        },
+        {
+          "row": 5,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 179.1
+        },
+        {
+          "row": 6,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 191.55
+        },
+        {
+          "row": 7,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 204.45
+        },
+        {
+          "row": 8,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 216.9
+        },
+        {
+          "row": 9,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 230.3
+        },
+        {
+          "row": 10,
+          "page": 3,
+          "x_pt": 59.1,
+          "y_pt": 242.75
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "rows": 6,
+      "columns": 4,
+      "positions": [
+        {
+          "row": 1,
+          "page": 5,
+          "x_pt": 318.0,
+          "y_pt": 588.0
+        },
+        {
+          "row": 2,
+          "page": 5,
+          "x_pt": 318.0,
+          "y_pt": 615.25
+        },
+        {
+          "row": 3,
+          "page": 5,
+          "x_pt": 318.0,
+          "y_pt": 642.0
+        },
+        {
+          "row": 4,
+          "page": 5,
+          "x_pt": 318.0,
+          "y_pt": 665.55
+        },
+        {
+          "row": 5,
+          "page": 5,
+          "x_pt": 318.0,
+          "y_pt": 684.0
+        },
+        {
+          "row": 6,
+          "page": 5,
+          "x_pt": 318.0,
+          "y_pt": 697.4
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "rows": 6,
+      "columns": 4,
+      "positions": [
+        {
+          "row": 1,
+          "page": 6,
+          "x_pt": 314.3,
+          "y_pt": 655.85
+        },
+        {
+          "row": 2,
+          "page": 6,
+          "x_pt": 314.3,
+          "y_pt": 676.6
+        },
+        {
+          "row": 3,
+          "page": 6,
+          "x_pt": 314.3,
+          "y_pt": 690.0
+        },
+        {
+          "row": 4,
+          "page": 6,
+          "x_pt": 314.3,
+          "y_pt": 703.85
+        },
+        {
+          "row": 5,
+          "page": 6,
+          "x_pt": 314.3,
+          "y_pt": 717.7
+        },
+        {
+          "row": 6,
+          "page": 6,
+          "x_pt": 314.3,
+          "y_pt": 731.55
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "rows": 5,
+      "columns": 4,
+      "positions": [
+        {
+          "row": 1,
+          "page": 7,
+          "x_pt": 60.45,
+          "y_pt": 480.0
+        },
+        {
+          "row": 2,
+          "page": 7,
+          "x_pt": 60.45,
+          "y_pt": 500.75
+        },
+        {
+          "row": 3,
+          "page": 7,
+          "x_pt": 60.45,
+          "y_pt": 514.15
+        },
+        {
+          "row": 4,
+          "page": 7,
+          "x_pt": 60.45,
+          "y_pt": 528.0
+        },
+        {
+          "row": 5,
+          "page": 7,
+          "x_pt": 60.45,
+          "y_pt": 541.85
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "rows": 4,
+      "columns": 3,
+      "positions": [
+        {
+          "row": 1,
+          "page": 8,
+          "x_pt": 60.45,
+          "y_pt": 584.3
+        },
+        {
+          "row": 2,
+          "page": 8,
+          "x_pt": 60.45,
+          "y_pt": 605.1
+        },
+        {
+          "row": 3,
+          "page": 8,
+          "x_pt": 60.45,
+          "y_pt": 618.45
+        },
+        {
+          "row": 4,
+          "page": 8,
+          "x_pt": 60.45,
+          "y_pt": 632.3
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "rows": 5,
+      "columns": 4,
+      "positions": [
+        {
+          "row": 1,
+          "page": 8,
+          "x_pt": 314.3,
+          "y_pt": 134.3
+        },
+        {
+          "row": 2,
+          "page": 8,
+          "x_pt": 314.3,
+          "y_pt": 169.4
+        },
+        {
+          "row": 3,
+          "page": 8,
+          "x_pt": 314.3,
+          "y_pt": 196.15
+        },
+        {
+          "row": 4,
+          "page": 8,
+          "x_pt": 314.3,
+          "y_pt": 222.9
+        },
+        {
+          "row": 5,
+          "page": 8,
+          "x_pt": 314.3,
+          "y_pt": 253.85
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "rows": 6,
+      "columns": 5,
+      "positions": [
+        {
+          "row": 1,
+          "page": 9,
+          "x_pt": 60.45,
+          "y_pt": 144.9
+        },
+        {
+          "row": 2,
+          "page": 9,
+          "x_pt": 60.45,
+          "y_pt": 171.25
+        },
+        {
+          "row": 3,
+          "page": 9,
+          "x_pt": 60.45,
+          "y_pt": 185.1
+        },
+        {
+          "row": 4,
+          "page": 9,
+          "x_pt": 60.45,
+          "y_pt": 198.45
+        },
+        {
+          "row": 5,
+          "page": 9,
+          "x_pt": 60.45,
+          "y_pt": 212.3
+        },
+        {
+          "row": 6,
+          "page": 9,
+          "x_pt": 60.45,
+          "y_pt": 226.15
+        }
+      ]
+    }
+  ],
+  "opened_read_only": true,
+  "source_saved": false,
+  "document_sha256": "066826d928761e92365ed50df94e7c7ce92f7d25c75106129d15de57f78f3909",
+  "pdf": "D:\\Three motors journal\\paper\\template_format_20261013\\电工技术学报模板版\\终稿\\核验记录\\源稿分页核对\\preview.pdf",
+  "pdf_bytes": 1396479
+}

@@ -1,0 +1,269 @@
+{
+  "renderer": "Microsoft Word 16.0 native PDF plus Poppler120dpi",
+  "packaged_renderer_fallback_reason": "LibreOffice soffice.exe not found on PATH",
+  "pdf_pages": 10,
+  "page_pngs": 10,
+  "pdf_sha256": "fdac1c0da4e41aea64ee60d78b2e9320ad06c7dcb3bd2f7906b2a3ca15a95690",
+  "page_summaries": [
+    {
+      "page": 1,
+      "characters": 2905,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 115.48399999999992,
+          "last": 786.68436,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 115.48399999999992,
+          "last": 775.88436,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 0,
+      "text_preview": "电 工 技 术 学 报\nTRANSACTIONS OF CHINA ELECTROTECHNICAL SOCIETY\n三电机共驱叶片变桨协调控制仿真研究\n庄云龙\n（湖南工程学院 电气与信息工程学院 湘潭 411100）\n"
+    },
+    {
+      "page": 2,
+      "characters": 2564,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.65135999999995,
+          "last": 776.81112,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 98.71111999999994,
+          "last": 754.06512,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 1,
+      "text_preview": "2 电 工 技 术 学 报 XXXX年X月\n现了非对称协同控制[7]。Jung和Kim则利用无源分解 速度分别记为𝜃、𝜔 ，减速比记为𝑁；叶片桨距角和\n𝑖 𝑖 𝑖\n方法将多驱动系统的整体运动跟踪与内部相对运动同 角速度分"
+    },
+    {
+      "page": 3,
+      "characters": 2313,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.32399999999996,
+          "last": 771.95136,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 110.86435999999992,
+          "last": 775.6713599999999,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 1,
+      "text_preview": "第X卷第X期 庄云龙 三电机共驱叶片变桨协调控制仿真研究 3\n表1 名义模型参数 在上报延迟时，本地真实电流限值可与控制器收到的\nTab.1 Nominal model parameters 限值不同。\n参数 名义值 单"
+    },
+    {
+      "page": 4,
+      "characters": 3015,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.59111999999993,
+          "last": 776.02512,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 110.86435999999992,
+          "last": 767.27136,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 0,
+      "text_preview": "4 电 工 技 术 学 报 XXXX年X月\n原始参考角度与内部参考角度分别记为𝛽 、𝛽 ， 测量值，电磁转矩状态由测量电流换算，进而构造预\nref 𝑔\n原始参考、内部参考、折减目标和运动环参考速度分 测初态𝒙 。\n0\n别"
+    },
+    {
+      "page": 5,
+      "characters": 2815,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.65135999999995,
+          "last": 772.6713599999999,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 98.65135999999995,
+          "last": 785.15136,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 0,
+      "text_preview": "第X卷第X期 庄云龙 三电机共驱叶片变桨协调控制仿真研究 5\n各策略的分配结构与独立样本集见表 2。动态与 两种PI峰值转速700.044、734.371 r/min超过600 r/min，\n静态共用角动量差重构、电流换"
+    },
+    {
+      "page": 6,
+      "characters": 2385,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.65135999999995,
+          "last": 780.11136,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 98.65135999999995,
+          "last": 763.7913599999999,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 1,
+      "text_preview": "6 电 工 技 术 学 报 XXXX年X月\n量、摩擦与母线电压的摄动范围分别为±15%、±20% 转速界为600 r/min，峰值角误差≤3°、末秒RMSE≤0.2°，\n和±5%，减速比固定。原始参考从0.2 s起按五次"
+    },
+    {
+      "page": 7,
+      "characters": 1842,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.65135999999995,
+          "last": 690.8113599999999,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 98,
+          "last": 771.71136,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 2,
+      "text_preview": "第X卷第X期 庄云龙 三电机共驱叶片变桨协调控制仿真研究 7\n图 3 中，动态减静态的角度 RMSE 差为\n−4.335×10⁻⁶°，95%区间为[−12.927×10⁻⁶，4.979×10⁻⁶]°，\n56/200组增大"
+    },
+    {
+      "page": 8,
+      "characters": 2052,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.65135999999995,
+          "last": 655.1713599999999,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 98.32399999999996,
+          "last": 783.11136,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 1,
+      "text_preview": "8 电 工 技 术 学 报 XXXX年X月\n负载在2.7～3.25 s升至180 kN·m，图6(b)的𝜂最 表6 反算状态对照的配对差\n低约0.333，速度折减与参考回拉限制超前误差，负载 Tab.6 Paired d"
+    },
+    {
+      "page": 9,
+      "characters": 2273,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 98.32399999999996,
+          "last": 682.77136,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 98.02435999999989,
+          "last": 700.02436,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 0,
+      "text_preview": "第X卷第X期 庄云龙 三电机共驱叶片变桨协调控制仿真研究 9\n表7 主实验电流超限与求解耗时 5.2 观测误差影响与工程应用展望\nTab.7 Current-limit excess and solver timing "
+    },
+    {
+      "page": 10,
+      "characters": 4657,
+      "columns": [
+        {
+          "x_range": [
+            53,
+            285
+          ],
+          "first": 105.82435999999996,
+          "last": 703.2913599999999,
+          "internal_gaps_over_45pt": []
+        },
+        {
+          "x_range": [
+            291,
+            545
+          ],
+          "first": 107.92399999999998,
+          "last": 674.09296,
+          "internal_gaps_over_45pt": []
+        }
+      ],
+      "images": 0,
+      "text_preview": "10 电 工 技 术 学 报 XXXX年X月\n[9] Yi D, Lin S, Wang Z. Optimal position collaborative\n参考文献 control of dual permanent "
+    }
+  ]
+}
