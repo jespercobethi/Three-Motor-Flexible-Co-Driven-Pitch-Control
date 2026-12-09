@@ -1,0 +1,15 @@
+# Oversized MATLAB binary (>100 MB GitHub file limit)
+figures_kzsny/Origin重绘_20261127/data/single_case_replay_full.mat
+
+# Python bytecode & local caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Tool / editor temporary & attachment caches
+.codex-remote-attachments/
+~$*
+*.tmp
+*.asv
+Thumbs.db
+.DS_Store

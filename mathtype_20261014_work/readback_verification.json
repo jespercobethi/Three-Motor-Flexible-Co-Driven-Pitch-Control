@@ -1,0 +1,202 @@
+[
+  {
+    "number": 1,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 2,
+    "output_fractions": 2,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 2,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 2,
+    "output_fractions": 2,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 3,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 2,
+    "output_fractions": 2,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 4,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 1,
+    "output_fractions": 1,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 5,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 1,
+    "output_fractions": 1,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 6,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 7,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 8,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 9,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 2,
+    "output_fractions": 2,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 10,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 11,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 12,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 1,
+    "output_fractions": 1,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 13,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 14,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 1,
+    "output_fractions": 1,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 15,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 16,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 0,
+    "output_fractions": 0,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 17,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 1,
+    "output_fractions": 1,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 18,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 1,
+    "output_fractions": 1,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 19,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 3,
+    "output_fractions": 3,
+    "source_radicals": 0,
+    "output_radicals": 0
+  },
+  {
+    "number": 20,
+    "text_identical": true,
+    "missing": {},
+    "added": {},
+    "source_fractions": 3,
+    "output_fractions": 3,
+    "source_radicals": 2,
+    "output_radicals": 2
+  }
+]
