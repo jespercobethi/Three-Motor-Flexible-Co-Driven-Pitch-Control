@@ -1,0 +1,98 @@
+[
+  {
+    "stem": "Fig2_freq_mismatch",
+    "png": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig2_freq_mismatch.png",
+    "pdf": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig2_freq_mismatch.pdf",
+    "svg": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig2_freq_mismatch.svg",
+    "tif": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig2_freq_mismatch.tif",
+    "size_px": [
+      1937,
+      1511
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "max_chroma": 0
+  },
+  {
+    "stem": "Fig3_error_decomposition",
+    "png": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig3_error_decomposition.png",
+    "pdf": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig3_error_decomposition.pdf",
+    "svg": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig3_error_decomposition.svg",
+    "tif": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig3_error_decomposition.tif",
+    "size_px": [
+      1937,
+      1370
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "max_chroma": 0
+  },
+  {
+    "stem": "Fig4_stability_boundary",
+    "png": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig4_stability_boundary.png",
+    "pdf": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig4_stability_boundary.pdf",
+    "svg": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig4_stability_boundary.svg",
+    "tif": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig4_stability_boundary.tif",
+    "size_px": [
+      1937,
+      1464
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "max_chroma": 0
+  },
+  {
+    "stem": "Fig5_pareto_10methods",
+    "png": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig5_pareto_10methods.png",
+    "pdf": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig5_pareto_10methods.pdf",
+    "svg": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig5_pareto_10methods.svg",
+    "tif": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig5_pareto_10methods.tif",
+    "size_px": [
+      1937,
+      1464
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "max_chroma": 0
+  },
+  {
+    "stem": "Fig6_forest_95ci",
+    "png": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig6_forest_95ci.png",
+    "pdf": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig6_forest_95ci.pdf",
+    "svg": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig6_forest_95ci.svg",
+    "tif": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig6_forest_95ci.tif",
+    "size_px": [
+      1937,
+      1464
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "max_chroma": 0
+  },
+  {
+    "stem": "Fig7_heavyload_merged",
+    "png": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig7_heavyload_merged.png",
+    "pdf": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig7_heavyload_merged.pdf",
+    "svg": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig7_heavyload_merged.svg",
+    "tif": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\黑白分图_电气工程学报_20261205\\Fig7_heavyload_merged.tif",
+    "size_px": [
+      3685,
+      2929
+    ],
+    "dpi": [
+      600.0,
+      600.0
+    ],
+    "max_chroma": 0
+  }
+]

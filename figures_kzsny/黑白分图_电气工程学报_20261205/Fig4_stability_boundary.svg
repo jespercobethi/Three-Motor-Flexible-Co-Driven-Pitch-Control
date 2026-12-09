@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="232.440945pt" height="175.748031pt" viewBox="0 0 232.440945 175.748031" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T12:26:42.595310</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 175.748031 
+L 232.440945 175.748031 
+L 232.440945 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.001575 147.628346 
+L 225.467717 147.628346 
+L 225.467717 8.787402 
+L 43.001575 8.787402 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.001575 147.628346 
+L 86.634783 147.628346 
+L 86.634783 8.787402 
+L 43.001575 8.787402 
+z
+" clip-path="url(#p8bdfaa2c04)" style="fill: #eaeaea"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 86.634783 147.628346 
+L 86.634783 8.787402 
+" clip-path="url(#p8bdfaa2c04)" style="fill: none; stroke-dasharray: 0.91,1.05; stroke-dashoffset: 0; stroke: #262626; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 122.33468 129.579024 
+L 122.33468 25.448315 
+" clip-path="url(#p8bdfaa2c04)" style="fill: none; stroke-dasharray: 3.25,1.43; stroke-dashoffset: 0; stroke: #525252; stroke-width: 0.65"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_3">
+      <defs>
+       <path id="me6ccddbd85" d="M 0 0 
+L 0 -3.4 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#me6ccddbd85" x="58.868196" y="147.628346" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="58.868196" y="155.836159" transform="rotate(-0 58.868196 155.836159)">10</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#me6ccddbd85" x="98.534748" y="147.628346" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="98.534748" y="155.836159" transform="rotate(-0 98.534748 155.836159)">15</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#me6ccddbd85" x="138.201301" y="147.628346" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="138.201301" y="155.836159" transform="rotate(-0 138.201301 155.836159)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#me6ccddbd85" x="177.867853" y="147.628346" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="177.867853" y="155.836159" transform="rotate(-0 177.867853 155.836159)">25</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#me6ccddbd85" x="217.534406" y="147.628346" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="217.534406" y="155.836159" transform="rotate(-0 217.534406 155.836159)">30</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <!-- 预测时域 $T_{\mathrm{p}}/\mathrm{ms}$ -->
+     <g transform="translate(106.634646 167.580456)">
+      <text>
+       <tspan x="0" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">预</tspan>
+       <tspan x="8" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">测</tspan>
+       <tspan x="16" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">时</tspan>
+       <tspan x="24" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">域</tspan>
+       <tspan x="32" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'"> </tspan>
+       <tspan x="36" y="-0.4375" style="font-style: italic; font-size: 8px; font-family: 'STIXGeneral'">T</tspan>
+       <tspan x="40.447983" y="0.621875" style="font-size: 5.6px; font-family: 'STIXGeneral'">p</tspan>
+       <tspan x="43.601097" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">/</tspan>
+       <tspan x="45.825081" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">m</tspan>
+       <tspan x="52.049065" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">s</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <defs>
+       <path id="m401cb87851" d="M 0 0 
+L 3.4 0 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m401cb87851" x="43.001575" y="126.471631" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: end" x="40.001575" y="129.075537" transform="rotate(-0 40.001575 129.075537)">550</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m401cb87851" x="43.001575" y="93.414263" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: end" x="40.001575" y="96.018169" transform="rotate(-0 40.001575 96.018169)">600</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m401cb87851" x="43.001575" y="60.356895" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: end" x="40.001575" y="62.960802" transform="rotate(-0 40.001575 62.960802)">650</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m401cb87851" x="43.001575" y="27.299528" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: end" x="40.001575" y="29.903434" transform="rotate(-0 40.001575 29.903434)">700</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <!-- 验证集转矩比例偏差 $\mathrm{RMS/(N\cdot m)}$ -->
+     <g transform="translate(23.311575 136.767874) rotate(-90)">
+      <text>
+       <tspan x="0" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">验</tspan>
+       <tspan x="8" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">证</tspan>
+       <tspan x="16" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">集</tspan>
+       <tspan x="24" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">转</tspan>
+       <tspan x="32" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">矩</tspan>
+       <tspan x="40" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">比</tspan>
+       <tspan x="48" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">例</tspan>
+       <tspan x="56" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">偏</tspan>
+       <tspan x="64" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'">差</tspan>
+       <tspan x="72" y="-0.40625" style="font-size: 8px; font-family: 'SimSun'"> </tspan>
+       <tspan x="76" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">R</tspan>
+       <tspan x="81.335983" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">M</tspan>
+       <tspan x="88.447968" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">S</tspan>
+       <tspan x="92.89595" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">/</tspan>
+       <tspan x="95.119934" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">(</tspan>
+       <tspan x="97.78392" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">N</tspan>
+       <tspan x="104.715103" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">⋅</tspan>
+       <tspan x="108.158295" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">m</tspan>
+       <tspan x="114.382278" y="-0.40625" style="font-size: 8px; font-family: 'STIXGeneral'">)</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 43.001575 147.628346 
+L 43.001575 8.787402 
+" style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 43.001575 147.628346 
+L 225.467717 147.628346 
+" style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 58.868196 67.314051 
+L 74.734817 88.739046 
+L 98.534748 86.660992 
+L 138.201301 70.563259 
+L 177.867853 53.844152 
+L 217.534406 39.294455 
+" clip-path="url(#p8bdfaa2c04)" style="fill: none; stroke: #000000; stroke-width: 0.95; stroke-linecap: square"/>
+    <defs>
+     <path id="m0b7e7f6e70" d="M 0 1.8 
+C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792 
+C 1.610341 0.935244 1.8 0.477366 1.8 0 
+C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792 
+C 0.935244 -1.610341 0.477366 -1.8 0 -1.8 
+C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792 
+C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0 
+C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792 
+C -0.935244 1.610341 -0.477366 1.8 0 1.8 
+z
+" style="stroke: #000000; stroke-width: 0.75"/>
+    </defs>
+    <g clip-path="url(#p8bdfaa2c04)">
+     <use xlink:href="#m0b7e7f6e70" x="58.868196" y="67.314051" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75"/>
+     <use xlink:href="#m0b7e7f6e70" x="74.734817" y="88.739046" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75"/>
+     <use xlink:href="#m0b7e7f6e70" x="98.534748" y="86.660992" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75"/>
+     <use xlink:href="#m0b7e7f6e70" x="138.201301" y="70.563259" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75"/>
+     <use xlink:href="#m0b7e7f6e70" x="177.867853" y="53.844152" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75"/>
+     <use xlink:href="#m0b7e7f6e70" x="217.534406" y="39.294455" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 58.868196 57.49462 
+L 74.734817 109.615144 
+L 98.534748 106.332605 
+L 138.201301 87.49064 
+L 177.867853 67.416993 
+L 217.534406 49.124514 
+" clip-path="url(#p8bdfaa2c04)" style="fill: none; stroke-dasharray: 4.75,2.09; stroke-dashoffset: 0; stroke: #262626; stroke-width: 0.95"/>
+    <defs>
+     <path id="m285404c78e" d="M -1.7 1.7 
+L 1.7 1.7 
+L 1.7 -1.7 
+L -1.7 -1.7 
+z
+" style="stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p8bdfaa2c04)">
+     <use xlink:href="#m285404c78e" x="58.868196" y="57.49462" style="fill: #ffffff; stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m285404c78e" x="74.734817" y="109.615144" style="fill: #ffffff; stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m285404c78e" x="98.534748" y="106.332605" style="fill: #ffffff; stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m285404c78e" x="138.201301" y="87.49064" style="fill: #ffffff; stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m285404c78e" x="177.867853" y="67.416993" style="fill: #ffffff; stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m285404c78e" x="217.534406" y="49.124514" style="fill: #ffffff; stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 74.734817 117.124642 
+L 98.534748 114.43863 
+L 138.201301 94.775606 
+L 177.867853 73.653847 
+L 217.534406 53.902199 
+" clip-path="url(#p8bdfaa2c04)" style="fill: none; stroke-dasharray: 4.56,1.615,1.14,1.615; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.95"/>
+    <defs>
+     <path id="m27e3ebb148" d="M 0 -1.95 
+L -1.95 1.95 
+L 1.95 1.95 
+z
+" style="stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p8bdfaa2c04)">
+     <use xlink:href="#m27e3ebb148" x="74.734817" y="117.124642" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m27e3ebb148" x="98.534748" y="114.43863" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m27e3ebb148" x="138.201301" y="94.775606" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m27e3ebb148" x="177.867853" y="73.653847" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#m27e3ebb148" x="217.534406" y="53.902199" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 74.734817 121.398801 
+L 98.534748 119.573487 
+L 138.201301 99.507908 
+L 177.867853 77.883649 
+L 217.534406 57.258377 
+" clip-path="url(#p8bdfaa2c04)" style="fill: none; stroke-dasharray: 1.235,1.425; stroke-dashoffset: 0; stroke: #525252; stroke-width: 0.95"/>
+    <defs>
+     <path id="mba6bb7d4fc" d="M 0 2.333452 
+L 2.333452 0 
+L 0 -2.333452 
+L -2.333452 0 
+z
+" style="stroke: #525252; stroke-width: 0.75; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p8bdfaa2c04)">
+     <use xlink:href="#mba6bb7d4fc" x="74.734817" y="121.398801" style="fill: #ffffff; stroke: #525252; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#mba6bb7d4fc" x="98.534748" y="119.573487" style="fill: #ffffff; stroke: #525252; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#mba6bb7d4fc" x="138.201301" y="99.507908" style="fill: #ffffff; stroke: #525252; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#mba6bb7d4fc" x="177.867853" y="77.883649" style="fill: #ffffff; stroke: #525252; stroke-width: 0.75; stroke-linejoin: miter"/>
+     <use xlink:href="#mba6bb7d4fc" x="217.534406" y="57.258377" style="fill: #ffffff; stroke: #525252; stroke-width: 0.75; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 130.932423 131.869409 
+Q 115.85477 124.372632 101.364475 117.167897 
+" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 102.997293 119.386907 
+L 101.364475 117.167897 
+L 104.119234 117.130439 
+z
+" style="stroke: #000000; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <!-- 选定点：$\mathrm{15\ ms},\ \lambda=120\ \mathrm{rad/s}$ -->
+    <g transform="translate(100.12141 140.056136)">
+     <text>
+      <tspan x="0" y="-0.28125" style="font-size: 7px; font-family: 'SimSun'">选</tspan>
+      <tspan x="7" y="-0.28125" style="font-size: 7px; font-family: 'SimSun'">定</tspan>
+      <tspan x="14" y="-0.28125" style="font-size: 7px; font-family: 'SimSun'">点</tspan>
+      <tspan x="21" y="-0.28125" style="font-size: 7px; font-family: 'SimSun'">：</tspan>
+      <tspan x="28" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">1</tspan>
+      <tspan x="31.5" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">5</tspan>
+      <tspan x="36.684645" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">m</tspan>
+      <tspan x="42.130644" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">s</tspan>
+      <tspan x="44.853636" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">,</tspan>
+      <tspan x="53.515869" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">=</tspan>
+      <tspan x="59.321664" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">1</tspan>
+      <tspan x="62.821664" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">2</tspan>
+      <tspan x="66.321664" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">0</tspan>
+      <tspan x="71.506309" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">r</tspan>
+      <tspan x="73.837303" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">a</tspan>
+      <tspan x="76.945289" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">d</tspan>
+      <tspan x="80.445289" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">/</tspan>
+      <tspan x="82.391289" y="-0.28125" style="font-size: 7px; font-family: 'STIXGeneral'">s</tspan>
+      <tspan x="49.299078" y="-0.28125" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">λ</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- $\mathrm{0\ ms}$延迟最劣角点 $T_{\mathrm{p}}\leq 13\ \mathrm{ms}$失稳 -->
+    <g transform="translate(89.014776 19.906465)">
+     <text>
+      <tspan x="0" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">0</tspan>
+      <tspan x="5.092065" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">m</tspan>
+      <tspan x="10.44082" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">s</tspan>
+      <tspan x="65.333566" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">≤</tspan>
+      <tspan x="71.035696" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">1</tspan>
+      <tspan x="74.473196" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">3</tspan>
+      <tspan x="79.565261" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">m</tspan>
+      <tspan x="84.914016" y="-0.25" style="font-size: 6.9px; font-family: 'STIXGeneral'">s</tspan>
+      <tspan x="13.115197" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">延</tspan>
+      <tspan x="19.990197" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">迟</tspan>
+      <tspan x="26.865197" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">最</tspan>
+      <tspan x="33.740197" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">劣</tspan>
+      <tspan x="40.615197" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">角</tspan>
+      <tspan x="47.490197" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">点</tspan>
+      <tspan x="54.365197" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'"> </tspan>
+      <tspan x="87.588394" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">失</tspan>
+      <tspan x="94.463394" y="-0.25" style="font-size: 6.9px; font-family: 'SimSun'">稳</tspan>
+      <tspan x="57.802697" y="-0.25" style="font-style: italic; font-size: 6.9px; font-family: 'STIXGeneral'">T</tspan>
+      <tspan x="61.625192" y="0.678125" style="font-size: 4.83px; font-family: 'STIXGeneral'">p</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_14">
+    <!-- $\mathrm{1\ ms}$延迟 $T_{\mathrm{p}}=18\ \mathrm{ms}$ -->
+    <g transform="translate(125.508004 32.991412)">
+     <text>
+      <tspan x="0" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">1</tspan>
+      <tspan x="5.092065" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">m</tspan>
+      <tspan x="10.44082" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">s</tspan>
+      <tspan x="37.833566" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">=</tspan>
+      <tspan x="43.535696" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">1</tspan>
+      <tspan x="46.973196" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">8</tspan>
+      <tspan x="52.065261" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">m</tspan>
+      <tspan x="57.414016" y="-0.46875" style="font-size: 6.9px; font-family: 'STIXGeneral'">s</tspan>
+      <tspan x="13.115197" y="-0.46875" style="font-size: 6.9px; font-family: 'SimSun'">延</tspan>
+      <tspan x="19.990197" y="-0.46875" style="font-size: 6.9px; font-family: 'SimSun'">迟</tspan>
+      <tspan x="26.865197" y="-0.46875" style="font-size: 6.9px; font-family: 'SimSun'"> </tspan>
+      <tspan x="30.302697" y="-0.46875" style="font-style: italic; font-size: 6.9px; font-family: 'STIXGeneral'">T</tspan>
+      <tspan x="34.125192" y="0.459375" style="font-size: 4.83px; font-family: 'STIXGeneral'">p</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.9px; font-family: 'SimSun', 'Times New Roman', 'Arial', sans-serif; text-anchor: start" x="125.508004" y="44.176215" transform="rotate(-0 125.508004 44.176215)">全角点局部谱稳定</text>
+   </g>
+   <g id="line2d_16">
+    <defs>
+     <path id="m4eb7d413fc" d="M 0 -2.8 
+L -2.8 2.8 
+L 2.8 2.8 
+z
+" style="stroke: #000000; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p8bdfaa2c04)">
+     <use xlink:href="#m4eb7d413fc" x="98.534748" y="114.43863" style="stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_17">
+     <path d="M 163.019055 103.615946 
+L 170.219055 103.615946 
+L 177.419055 103.615946 
+" style="fill: none; stroke: #000000; stroke-width: 0.95; stroke-linecap: square"/>
+     <g>
+      <use xlink:href="#m0b7e7f6e70" x="170.219055" y="103.615946" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75"/>
+     </g>
+    </g>
+    <g id="text_16">
+     <!-- $\lambda=60\ \mathrm{rad/s}$ -->
+     <g transform="translate(180.299055 106.135946)">
+      <text>
+       <tspan x="0" y="-0.21875" style="font-style: italic; font-size: 7.2px; font-family: 'STIXGeneral'">λ</tspan>
+       <tspan x="4.367395" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">=</tspan>
+       <tspan x="10.380542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">6</tspan>
+       <tspan x="14.005542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">0</tspan>
+       <tspan x="19.375357" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">r</tspan>
+       <tspan x="21.789603" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">a</tspan>
+       <tspan x="25.008597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">d</tspan>
+       <tspan x="28.633597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">/</tspan>
+       <tspan x="30.6491" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">s</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_18">
+     <path d="M 163.019055 111.274946 
+L 170.219055 111.274946 
+L 177.419055 111.274946 
+" style="fill: none; stroke-dasharray: 4.75,2.09; stroke-dashoffset: 0; stroke: #262626; stroke-width: 0.95"/>
+     <g>
+      <use xlink:href="#m285404c78e" x="170.219055" y="111.274946" style="fill: #ffffff; stroke: #262626; stroke-width: 0.75; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_17">
+     <!-- $\lambda=90\ \mathrm{rad/s}$ -->
+     <g transform="translate(180.299055 113.794946)">
+      <text>
+       <tspan x="0" y="-0.21875" style="font-style: italic; font-size: 7.2px; font-family: 'STIXGeneral'">λ</tspan>
+       <tspan x="4.367395" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">=</tspan>
+       <tspan x="10.380542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">9</tspan>
+       <tspan x="14.005542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">0</tspan>
+       <tspan x="19.375357" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">r</tspan>
+       <tspan x="21.789603" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">a</tspan>
+       <tspan x="25.008597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">d</tspan>
+       <tspan x="28.633597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">/</tspan>
+       <tspan x="30.6491" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">s</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_19">
+     <path d="M 163.019055 118.933946 
+L 170.219055 118.933946 
+L 177.419055 118.933946 
+" style="fill: none; stroke-dasharray: 4.56,1.615,1.14,1.615; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.95"/>
+     <g>
+      <use xlink:href="#m27e3ebb148" x="170.219055" y="118.933946" style="fill: #ffffff; stroke: #000000; stroke-width: 0.75; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_18">
+     <!-- $\lambda=120\ \mathrm{rad/s}$ -->
+     <g transform="translate(180.299055 121.453946)">
+      <text>
+       <tspan x="0" y="-0.21875" style="font-style: italic; font-size: 7.2px; font-family: 'STIXGeneral'">λ</tspan>
+       <tspan x="4.367395" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">=</tspan>
+       <tspan x="10.380542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">1</tspan>
+       <tspan x="14.005542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">2</tspan>
+       <tspan x="17.630542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">0</tspan>
+       <tspan x="23.000357" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">r</tspan>
+       <tspan x="25.414603" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">a</tspan>
+       <tspan x="28.633597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">d</tspan>
+       <tspan x="32.258597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">/</tspan>
+       <tspan x="34.2741" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">s</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_20">
+     <path d="M 163.019055 126.592946 
+L 170.219055 126.592946 
+L 177.419055 126.592946 
+" style="fill: none; stroke-dasharray: 1.235,1.425; stroke-dashoffset: 0; stroke: #525252; stroke-width: 0.95"/>
+     <g>
+      <use xlink:href="#mba6bb7d4fc" x="170.219055" y="126.592946" style="fill: #ffffff; stroke: #525252; stroke-width: 0.75; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_19">
+     <!-- $\lambda=160\ \mathrm{rad/s}$ -->
+     <g transform="translate(180.299055 129.112946)">
+      <text>
+       <tspan x="0" y="-0.21875" style="font-style: italic; font-size: 7.2px; font-family: 'STIXGeneral'">λ</tspan>
+       <tspan x="4.367395" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">=</tspan>
+       <tspan x="10.380542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">1</tspan>
+       <tspan x="14.005542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">6</tspan>
+       <tspan x="17.630542" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">0</tspan>
+       <tspan x="23.000357" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">r</tspan>
+       <tspan x="25.414603" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">a</tspan>
+       <tspan x="28.633597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">d</tspan>
+       <tspan x="32.258597" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">/</tspan>
+       <tspan x="34.2741" y="-0.21875" style="font-size: 7.2px; font-family: 'STIXGeneral'">s</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8bdfaa2c04">
+   <rect x="43.001575" y="8.787402" width="182.466142" height="138.840945"/>
+  </clipPath>
+ </defs>
+</svg>

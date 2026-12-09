@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="232.440945pt" height="175.748031pt" viewBox="0 0 232.440945 175.748031" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-06T12:26:44.185283</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 175.748031 
+L 232.440945 175.748031 
+L 232.440945 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 76.705512 146.749606 
+L 224.305512 146.749606 
+L 224.305512 7.908661 
+L 76.705512 7.908661 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 218.341875 146.749606 
+L 218.341875 7.908661 
+" clip-path="url(#pb151311405)" style="fill: none; stroke-dasharray: 3.25,1.43; stroke-dashoffset: 0; stroke: #525252; stroke-width: 0.65"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_2">
+      <defs>
+       <path id="m9c5fc87133" d="M 0 0 
+L 0 -3.4 
+" style="stroke: #000000; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9c5fc87133" x="90.549668" y="146.749606" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="90.549668" y="154.957419" transform="rotate(-0 90.549668 154.957419)">−600</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m9c5fc87133" x="133.14707" y="146.749606" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="133.14707" y="154.957419" transform="rotate(-0 133.14707 154.957419)">−400</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m9c5fc87133" x="175.744473" y="146.749606" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="175.744473" y="154.957419" transform="rotate(-0 175.744473 154.957419)">−200</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m9c5fc87133" x="218.341875" y="146.749606" style="stroke: #000000; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7.5px; font-family: 'Times New Roman'; text-anchor: middle" x="218.341875" y="154.957419" transform="rotate(-0 218.341875 154.957419)">0</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <!-- 配对均值差$\mathrm{/(N\cdot m)}$（负值为本文更优） -->
+     <g transform="translate(82.425512 166.701716)">
+      <text>
+       <tspan x="0" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">配</tspan>
+       <tspan x="8" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">对</tspan>
+       <tspan x="16" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">均</tspan>
+       <tspan x="24" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">值</tspan>
+       <tspan x="32" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">差</tspan>
+       <tspan x="64.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">（</tspan>
+       <tspan x="72.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">负</tspan>
+       <tspan x="80.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">值</tspan>
+       <tspan x="88.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">为</tspan>
+       <tspan x="96.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">本</tspan>
+       <tspan x="104.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">文</tspan>
+       <tspan x="112.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">更</tspan>
+       <tspan x="120.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">优</tspan>
+       <tspan x="128.150314" y="-0.4375" style="font-size: 8px; font-family: 'SimSun'">）</tspan>
+       <tspan x="40" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">/</tspan>
+       <tspan x="42.223984" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">(</tspan>
+       <tspan x="44.88797" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">N</tspan>
+       <tspan x="51.819153" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">⋅</tspan>
+       <tspan x="55.262344" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">m</tspan>
+       <tspan x="61.486328" y="-0.4375" style="font-size: 8px; font-family: 'STIXGeneral'">)</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <!-- 文献$\mathrm{[12]}$适配法 -->
+      <g transform="translate(25.181512 137.623967)">
+       <text>
+        <tspan x="0" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">文</tspan>
+        <tspan x="7.25" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">献</tspan>
+        <tspan x="26.578491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">适</tspan>
+        <tspan x="33.828491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">配</tspan>
+        <tspan x="41.078491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">法</tspan>
+        <tspan x="14.5" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">[</tspan>
+        <tspan x="16.914246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">1</tspan>
+        <tspan x="20.539246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">2</tspan>
+        <tspan x="24.164246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">]</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 7.2px; font-family: 'SimSun', 'Times New Roman', 'Arial', sans-serif; text-anchor: end" x="73.205512" y="118.868348" transform="rotate(-0 73.205512 118.868348)">含等速惩罚法</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <!-- 主从$\mathrm{PI}$ -->
+      <g transform="translate(52.397512 100.175167)">
+       <text>
+        <tspan x="0" y="-0.34375" style="font-size: 7.2px; font-family: 'SimSun'">主</tspan>
+        <tspan x="7.25" y="-0.34375" style="font-size: 7.2px; font-family: 'SimSun'">从</tspan>
+        <tspan x="14.5" y="-0.34375" style="font-size: 7.2px; font-family: 'STIXGeneral'">P</tspan>
+        <tspan x="18.538254" y="-0.34375" style="font-size: 7.2px; font-family: 'STIXGeneral'">I</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <!-- 文献$\mathrm{[11]}$适配法 -->
+      <g transform="translate(25.181512 81.714861)">
+       <text>
+        <tspan x="0" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">文</tspan>
+        <tspan x="7.25" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">献</tspan>
+        <tspan x="26.578491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">适</tspan>
+        <tspan x="33.828491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">配</tspan>
+        <tspan x="41.078491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">法</tspan>
+        <tspan x="14.5" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">[</tspan>
+        <tspan x="16.914246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">1</tspan>
+        <tspan x="20.539246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">1</tspan>
+        <tspan x="24.164246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">]</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <!-- 文献$\mathrm{[10]}$适配法 -->
+      <g transform="translate(25.181512 63.078493)">
+       <text>
+        <tspan x="0" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">文</tspan>
+        <tspan x="7.25" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">献</tspan>
+        <tspan x="26.578491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">适</tspan>
+        <tspan x="33.828491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">配</tspan>
+        <tspan x="41.078491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">法</tspan>
+        <tspan x="14.5" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">[</tspan>
+        <tspan x="16.914246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">1</tspan>
+        <tspan x="20.539246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">0</tspan>
+        <tspan x="24.164246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">]</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <!-- 文献$\mathrm{[7]}$适配法 -->
+      <g transform="translate(28.781512 44.442125)">
+       <text>
+        <tspan x="0" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">文</tspan>
+        <tspan x="7.25" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">献</tspan>
+        <tspan x="22.953491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">适</tspan>
+        <tspan x="30.203491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">配</tspan>
+        <tspan x="37.453491" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">法</tspan>
+        <tspan x="14.5" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">[</tspan>
+        <tspan x="16.914246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">7</tspan>
+        <tspan x="20.539246" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">]</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <!-- 静态$\mathrm{WLS[9]}$ -->
+      <g transform="translate(35.189512 25.805756)">
+       <text>
+        <tspan x="0" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">静</tspan>
+        <tspan x="7.25" y="-0.234375" style="font-size: 7.2px; font-family: 'SimSun'">态</tspan>
+        <tspan x="14.5" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">W</tspan>
+        <tspan x="21.344009" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">L</tspan>
+        <tspan x="25.773758" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">S</tspan>
+        <tspan x="29.804764" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">[</tspan>
+        <tspan x="32.219009" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">9</tspan>
+        <tspan x="35.844009" y="-0.234375" style="font-size: 7.2px; font-family: 'STIXGeneral'">]</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 8px; font-family: 'SimSun', 'Times New Roman', 'Arial', sans-serif; text-anchor: middle" x="19.150262" y="77.329134" transform="rotate(-90 19.150262 77.329134)">对照方法</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 76.705512 146.749606 
+L 76.705512 7.908661 
+" style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 76.705512 146.749606 
+L 224.305512 146.749606 
+" style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 83.979932 22.817756 
+L 98.034191 22.817756 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 83.979932 25.799575 
+L 83.979932 19.835937 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 98.034191 25.799575 
+L 98.034191 19.835937 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.2px; font-family: 'Times New Roman'; text-anchor: start" x="101.867957" y="24.547444" transform="rotate(-0 101.867957 24.547444)">−597.9</text>
+   </g>
+   <g id="line2d_16">
+    <path d="M 85.770947 41.454125 
+L 99.656713 41.454125 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 85.770947 44.435944 
+L 85.770947 38.472306 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 99.656713 44.435944 
+L 99.656713 38.472306 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.2px; font-family: 'Times New Roman'; text-anchor: start" x="103.490479" y="43.183812" transform="rotate(-0 103.490479 43.183812)">−590.0</text>
+   </g>
+   <g id="line2d_19">
+    <path d="M 87.979687 60.090493 
+L 101.696328 60.090493 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 87.979687 63.072312 
+L 87.979687 57.108674 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 101.696328 63.072312 
+L 101.696328 57.108674 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.2px; font-family: 'Times New Roman'; text-anchor: start" x="105.530095" y="61.820181" transform="rotate(-0 105.530095 61.820181)">−580.3</text>
+   </g>
+   <g id="line2d_22">
+    <path d="M 169.672646 78.726861 
+L 175.857271 78.726861 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 169.672646 81.70868 
+L 169.672646 75.745043 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 175.857271 81.70868 
+L 175.857271 75.745043 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.2px; font-family: 'Times New Roman'; text-anchor: start" x="179.691037" y="80.456549" transform="rotate(-0 179.691037 80.456549)">−214.0</text>
+   </g>
+   <g id="line2d_25">
+    <path d="M 173.421138 97.36323 
+L 181.483368 97.36323 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 173.421138 100.345049 
+L 173.421138 94.381411 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 181.483368 100.345049 
+L 181.483368 94.381411 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.2px; font-family: 'Times New Roman'; text-anchor: end" x="169.587371" y="99.092917" transform="rotate(-0 169.587371 99.092917)">−191.9</text>
+   </g>
+   <g id="line2d_28">
+    <path d="M 175.579744 115.999598 
+L 181.390985 115.999598 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 175.579744 118.981417 
+L 175.579744 113.017779 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 181.390985 118.981417 
+L 181.390985 113.017779 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.2px; font-family: 'Times New Roman'; text-anchor: end" x="171.745978" y="117.729286" transform="rotate(-0 171.745978 117.729286)">−187.1</text>
+   </g>
+   <g id="line2d_31">
+    <path d="M 193.232581 134.635967 
+L 198.976992 134.635967 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 193.232581 137.617786 
+L 193.232581 131.654148 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 198.976992 137.617786 
+L 198.976992 131.654148 
+" clip-path="url(#pb151311405)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.2px; font-family: 'Times New Roman'; text-anchor: end" x="189.398814" y="136.365654" transform="rotate(-0 189.398814 136.365654)">−102.0</text>
+   </g>
+   <g id="line2d_34">
+    <defs>
+     <path id="m900b39c0f0" d="M 0 1.9 
+C 0.503886 1.9 0.987202 1.699804 1.343503 1.343503 
+C 1.699804 0.987202 1.9 0.503886 1.9 0 
+C 1.9 -0.503886 1.699804 -0.987202 1.343503 -1.343503 
+C 0.987202 -1.699804 0.503886 -1.9 0 -1.9 
+C -0.503886 -1.9 -0.987202 -1.699804 -1.343503 -1.343503 
+C -1.699804 -0.987202 -1.9 -0.503886 -1.9 0 
+C -1.9 0.503886 -1.699804 0.987202 -1.343503 1.343503 
+C -0.987202 1.699804 -0.503886 1.9 0 1.9 
+z
+" style="stroke: #000000"/>
+    </defs>
+    <g clip-path="url(#pb151311405)">
+     <use xlink:href="#m900b39c0f0" x="91.001201" y="22.817756" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_35">
+    <g clip-path="url(#pb151311405)">
+     <use xlink:href="#m900b39c0f0" x="92.669859" y="41.454125" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_36">
+    <g clip-path="url(#pb151311405)">
+     <use xlink:href="#m900b39c0f0" x="94.738911" y="60.090493" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_37">
+    <g clip-path="url(#pb151311405)">
+     <use xlink:href="#m900b39c0f0" x="172.771987" y="78.726861" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_38">
+    <g clip-path="url(#pb151311405)">
+     <use xlink:href="#m900b39c0f0" x="177.471896" y="97.36323" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_39">
+    <g clip-path="url(#pb151311405)">
+     <use xlink:href="#m900b39c0f0" x="178.482774" y="115.999598" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="line2d_40">
+    <g clip-path="url(#pb151311405)">
+     <use xlink:href="#m900b39c0f0" x="196.618415" y="134.635967" style="stroke: #000000"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_41">
+     <g>
+      <use xlink:href="#m900b39c0f0" x="87.421512" y="127.345597" style="stroke: #000000"/>
+     </g>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 6.6px; font-family: 'SimSun', 'Times New Roman', 'Arial', sans-serif; text-anchor: start" x="94.879512" y="129.655597" transform="rotate(-0 94.879512 129.655597)">配对均值差</text>
+    </g>
+    <g id="line2d_42">
+     <path d="M 82.471512 135.133597 
+L 87.421512 135.133597 
+L 92.371512 135.133597 
+" style="fill: none; stroke: #000000; stroke-width: 1.05; stroke-linecap: square"/>
+    </g>
+    <g id="text_22">
+     <!-- 分层$\mathrm{95\%}$置信区间 -->
+     <g transform="translate(94.879512 137.443597)">
+      <text>
+       <tspan x="0" y="-0.28125" style="font-size: 6.6px; font-family: 'SimSun'">分</tspan>
+       <tspan x="6.625" y="-0.28125" style="font-size: 6.6px; font-family: 'SimSun'">层</tspan>
+       <tspan x="24.823837" y="-0.28125" style="font-size: 6.6px; font-family: 'SimSun'">置</tspan>
+       <tspan x="31.448837" y="-0.28125" style="font-size: 6.6px; font-family: 'SimSun'">信</tspan>
+       <tspan x="38.073837" y="-0.28125" style="font-size: 6.6px; font-family: 'SimSun'">区</tspan>
+       <tspan x="44.698837" y="-0.28125" style="font-size: 6.6px; font-family: 'SimSun'">间</tspan>
+       <tspan x="13.25" y="-0.28125" style="font-size: 6.6px; font-family: 'STIXGeneral'">9</tspan>
+       <tspan x="16.562485" y="-0.28125" style="font-size: 6.6px; font-family: 'STIXGeneral'">5</tspan>
+       <tspan x="19.874969" y="-0.28125" style="font-size: 6.6px; font-family: 'STIXGeneral'">%</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 76.705512 9.991276 
+Q 76.705512 5.131843 76.705512 0.97283 
+" style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linecap: round"/>
+    <path d="M 74.945512 4.33283 
+L 76.705512 0.97283 
+L 78.465512 4.33283 
+z
+" style="stroke: #000000; stroke-width: 0.65; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb151311405">
+   <rect x="76.705512" y="7.908661" width="147.6" height="138.840945"/>
+  </clipPath>
+ </defs>
+</svg>
