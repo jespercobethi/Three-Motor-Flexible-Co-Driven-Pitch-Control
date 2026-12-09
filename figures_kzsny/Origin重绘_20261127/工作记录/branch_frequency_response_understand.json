@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0",
+  "ok": true,
+  "state": "awaiting_semantic_confirmation",
+  "source": {
+    "file_name": "branch_frequency_response.csv",
+    "sha256": "78dcc65b4420197e88e15d10ff1d67e82f71d230d50b0bb8f2752b932a115189",
+    "columns": [
+      "w_rad_s",
+      "f_Hz",
+      "G_nom_mag",
+      "G_nom_deg",
+      "G_soft_mag",
+      "G_soft_deg",
+      "G_stiff_mag",
+      "G_stiff_deg",
+      "G_mismatch_mag"
+    ],
+    "bytes_unchanged": true
+  },
+  "template": {
+    "id": "trend",
+    "name": "多系列趋势折线图"
+  },
+  "understanding": {
+    "domain": {
+      "family": "trend",
+      "mode": "default",
+      "confidence": 1.0,
+      "source_adapter_hint": "editaplot_trend"
+    },
+    "proposal_hash": "0aa34bf599b70a6c16635638ca591035aae6fc845cbea3f606a088a3a573ab22",
+    "column_decisions": [
+      {
+        "item_id": "source_000",
+        "item_type": "source_column",
+        "source_column": "w_rad_s",
+        "semantic_role": "x",
+        "disposition": "render_primary",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "主要图形元素：默认绘制"
+      },
+      {
+        "item_id": "source_001",
+        "item_type": "source_column",
+        "source_column": "f_Hz",
+        "semantic_role": "ignored",
+        "disposition": "retain_not_render",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "保留在数据/工作簿中：不在图上呈现"
+      },
+      {
+        "item_id": "source_002",
+        "item_type": "source_column",
+        "source_column": "G_nom_mag",
+        "semantic_role": "series",
+        "disposition": "render_primary",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "主要图形元素：默认绘制"
+      },
+      {
+        "item_id": "source_003",
+        "item_type": "source_column",
+        "source_column": "G_nom_deg",
+        "semantic_role": "ignored",
+        "disposition": "retain_not_render",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "保留在数据/工作簿中：不在图上呈现"
+      },
+      {
+        "item_id": "source_004",
+        "item_type": "source_column",
+        "source_column": "G_soft_mag",
+        "semantic_role": "series",
+        "disposition": "render_primary",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "主要图形元素：默认绘制"
+      },
+      {
+        "item_id": "source_005",
+        "item_type": "source_column",
+        "source_column": "G_soft_deg",
+        "semantic_role": "ignored",
+        "disposition": "retain_not_render",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "保留在数据/工作簿中：不在图上呈现"
+      },
+      {
+        "item_id": "source_006",
+        "item_type": "source_column",
+        "source_column": "G_stiff_mag",
+        "semantic_role": "series",
+        "disposition": "render_primary",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "主要图形元素：默认绘制"
+      },
+      {
+        "item_id": "source_007",
+        "item_type": "source_column",
+        "source_column": "G_stiff_deg",
+        "semantic_role": "ignored",
+        "disposition": "retain_not_render",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "保留在数据/工作簿中：不在图上呈现"
+      },
+      {
+        "item_id": "source_008",
+        "item_type": "source_column",
+        "source_column": "G_mismatch_mag",
+        "semantic_role": "series",
+        "disposition": "render_primary",
+        "confidence": 1.0,
+        "evidence_codes": [
+          "user_confirmed_column_mapping"
+        ],
+        "alternatives": [],
+        "decision_zh": "主要图形元素：默认绘制"
+      }
+    ],
+    "derived_items": [],
+    "figure_elements": [
+      {
+        "element_id": "series_000",
+        "element_kind": "line",
+        "data_item_ids": [
+          "source_000",
+          "source_002"
+        ],
+        "required": true,
+        "visible_by_default": true,
+        "axis": "left",
+        "legend_label": "G_nom_mag"
+      },
+      {
+        "element_id": "series_001",
+        "element_kind": "line",
+        "data_item_ids": [
+          "source_000",
+          "source_004"
+        ],
+        "required": true,
+        "visible_by_default": true,
+        "axis": "left",
+        "legend_label": "G_soft_mag"
+      },
+      {
+        "element_id": "series_002",
+        "element_kind": "line",
+        "data_item_ids": [
+          "source_000",
+          "source_006"
+        ],
+        "required": true,
+        "visible_by_default": true,
+        "axis": "left",
+        "legend_label": "G_stiff_mag"
+      },
+      {
+        "element_id": "series_003",
+        "element_kind": "line",
+        "data_item_ids": [
+          "source_000",
+          "source_008"
+        ],
+        "required": true,
+        "visible_by_default": true,
+        "axis": "left",
+        "legend_label": "G_mismatch_mag"
+      }
+    ],
+    "ambiguities": []
+  },
+  "confirmation_gate": {
+    "required": true,
+    "can_confirm_now": true,
+    "uncertain_item_ids": [],
+    "blocking_ambiguity_ids": [],
+    "message_zh": "请核对：数据类型、每列用途、需要画出的元素、只用于计算/验证的列，以及明确不画的列。确认无误后，再把下面的确认对象交给 plan。",
+    "confirmation_payload_template": {
+      "proposal_hash": "0aa34bf599b70a6c16635638ca591035aae6fc845cbea3f606a088a3a573ab22",
+      "confirmed": true,
+      "approved_derived_item_ids": [],
+      "resolved_ambiguities": {}
+    }
+  },
+  "execution": {
+    "plan_created": false,
+    "render_started": false,
+    "origin_called": false
+  }
+}
+

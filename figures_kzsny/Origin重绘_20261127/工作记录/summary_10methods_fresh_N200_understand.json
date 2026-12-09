@@ -1,0 +1,8 @@
+
+{
+  "ok": false,
+  "error": {
+    "code": "non_numeric",
+    "message": "Column 'method_id' contains a non-numeric value at data row 2."
+  }
+}

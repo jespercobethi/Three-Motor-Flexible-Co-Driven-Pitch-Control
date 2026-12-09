@@ -1,0 +1,729 @@
+{
+  "all_columns_classified_once": true,
+  "uncertain_items": [],
+  "sources": [
+    {
+      "file": "branch_frequency_response.csv",
+      "sha256": "78dcc65b4420197e88e15d10ff1d67e82f71d230d50b0bb8f2752b932a115189",
+      "rows": 400,
+      "column_decisions": [
+        {
+          "column": "w_rad_s",
+          "disposition": "render_primary",
+          "reason": "Original frequency axis or magnitude curve."
+        },
+        {
+          "column": "f_Hz",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "G_nom_mag",
+          "disposition": "render_primary",
+          "reason": "Original frequency axis or magnitude curve."
+        },
+        {
+          "column": "G_nom_deg",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "G_soft_mag",
+          "disposition": "render_primary",
+          "reason": "Original frequency axis or magnitude curve."
+        },
+        {
+          "column": "G_soft_deg",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "G_stiff_mag",
+          "disposition": "render_primary",
+          "reason": "Original frequency axis or magnitude curve."
+        },
+        {
+          "column": "G_stiff_deg",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "G_mismatch_mag",
+          "disposition": "render_primary",
+          "reason": "Original frequency axis or magnitude curve."
+        }
+      ]
+    },
+    {
+      "file": "error_decomposition_summary.csv",
+      "sha256": "089f522f37dc6709400ae2f5ac9c1544d35fb53f0079a79294c3610acb27155e",
+      "rows": 5,
+      "column_decisions": [
+        {
+          "column": "group",
+          "disposition": "support_only",
+          "reason": "Select pre-existing All_N200 row and identify sample count."
+        },
+        {
+          "column": "n",
+          "disposition": "support_only",
+          "reason": "Select pre-existing All_N200 row and identify sample count."
+        },
+        {
+          "column": "obs_total_rms_Nm",
+          "disposition": "render_primary",
+          "reason": "Five supplied All_N200 summary values; no recalculation."
+        },
+        {
+          "column": "obs_common_rms_Nm",
+          "disposition": "render_primary",
+          "reason": "Five supplied All_N200 summary values; no recalculation."
+        },
+        {
+          "column": "obs_diff_rms_Nm",
+          "disposition": "render_primary",
+          "reason": "Five supplied All_N200 summary values; no recalculation."
+        },
+        {
+          "column": "diff_to_total_pct",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "pred30_total_rms_Nm",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "pred30_diff_k_rms_Nm",
+          "disposition": "render_primary",
+          "reason": "Five supplied All_N200 summary values; no recalculation."
+        },
+        {
+          "column": "pred30_diff_k30_rms_Nm",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "zoh30_diff_k_rms_Nm",
+          "disposition": "render_primary",
+          "reason": "Five supplied All_N200 summary values; no recalculation."
+        },
+        {
+          "column": "actual_share_rms_Nm",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        }
+      ]
+    },
+    {
+      "file": "grid_v2_lam060.csv",
+      "sha256": "fb5d35b99b3cf5efb0a62f0dec57f39b6978de09e42ba0d0eefa1736f9d1bd26",
+      "rows": 8,
+      "column_decisions": [
+        {
+          "column": "lambda",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        },
+        {
+          "column": "Tp_ms",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "tr_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_share",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_fail",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_share",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "va_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_fail",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        }
+      ]
+    },
+    {
+      "file": "grid_v2_lam090.csv",
+      "sha256": "b1e452d614e46cf53bd603ffa9696b062fa7adbc2d7a94d80f1c4fe2e457d61e",
+      "rows": 8,
+      "column_decisions": [
+        {
+          "column": "lambda",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        },
+        {
+          "column": "Tp_ms",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "tr_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_share",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_fail",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_share",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "va_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_fail",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        }
+      ]
+    },
+    {
+      "file": "grid_v2_lam120.csv",
+      "sha256": "1f52a9a1ef5244d7951e635b8bb59b007c9dcbf72755cfb21a2ed11a7399ee7a",
+      "rows": 8,
+      "column_decisions": [
+        {
+          "column": "lambda",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        },
+        {
+          "column": "Tp_ms",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "tr_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_share",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_fail",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_share",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "va_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_fail",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        }
+      ]
+    },
+    {
+      "file": "grid_v2_lam160.csv",
+      "sha256": "f5a5642982536d4f2280e2ca83c349dd5adae273e4e2aaf0cc493ee79b575648",
+      "rows": 8,
+      "column_decisions": [
+        {
+          "column": "lambda",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        },
+        {
+          "column": "Tp_ms",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "tr_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_share",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tr_fail",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_cost",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_share",
+          "disposition": "render_primary",
+          "reason": "Validation horizon/performance curve, using original va_fail==0 rule."
+        },
+        {
+          "column": "va_peak",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_angle",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_ex",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "va_fail",
+          "disposition": "support_only",
+          "reason": "Series identity or original finite/failure selection; excluded rows remain in raw sheet."
+        }
+      ]
+    },
+    {
+      "file": "heavyload_control_all_points.csv",
+      "sha256": "9c289a255d224deda6cd43b8db8317ff87e91d0e09ce83567ba8f24e54ef04ca",
+      "rows": 6000,
+      "column_decisions": [
+        {
+          "column": "Time",
+          "disposition": "render_primary",
+          "reason": "All 6000 original control-time values, no interpolation or artificial endpoint."
+        },
+        {
+          "column": "Governed_deg",
+          "disposition": "render_primary",
+          "reason": "All 6000 original control-time values, no interpolation or artificial endpoint."
+        },
+        {
+          "column": "Request_Nm",
+          "disposition": "render_primary",
+          "reason": "All 6000 original control-time values, no interpolation or artificial endpoint."
+        },
+        {
+          "column": "Feasible_Nm",
+          "disposition": "render_primary",
+          "reason": "All 6000 original control-time values, no interpolation or artificial endpoint."
+        },
+        {
+          "column": "Authority",
+          "disposition": "render_primary",
+          "reason": "All 6000 original control-time values, no interpolation or artificial endpoint."
+        }
+      ]
+    },
+    {
+      "file": "heavyload_states_all_points.csv",
+      "sha256": "8b61e412bc8ec63ef58999aa63de0f11924ebf9f09632d62936d4c2db060ff7a",
+      "rows": 60001,
+      "column_decisions": [
+        {
+          "column": "Time",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Reference_deg",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Master_deg",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Dynamic_deg",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Share_1_Nm",
+          "disposition": "support_only",
+          "reason": "Not displayed separately in the supplied figure. Target2 is verified identical to Target1; original combined target label retained."
+        },
+        {
+          "column": "Share_2_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Share_3_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Share_4_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Share_5_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Tau1_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Target1_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Tau2_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Target2_Nm",
+          "disposition": "support_only",
+          "reason": "Not displayed separately in the supplied figure. Target2 is verified identical to Target1; original combined target label retained."
+        },
+        {
+          "column": "Tau3_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        },
+        {
+          "column": "Target3_Nm",
+          "disposition": "render_primary",
+          "reason": "Full 60001-point original-case replay signal; no agent downsampling."
+        }
+      ]
+    },
+    {
+      "file": "paired_comparisons_v2_holm_fresh_N200.csv",
+      "sha256": "a0a07eb99467b15b45a03979b5e332ef36d6dc5e411b84b06ab4539a45406c19",
+      "rows": 27,
+      "column_decisions": [
+        {
+          "column": "comparator",
+          "disposition": "support_only",
+          "reason": "Original seven-comparator/one-metric selection; all 27 source rows retained."
+        },
+        {
+          "column": "metric",
+          "disposition": "support_only",
+          "reason": "Original seven-comparator/one-metric selection; all 27 source rows retained."
+        },
+        {
+          "column": "mean_diff",
+          "disposition": "render_primary",
+          "reason": "Seven original comparator rows, metric capacity_share_rms_Nm; preserve asymmetric endpoints."
+        },
+        {
+          "column": "std_diff",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "rel_change_pct",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "ci_lo_95",
+          "disposition": "render_primary",
+          "reason": "Seven original comparator rows, metric capacity_share_rms_Nm; preserve asymmetric endpoints."
+        },
+        {
+          "column": "ci_hi_95",
+          "disposition": "render_primary",
+          "reason": "Seven original comparator rows, metric capacity_share_rms_Nm; preserve asymmetric endpoints."
+        },
+        {
+          "column": "cohens_dz",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "worsened_of_200",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "wilcoxon_p",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "holm_p",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        }
+      ]
+    },
+    {
+      "file": "single_case_replay_checks.csv",
+      "sha256": "5fd89cda739b6cbd842b73d790aac745eb6044ba004234639dfb433454389e9c",
+      "rows": 5,
+      "column_decisions": [
+        {
+          "column": "Method",
+          "disposition": "support_only",
+          "reason": "Verification against pre-existing same-case metrics, not an additional main experiment."
+        },
+        {
+          "column": "Angle_RMSE",
+          "disposition": "support_only",
+          "reason": "Verification against pre-existing same-case metrics, not an additional main experiment."
+        },
+        {
+          "column": "Share_RMS",
+          "disposition": "support_only",
+          "reason": "Verification against pre-existing same-case metrics, not an additional main experiment."
+        },
+        {
+          "column": "Reference_Angle",
+          "disposition": "support_only",
+          "reason": "Verification against pre-existing same-case metrics, not an additional main experiment."
+        },
+        {
+          "column": "Reference_Share",
+          "disposition": "support_only",
+          "reason": "Verification against pre-existing same-case metrics, not an additional main experiment."
+        },
+        {
+          "column": "Matches",
+          "disposition": "support_only",
+          "reason": "Verification against pre-existing same-case metrics, not an additional main experiment."
+        }
+      ]
+    },
+    {
+      "file": "summary_10methods_fresh_N200.csv",
+      "sha256": "60771a84b13dd135274821c48b01da352cb30c4124a949aed6cfed8ed4d1153b",
+      "rows": 10,
+      "column_decisions": [
+        {
+          "column": "method_id",
+          "disposition": "support_only",
+          "reason": "Original method identity, readable M1-M10 display mapping and N200 context."
+        },
+        {
+          "column": "label",
+          "disposition": "support_only",
+          "reason": "Original method identity, readable M1-M10 display mapping and N200 context."
+        },
+        {
+          "column": "n",
+          "disposition": "support_only",
+          "reason": "Original method identity, readable M1-M10 display mapping and N200 context."
+        },
+        {
+          "column": "angle_rmse_mean_deg",
+          "disposition": "render_primary",
+          "reason": "Exactly ten original mean points."
+        },
+        {
+          "column": "angle_rmse_std_deg",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "share_rms_mean_Nm",
+          "disposition": "render_primary",
+          "reason": "Exactly ten original mean points."
+        },
+        {
+          "column": "share_rms_std_Nm",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tau_peak_mean_kNm",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "tau_peak_max_kNm",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "excess_peak_A",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "excess_post_A",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "excess_int_As",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        },
+        {
+          "column": "failures",
+          "disposition": "retain_not_render",
+          "reason": "Retained source context not shown in the supplied figure."
+        }
+      ]
+    }
+  ],
+  "selections": [
+    "Figure 3(a) original frequency viewport 2 to 200 rad/s, all400 CSV rows retained",
+    "Figure 3(b) original All_N200 group only",
+    "Figure 3(c) va_fail==0, exactly matching original generator; failed rows remain in raw sheets",
+    "Figure 4(b) original seven comparators and supplied capacity_share_rms_Nm confidence intervals",
+    "Figure 5 same fresh_003 frozen case; verified against existing five method summary rows; full point export replaces only the former display sampling step"
+  ],
+  "allowed_transforms": [
+    "radians to degrees in original MATLAB export",
+    "N.m divided by 1000 for time-domain torque display",
+    "text-label relocation only; no movement of quantitative scatter points"
+  ],
+  "new_confidence_intervals": false,
+  "smoothing": false,
+  "new_N200_runs": false,
+  "target_1_2_exactly_equal": true
+}

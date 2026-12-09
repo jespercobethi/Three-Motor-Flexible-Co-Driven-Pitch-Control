@@ -1,0 +1,31 @@
+{
+  "confirmed_by_user": "按参考PDF黑白灰风格（推荐）",
+  "scope": [
+    "Figure 3: frequency response + projection/prediction + validation-grid boundary",
+    "Figure 4: N200 ten-method scatter + seven supplied paired confidence intervals",
+    "Figure 5: deterministic replay of same frozen heavy-load case; no retuning"
+  ],
+  "style": {
+    "width_mm": 156,
+    "fonts": [
+      "宋体",
+      "Times New Roman"
+    ],
+    "line_width_pt": [
+      0.55,
+      0.75,
+      0.9
+    ],
+    "colors": [
+      "#000000",
+      "#444444",
+      "#777777",
+      "#AAAAAA"
+    ],
+    "background": "white",
+    "panel_labels": "below panels; Chinese",
+    "ticks": "inward"
+  },
+  "data_policy": "Original CSV bytes unchanged; same frozen single-case replay approved; preserve means/CI; no smoothing or new statistics",
+  "source_manifest_sha256": "c9dd46ec31e4dbb2564eb4de5a02fe1a98a33267a8f2c1cdbfafb4d6d94ac429"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "panel": "a",
+    "no_curve_intersection": true,
+    "display_range_contains_series": [
+      "Reference_deg",
+      "Master_deg",
+      "Dynamic_deg",
+      "Governed_deg"
+    ]
+  },
+  {
+    "panel": "b",
+    "no_curve_intersection": true,
+    "display_range_contains_series": [
+      "Tau1_Nm",
+      "Tau2_Nm",
+      "Tau3_Nm",
+      "Target1_Nm",
+      "Target3_Nm"
+    ]
+  },
+  {
+    "panel": "c",
+    "no_curve_intersection": true,
+    "display_range_contains_series": [
+      "Share_2_Nm",
+      "Share_3_Nm",
+      "Share_4_Nm",
+      "Share_5_Nm"
+    ]
+  },
+  {
+    "panel": "d",
+    "no_curve_intersection": true,
+    "display_range_contains_series": [
+      "Request_Nm",
+      "Feasible_Nm",
+      "Authority"
+    ]
+  }
+]

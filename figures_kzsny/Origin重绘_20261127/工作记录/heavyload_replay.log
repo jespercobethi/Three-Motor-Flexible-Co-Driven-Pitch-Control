@@ -1,0 +1,11 @@
+REPLAY_START master_torque_pi
+REPLAY_DONE master_torque_pi share_RMS=900.574671461 angle_RMSE=0.362118544442
+REPLAY_START static_capacity_ladrc
+REPLAY_DONE static_capacity_ladrc share_RMS=1263.12113286 angle_RMSE=0.166980817733
+REPLAY_START ma2025_hkelm
+REPLAY_DONE ma2025_hkelm share_RMS=936.139133795 angle_RMSE=0.167010804165
+REPLAY_START kahsay2026_ido
+REPLAY_DONE kahsay2026_ido share_RMS=871.596494722 angle_RMSE=0.167010238473
+REPLAY_START dynamic_v2_mpca
+REPLAY_DONE dynamic_v2_mpca share_RMS=693.563267789 angle_RMSE=0.166916003331
+EXPORT_PASS: 60001 state points, 6000 control points, all five stored metric records match.

@@ -1,0 +1,36 @@
+[
+  {
+    "number": 4,
+    "layout_comparison": "PASS",
+    "plot_data_hashes_match_previous": true,
+    "series": 24,
+    "panel_legends": [
+      "a",
+      "b"
+    ],
+    "final_pixels": [
+      3686,
+      1985
+    ],
+    "width_mm": 156.0068,
+    "text_outside_page": []
+  },
+  {
+    "number": 5,
+    "layout_comparison": "PASS",
+    "plot_data_hashes_match_previous": true,
+    "series": 16,
+    "panel_legends": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "final_pixels": [
+      3686,
+      2930
+    ],
+    "width_mm": 156.0068,
+    "text_outside_page": []
+  }
+]

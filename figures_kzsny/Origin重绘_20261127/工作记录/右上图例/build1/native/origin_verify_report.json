@@ -1,0 +1,3397 @@
+{
+  "environment": {
+    "origin_version": "10.10",
+    "origin_version_raw": 10.100178,
+    "origin_product": "2024",
+    "origin_compatibility_status": "compatible_unverified",
+    "origin_supported_by_originpro": true,
+    "origin_verified_baseline": false,
+    "originpro_version": "1.1.15",
+    "originext_version": "1.2.5",
+    "python_version": "3.12.10",
+    "python_architecture_bits": 64,
+    "connection_mode": "new_isolated",
+    "session_ownership": "editaplot"
+  },
+  "figures": [
+    {
+      "figure": 3,
+      "width_mm": 156.0,
+      "height_mm": 119,
+      "graph_name": "Fig3",
+      "native_page_inches": [
+        6.141666666666667,
+        4.685
+      ],
+      "layers": [
+        {
+          "rect_mm": [
+            16,
+            4,
+            132,
+            39
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 10.26,
+            "top_percent": 3.344,
+            "width_percent": 84.61,
+            "height_percent": 32.76,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 10.26,
+            "layer_x_top_percent": 3.344,
+            "layer_x_width_percent": 84.61,
+            "layer_x_height_percent": 32.76,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 10.26,
+            "bridge_top_percent": 3.344,
+            "bridge_width_percent": 84.61,
+            "bridge_height_percent": 32.76,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 2.0,
+            "x.to": 200.0,
+            "x.type": 2.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "y.from": 0.0,
+            "y.to": 4.8,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 1.0
+          }
+        },
+        {
+          "rect_mm": [
+            16,
+            65,
+            58,
+            33
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 10.26,
+            "top_percent": 54.61,
+            "width_percent": 37.18,
+            "height_percent": 27.75,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 10.26,
+            "layer_x_top_percent": 54.61,
+            "layer_x_width_percent": 37.18,
+            "layer_x_height_percent": 27.75,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 10.26,
+            "bridge_top_percent": 54.61,
+            "bridge_width_percent": 37.18,
+            "bridge_height_percent": 27.75,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 0.5,
+            "x.to": 5.5,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 0.0,
+            "y.from": 0.0,
+            "y.to": 2280.0,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 1.0
+          }
+        },
+        {
+          "rect_mm": [
+            94,
+            65,
+            58,
+            33
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 60.24,
+            "top_percent": 54.61,
+            "width_percent": 37.18,
+            "height_percent": 27.75,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 60.24,
+            "layer_x_top_percent": 54.61,
+            "layer_x_width_percent": 37.18,
+            "layer_x_height_percent": 27.75,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 60.24,
+            "bridge_top_percent": 54.61,
+            "bridge_width_percent": 37.18,
+            "bridge_height_percent": 27.75,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 8.0,
+            "x.to": 31.0,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "y.from": 528.0,
+            "y.to": 708.0,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 1.0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "name": "XTitle1",
+          "text": "角频率 \\f:Times New Roman(\\i(ω) / (rad·s\\+(-1)))",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 1660.0,
+          "top": 1113.0,
+          "width": 553.0,
+          "height": 87.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle1",
+          "text": "幅值增益",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 81.0,
+          "top": 419.0,
+          "width": 74.0,
+          "height": 272.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "FreqKey0Text",
+          "text": "名义支路 \\f:Times New Roman(|\\i(G)\\-(n)|)",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 673.0,
+          "top": 146.0,
+          "width": 368.0,
+          "height": 84.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "FreqKey1Text",
+          "text": "刚-轻支路 (k+25%, J−20%)",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 673.0,
+          "top": 242.0,
+          "width": 714.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "FreqKey2Text",
+          "text": "柔-重支路 (k−25%, J+20%)",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 673.0,
+          "top": 332.0,
+          "width": 714.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "FreqKey3Text",
+          "text": "复频响差模",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 673.0,
+          "top": 426.0,
+          "width": 312.0,
+          "height": 64.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Wc",
+          "text": "\\i(ω)\\-(c)=24 rad/s",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1646.0,
+          "top": 123.0,
+          "width": 298.0,
+          "height": 84.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Wd",
+          "text": "\\i(ω)\\-(d)=30.43 rad/s",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 2432.0,
+          "top": 123.0,
+          "width": 379.0,
+          "height": 84.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "PeakLabel",
+          "text": "差模峰值3.841（25.16 rad/s）",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 2391.0,
+          "top": 282.0,
+          "width": 791.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panela",
+          "text": "(a) 参数摄动下柔性支路频域响应与复频响差模",
+          "font": 408.0,
+          "fsize": 8.5,
+          "attach": 1.0,
+          "left": 1212.0,
+          "top": 1234.0,
+          "width": 1449.0,
+          "height": 83.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle2",
+          "text": "误差 RMS / (N·m)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 77.0,
+          "top": 1667.0,
+          "width": 81.0,
+          "height": 516.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "BarVal1",
+          "text": "1852",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 451.0,
+          "top": 1593.0,
+          "width": 126.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Cat1_0",
+          "text": "总重构",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 420.0,
+          "top": 2377.0,
+          "width": 188.0,
+          "height": 64.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "BarVal2",
+          "text": "1800",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 725.0,
+          "top": 1611.0,
+          "width": 126.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Cat2_0",
+          "text": "沿ρ分量",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 679.0,
+          "top": 2373.0,
+          "width": 219.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "BarVal3",
+          "text": "476",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1015.0,
+          "top": 2064.0,
+          "width": 95.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Cat3_0",
+          "text": "差模",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 999.0,
+          "top": 2377.0,
+          "width": 126.0,
+          "height": 64.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "BarVal4",
+          "text": "881",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1289.0,
+          "top": 1925.0,
+          "width": 95.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Cat4_0",
+          "text": "30 ms",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1260.0,
+          "top": 2373.0,
+          "width": 153.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Cat4_1",
+          "text": "保持",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1273.0,
+          "top": 2450.0,
+          "width": 126.0,
+          "height": 64.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "BarVal5",
+          "text": "569",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1563.0,
+          "top": 2032.0,
+          "width": 95.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Cat5_0",
+          "text": "30 ms",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1534.0,
+          "top": 2373.0,
+          "width": 153.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Cat5_1",
+          "text": "预测",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1548.0,
+          "top": 2450.0,
+          "width": 126.0,
+          "height": 64.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panelb",
+          "text": "(b) 斜投影分解与30 ms预测（批次A，N=200）",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 366.0,
+          "top": 2653.0,
+          "width": 1369.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "XTitle3",
+          "text": "预测时域 \\f:Times New Roman(\\i(T)\\-(p) / ms)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 2657.0,
+          "top": 2411.0,
+          "width": 495.0,
+          "height": 91.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle3",
+          "text": "验证集比例偏差 RMS / (N·m)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 1920.0,
+          "top": 1499.0,
+          "width": 81.0,
+          "height": 851.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "LamKey0Text",
+          "text": "λ=60 rad/s",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 2468.0,
+          "top": 1335.0,
+          "width": 249.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "LamKey1Text",
+          "text": "λ=90 rad/s",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 3129.0,
+          "top": 1335.0,
+          "width": 249.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "LamKey2Text",
+          "text": "λ=120 rad/s",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 2468.0,
+          "top": 1418.0,
+          "width": 278.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "LamKey3Text",
+          "text": "λ=160 rad/s",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 3129.0,
+          "top": 1418.0,
+          "width": 278.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "LocalText",
+          "text": "刚-轻点：12 ms局部谱半径>1",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 2627.0,
+          "top": 1571.0,
+          "width": 744.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Chosen",
+          "text": "选定点：15 ms，λ=120",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 2403.0,
+          "top": 2233.0,
+          "width": 579.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panelc",
+          "text": "(c) 验证集性能与局部谱界（N=8）",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 2395.0,
+          "top": 2653.0,
+          "width": 1019.0,
+          "height": 78.0,
+          "rotate": 0.0
+        }
+      ],
+      "series": [
+        {
+          "layer_index": 0,
+          "workbook": "Frequency",
+          "worksheet": "Sheet1",
+          "x": "w_rad_s",
+          "y": "G_nom_mag",
+          "rows": 400,
+          "sha256": "4b0d0048ecabfd4146481c7326a663f9cd0a0ebdcb7b818556aeb28bf42326e9",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Frequency",
+          "worksheet": "Sheet1",
+          "x": "w_rad_s",
+          "y": "G_stiff_mag",
+          "rows": 400,
+          "sha256": "9ed2f9c1d40a0c9eecf770e95f04d25dc1c4a40f6daab94011732a8c5220beff",
+          "color": "#444444",
+          "dash": 1,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#444444",
+            "origin_color_code": 21251140.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Frequency",
+          "worksheet": "Sheet1",
+          "x": "w_rad_s",
+          "y": "G_soft_mag",
+          "rows": 400,
+          "sha256": "cb02dac8011331d15ae8b12155d7a0426556525f6b45b012defc7c17dbd880e1",
+          "color": "#777777",
+          "dash": 2,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#777777",
+            "origin_color_code": 24606583.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Frequency",
+          "worksheet": "Sheet1",
+          "x": "w_rad_s",
+          "y": "G_mismatch_mag",
+          "rows": 400,
+          "sha256": "95b8f12dec894c5bde9ed9a1ab41acc2d297641295cad08378b6770f4c6269d4",
+          "color": "#000000",
+          "dash": 3,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Peak",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "89df3ccfc422ab4265c5ed75e212a132970b4d80bf20a1d289a3ff8df10a69ad",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Decomposition",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Error",
+          "rows": 5,
+          "sha256": "9d749cdbb1fe1242431d91786ba0e5c9732c12bd74cd62d6d3faefe8dac1fc0e",
+          "color": "#777777",
+          "dash": 0,
+          "kind": "c",
+          "role": "source",
+          "color_readback": {
+            "html": "#777777",
+            "origin_color_code": 24606583.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "FeasibleGrid6",
+          "worksheet": "Sheet1",
+          "x": "Tp_ms",
+          "y": "va_share",
+          "rows": 6,
+          "sha256": "8651e046b62e312825ee65cd98d70453b0521bfca888b0ac6b43d39b259fcaca",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "y",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "FeasibleGrid9",
+          "worksheet": "Sheet1",
+          "x": "Tp_ms",
+          "y": "va_share",
+          "rows": 6,
+          "sha256": "3c3d49a686db652a2e58b5a5f0c116563bd49ad87421d5c3f6165de1061ac471",
+          "color": "#444444",
+          "dash": 1,
+          "kind": "y",
+          "role": "source",
+          "color_readback": {
+            "html": "#444444",
+            "origin_color_code": 21251140.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "FeasibleGrid1",
+          "worksheet": "Sheet1",
+          "x": "Tp_ms",
+          "y": "va_share",
+          "rows": 5,
+          "sha256": "cdec87a6bd65931874079bd0ca66d29f55f6d8631492157b820c2c47f798729b",
+          "color": "#000000",
+          "dash": 2,
+          "kind": "y",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "FeasibleGrid2",
+          "worksheet": "Sheet1",
+          "x": "Tp_ms",
+          "y": "va_share",
+          "rows": 5,
+          "sha256": "da3ca16850d99816cbf2bede1af6f577353639ff573fd29b2620cd859c7a2f6a",
+          "color": "#777777",
+          "dash": 3,
+          "kind": "y",
+          "role": "source",
+          "color_readback": {
+            "html": "#777777",
+            "origin_color_code": 24606583.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "Selected",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "208e60a1dc2505e8707bbb9fb71a905faac6d6b55166cdb72c7721a3de6c83ef",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "selected frozen point",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        }
+      ],
+      "guides": [
+        {
+          "layer": 1,
+          "name": "FreqKey0_0",
+          "data_coordinates": [
+            [
+              2.2995139907954716,
+              4.3076923076923075
+            ],
+            [
+              2.935598535244139,
+              4.3076923076923075
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 1,
+          "name": "FreqKey1_0",
+          "data_coordinates": [
+            [
+              2.2995139907954716,
+              3.84
+            ],
+            [
+              2.935598535244139,
+              3.84
+            ]
+          ],
+          "color": "#444444",
+          "dash": 1,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 1,
+          "name": "FreqKey2_0",
+          "data_coordinates": [
+            [
+              2.2995139907954716,
+              3.372307692307692
+            ],
+            [
+              2.935598535244139,
+              3.372307692307692
+            ]
+          ],
+          "color": "#777777",
+          "dash": 2,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 1,
+          "name": "FreqKey3_0",
+          "data_coordinates": [
+            [
+              2.2995139907954716,
+              2.904615384615385
+            ],
+            [
+              2.935598535244139,
+              2.904615384615385
+            ]
+          ],
+          "color": "#000000",
+          "dash": 3,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 1,
+          "name": "W24_0",
+          "data_coordinates": [
+            [
+              24,
+              0
+            ],
+            [
+              24,
+              4.8
+            ]
+          ],
+          "color": "#777777",
+          "dash": 2,
+          "width_pt": 0.5
+        },
+        {
+          "layer": 1,
+          "name": "W30_0",
+          "data_coordinates": [
+            [
+              30.43,
+              0
+            ],
+            [
+              30.43,
+              4.8
+            ]
+          ],
+          "color": "#777777",
+          "dash": 1,
+          "width_pt": 0.5
+        },
+        {
+          "layer": 3,
+          "name": "LamKey0_0",
+          "data_coordinates": [
+            [
+              8.793103448275861,
+              746.1818181818182
+            ],
+            [
+              11.568965517241379,
+              746.1818181818182
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 3,
+          "name": "LamKey1_0",
+          "data_coordinates": [
+            [
+              19.896551724137932,
+              746.1818181818182
+            ],
+            [
+              22.672413793103452,
+              746.1818181818182
+            ]
+          ],
+          "color": "#444444",
+          "dash": 1,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 3,
+          "name": "LamKey2_0",
+          "data_coordinates": [
+            [
+              8.793103448275861,
+              727.090909090909
+            ],
+            [
+              11.568965517241379,
+              727.090909090909
+            ]
+          ],
+          "color": "#000000",
+          "dash": 2,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 3,
+          "name": "LamKey3_0",
+          "data_coordinates": [
+            [
+              19.896551724137932,
+              727.090909090909
+            ],
+            [
+              22.672413793103452,
+              727.090909090909
+            ]
+          ],
+          "color": "#777777",
+          "dash": 3,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 3,
+          "name": "LocalLimit_0",
+          "data_coordinates": [
+            [
+              12,
+              528
+            ],
+            [
+              12,
+              708
+            ]
+          ],
+          "color": "#777777",
+          "dash": 2,
+          "width_pt": 0.55
+        }
+      ],
+      "raster_imports": false
+    },
+    {
+      "figure": 4,
+      "width_mm": 156.0,
+      "height_mm": 84,
+      "graph_name": "Fig4",
+      "native_page_inches": [
+        6.141666666666667,
+        3.3066666666666666
+      ],
+      "layers": [
+        {
+          "rect_mm": [
+            15,
+            3,
+            60,
+            66
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 9.607,
+            "top_percent": 3.579,
+            "width_percent": 38.45,
+            "height_percent": 78.58,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 9.607,
+            "layer_x_top_percent": 3.579,
+            "layer_x_width_percent": 38.45,
+            "layer_x_height_percent": 78.58,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 9.607,
+            "bridge_top_percent": 3.579,
+            "bridge_width_percent": 38.45,
+            "bridge_height_percent": 78.58,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 0.048,
+            "x.to": 0.218,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "x.showAxes": 1.0,
+            "x.showLabels": 1.0,
+            "x.label.type": 1.0,
+            "y.from": 500.0,
+            "y.to": 7500.0,
+            "y.type": 2.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 0.0,
+            "y.showAxes": 1.0,
+            "y.showLabels": 0.0,
+            "y.label.type": 1.0
+          }
+        },
+        {
+          "rect_mm": [
+            115,
+            3,
+            38,
+            66
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 73.73,
+            "top_percent": 3.579,
+            "width_percent": 24.37,
+            "height_percent": 78.58,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 73.73,
+            "layer_x_top_percent": 3.579,
+            "layer_x_width_percent": 24.37,
+            "layer_x_height_percent": 78.58,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 73.73,
+            "bridge_top_percent": 3.579,
+            "bridge_width_percent": 24.37,
+            "bridge_height_percent": 78.58,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": -670.0,
+            "x.to": 40.0,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "x.showAxes": 1.0,
+            "x.showLabels": 1.0,
+            "x.label.type": 1.0,
+            "y.from": 0.4,
+            "y.to": 8.6,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 408.0,
+            "y.ticks": 1.0,
+            "y.showAxes": 1.0,
+            "y.showLabels": 1.0,
+            "y.label.type": 2.0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "name": "XTitle1",
+          "text": "桨距角跟踪 RMSE / (°)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 732.0,
+          "top": 1732.0,
+          "width": 660.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle1",
+          "text": "转矩比例偏差 RMS / (N·m)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 53.0,
+          "top": 458.0,
+          "width": 81.0,
+          "height": 784.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "YTick500",
+          "text": "500",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 214.0,
+          "top": 1590.0,
+          "width": 104.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTick700",
+          "text": "700",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 214.0,
+          "top": 1397.0,
+          "width": 104.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTick1000",
+          "text": "1000",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 180.0,
+          "top": 1191.0,
+          "width": 138.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTick1500",
+          "text": "1500",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 180.0,
+          "top": 958.0,
+          "width": 138.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTick2000",
+          "text": "2000",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 180.0,
+          "top": 792.0,
+          "width": 138.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTick3000",
+          "text": "3000",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 180.0,
+          "top": 559.0,
+          "width": 138.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTick4000",
+          "text": "4000",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 180.0,
+          "top": 393.0,
+          "width": 138.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTick6000",
+          "text": "6000",
+          "font": 368.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 180.0,
+          "top": 160.0,
+          "width": 138.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel0",
+          "text": "M1 (799)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1138.0,
+          "top": 1330.0,
+          "width": 239.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel1",
+          "text": "M2 (2928)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 887.0,
+          "top": 516.0,
+          "width": 270.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel2",
+          "text": "M3 (2814)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 1037.0,
+          "top": 695.0,
+          "width": 270.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel3",
+          "text": "M4 (1205)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 637.0,
+          "top": 889.0,
+          "width": 270.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel4",
+          "text": "M5 (1198)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 637.0,
+          "top": 996.0,
+          "width": 270.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel5",
+          "text": "M6 (1188)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 637.0,
+          "top": 1114.0,
+          "width": 270.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel6",
+          "text": "M7 (821)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 637.0,
+          "top": 1212.0,
+          "width": 239.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel7",
+          "text": "M8 (709)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 637.0,
+          "top": 1404.0,
+          "width": 239.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel8",
+          "text": "M9 (795)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 637.0,
+          "top": 1295.0,
+          "width": 239.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "MethodLabel9",
+          "text": "M10 (607)",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 629.0,
+          "top": 1513.0,
+          "width": 270.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Legend",
+          "text": "\\l(6) \\f:Times New Roman(M6 )文献\\f:Times New Roman([11])方法\n\\l(7) \\f:Times New Roman(M7 )文献\\f:Times New Roman([12])方法\n\\l(8) \\f:Times New Roman(M8 )文献\\f:Times New Roman([13])方法\n\\l(9) \\f:Times New Roman(M9 )含等速惩罚法\n\\l(10) \\f:Times New Roman(M10 )动态预测分配法",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 1058.0,
+          "top": 106.0,
+          "width": 678.0,
+          "height": 365.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "LegendLeft",
+          "text": "\\l(1) \\f:Times New Roman(M1 )主从\\f:Times New Roman(PI)\n\\l(2) \\f:Times New Roman(M2 )偏差耦合\n\\l(3) \\f:Times New Roman(M3 )转矩均衡\\f:Times New Roman(PI)\n\\l(4) \\f:Times New Roman(M4 )静态\\f:Times New Roman(WLS[10])\n\\l(5) \\f:Times New Roman(M5 )文献\\f:Times New Roman([7])方法",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 453.0,
+          "top": 106.0,
+          "width": 576.0,
+          "height": 365.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panela",
+          "text": "(a) 跟踪与协调综合对比（N=200）",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 552.0,
+          "top": 1874.0,
+          "width": 1020.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "XTitle2",
+          "text": "配对差 / (N·m)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 2954.0,
+          "top": 1732.0,
+          "width": 422.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Diff0",
+          "text": "-597.9",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 2883.0,
+          "top": 339.0,
+          "width": 162.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Diff1",
+          "text": "-590.0",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 2893.0,
+          "top": 529.0,
+          "width": 162.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Diff2",
+          "text": "-580.3",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 2904.0,
+          "top": 719.0,
+          "width": 162.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Diff3",
+          "text": "-214.0",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 3345.0,
+          "top": 909.0,
+          "width": 162.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Diff4",
+          "text": "-191.9",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 3382.0,
+          "top": 1099.0,
+          "width": 162.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Diff5",
+          "text": "-187.1",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 3379.0,
+          "top": 1289.0,
+          "width": 162.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Diff6",
+          "text": "-102.0",
+          "font": 368.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 3212.0,
+          "top": 1479.0,
+          "width": 162.0,
+          "height": 72.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "ComparatorTitle",
+          "text": "对照方法",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 1994.0,
+          "top": 714.0,
+          "width": 74.0,
+          "height": 272.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "Legend",
+          "text": "\\l(2) 配对平均差\n\\l(1) \\f:Times New Roman(95%)置信区间",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 3093.0,
+          "top": 106.0,
+          "width": 485.0,
+          "height": 133.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panelb",
+          "text": "(b) 动态减对照的比例偏差RMS配对差",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 2391.0,
+          "top": 1877.0,
+          "width": 1027.0,
+          "height": 72.0,
+          "rotate": 0.0
+        }
+      ],
+      "series": [
+        {
+          "layer_index": 0,
+          "workbook": "Method1",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "caa3cb78ab2d242844bf73be600abcb50883d8bd32ab596e2599724987a2fd7b",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method2",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "07c97bef8c8282df91211bb00e302f55e224cf18c6b16956fd4a45b501648e32",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method3",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "6fcae8b6350a40421c30c6b65497100456b0f4131d1f4ee6529ceea73435de8e",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method4",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "66c5d3e5d1254336e55455e8fe33305dd53f64bcf8db4a9845128a9b681e5a12",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method5",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "af5fd5d7ae6a65e6fdff43cd2a9ce8832beb22e2e3daad714db507da6091abb7",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method6",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "1dea67c666aadcb732f13765ac397f6c4cd5410ba5211aa167c3138582ab80b3",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method7",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "173cabd06496fc4efc9f53b923482fcf91450b89e6d46d7edc3eb4a078263af0",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method8",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "eea53fe5284c13add732f27b6a77113f9af2393bcd5dbc822f0ed14fa584cb6c",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method9",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "642d45a4496624fa431f2627ac196ef8f5ff70f4276429433817748b4bf50754",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Method10",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "5537d0487b702d2b0100ec6c6244c56dbfd7c04162888167377e3e7058929324",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Interval0",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 2,
+          "sha256": "6a10dc8bae00d9f1bbccc6f18a5523e4ebcb22225bc8dc3c2fdd2dec1363e842",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Mean0",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "f52df18731eea8d020801fe2c6b3164648d9d81256a6c37964533a25999961d3",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Interval1",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 2,
+          "sha256": "e1bdbf186478b66d8884f4d518b524e94c400f0b213fe21166cdd10c61b0dca6",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Mean1",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "3e6357a56fbae74413051d518261f4b70e5b3758172a70e7f101e996e00a9ee0",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Interval2",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 2,
+          "sha256": "50f862ecafeed1139e872ba840f6746c8741694dff1e3f6478bef009a1a4e350",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Mean2",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "a7ca1349517e14c0690dccc98bf9a515019b2018116a3191f6c7d53831c0432a",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Interval3",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 2,
+          "sha256": "f647dc0bc2dc865845cbd4872fc7f0ec253b60cbd27e33fe789ac3890a29dda3",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Mean3",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "400c52dd5bd0047d64c0582af027b387a7938a64283d0d4f727331140cb6462c",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Interval4",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 2,
+          "sha256": "40a9acda3875e9f843c7faec3ba189b166561c10f4a14a5489d5d2bf9340104a",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Mean4",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "161f4c0b1a18a0501127332c387e782b5acc10c6c7a9f7e494c1e3394c49bad5",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Interval5",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 2,
+          "sha256": "f266388db081c55439a481be47a06e8dd6cc35de2b587c43429cfeed43c2770e",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Mean5",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "3f710ac088db33363087de2b9a657541fe5447821debaa9fe5cbd538eb1a5f29",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Interval6",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 2,
+          "sha256": "5f07eef034c5a21fedede8ef2f970fefbcc8ea44c02fd970117dacbee5483005",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Mean6",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Y",
+          "rows": 1,
+          "sha256": "6c3c396ed6b5c36dcae172271f462051b1266b851e92df3deea8ac65478fd712",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "s",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        }
+      ],
+      "guides": [
+        {
+          "layer": 1,
+          "name": "YMark500_0",
+          "data_coordinates": [
+            [
+              0.048,
+              500.0
+            ],
+            [
+              0.05225,
+              500.0
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "YMark700_0",
+          "data_coordinates": [
+            [
+              0.048,
+              699.9999999999999
+            ],
+            [
+              0.05225,
+              699.9999999999999
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "YMark1000_0",
+          "data_coordinates": [
+            [
+              0.048,
+              999.9999999999999
+            ],
+            [
+              0.05225,
+              999.9999999999999
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "YMark1500_0",
+          "data_coordinates": [
+            [
+              0.048,
+              1499.9999999999998
+            ],
+            [
+              0.05225,
+              1499.9999999999998
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "YMark2000_0",
+          "data_coordinates": [
+            [
+              0.048,
+              1999.9999999999995
+            ],
+            [
+              0.05225,
+              1999.9999999999995
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "YMark3000_0",
+          "data_coordinates": [
+            [
+              0.048,
+              3000.0
+            ],
+            [
+              0.05225,
+              3000.0
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "YMark4000_0",
+          "data_coordinates": [
+            [
+              0.048,
+              3999.9999999999986
+            ],
+            [
+              0.05225,
+              3999.9999999999986
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "YMark6000_0",
+          "data_coordinates": [
+            [
+              0.048,
+              5999.999999999999
+            ],
+            [
+              0.05225,
+              5999.999999999999
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.55
+        },
+        {
+          "layer": 1,
+          "name": "Leader1_0",
+          "data_coordinates": [
+            [
+              0.10512224598511499,
+              2928.32928322837
+            ],
+            [
+              0.1086,
+              3249.9999999999995
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader2_0",
+          "data_coordinates": [
+            [
+              0.16995160318729802,
+              2814.2287492619093
+            ],
+            [
+              0.1266,
+              2379.9999999999995
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader3_0",
+          "data_coordinates": [
+            [
+              0.06146688303470511,
+              1205.3371261797297
+            ],
+            [
+              0.0786,
+              1699.9999999999995
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader4_0",
+          "data_coordinates": [
+            [
+              0.061469490635425506,
+              1197.5025759354098
+            ],
+            [
+              0.0786,
+              1410.0
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader5_0",
+          "data_coordinates": [
+            [
+              0.0614666400521983,
+              1187.7881248049398
+            ],
+            [
+              0.0786,
+              1150.0
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader6_0",
+          "data_coordinates": [
+            [
+              0.0614666378599514,
+              821.4133172052618
+            ],
+            [
+              0.0786,
+              969.9999999999999
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader7_0",
+          "data_coordinates": [
+            [
+              0.06148370695964339,
+              709.4514281449229
+            ],
+            [
+              0.0786,
+              694.9999999999999
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader8_0",
+          "data_coordinates": [
+            [
+              0.0614656095933763,
+              794.6004751839091
+            ],
+            [
+              0.0786,
+              839.9999999999999
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 1,
+          "name": "Leader9_0",
+          "data_coordinates": [
+            [
+              0.06147907795861579,
+              607.4571317378728
+            ],
+            [
+              0.0776,
+              575.0
+            ]
+          ],
+          "color": "#A0A0A0",
+          "dash": 0,
+          "width_pt": 0.45
+        },
+        {
+          "layer": 2,
+          "name": "Cap0_0_0",
+          "data_coordinates": [
+            [
+              -632.708326966623,
+              6.87
+            ],
+            [
+              -632.708326966623,
+              7.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap0_1_0",
+          "data_coordinates": [
+            [
+              -563.897712071373,
+              6.87
+            ],
+            [
+              -563.897712071373,
+              7.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap1_0_0",
+          "data_coordinates": [
+            [
+              -624.180942450864,
+              5.87
+            ],
+            [
+              -624.180942450864,
+              6.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap1_1_0",
+          "data_coordinates": [
+            [
+              -556.326355295584,
+              5.87
+            ],
+            [
+              -556.326355295584,
+              6.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap2_0_0",
+          "data_coordinates": [
+            [
+              -614.646872975042,
+              4.87
+            ],
+            [
+              -614.646872975042,
+              5.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap2_1_0",
+          "data_coordinates": [
+            [
+              -547.324704919528,
+              4.87
+            ],
+            [
+              -547.324704919528,
+              5.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap3_0_0",
+          "data_coordinates": [
+            [
+              -229.307417477442,
+              3.87
+            ],
+            [
+              -229.307417477442,
+              4.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap3_1_0",
+          "data_coordinates": [
+            [
+              -198.610342831723,
+              3.87
+            ],
+            [
+              -198.610342831723,
+              4.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap4_0_0",
+          "data_coordinates": [
+            [
+              -214.381890709213,
+              2.87
+            ],
+            [
+              -214.381890709213,
+              3.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap4_1_0",
+          "data_coordinates": [
+            [
+              -169.167019965531,
+              2.87
+            ],
+            [
+              -169.167019965531,
+              3.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap5_0_0",
+          "data_coordinates": [
+            [
+              -202.341203577148,
+              1.87
+            ],
+            [
+              -202.341203577148,
+              2.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap5_1_0",
+          "data_coordinates": [
+            [
+              -171.8818684252,
+              1.87
+            ],
+            [
+              -171.8818684252,
+              2.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap6_0_0",
+          "data_coordinates": [
+            [
+              -119.982672723388,
+              0.87
+            ],
+            [
+              -119.982672723388,
+              1.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Cap6_1_0",
+          "data_coordinates": [
+            [
+              -89.6775006694784,
+              0.87
+            ],
+            [
+              -89.6775006694784,
+              1.13
+            ]
+          ],
+          "color": "#000000",
+          "dash": 0,
+          "width_pt": 0.75
+        },
+        {
+          "layer": 2,
+          "name": "Zero_0",
+          "data_coordinates": [
+            [
+              0,
+              0.4
+            ],
+            [
+              0,
+              7.45
+            ]
+          ],
+          "color": "#777777",
+          "dash": 1,
+          "width_pt": 0.55
+        }
+      ],
+      "legends": [
+        {
+          "panel": "a",
+          "name": "Legend",
+          "entries": [
+            "M6 文献[11]方法",
+            "M7 文献[12]方法",
+            "M8 文献[13]方法",
+            "M9 含等速惩罚法",
+            "M10 动态预测分配法"
+          ],
+          "rect_mm": [
+            44.78914518317503,
+            4.487903225806452,
+            28.702306648575302,
+            15.453629032258064
+          ]
+        },
+        {
+          "panel": "a",
+          "name": "LegendLeft",
+          "entries": [
+            "M1 主从PI",
+            "M2 偏差耦合",
+            "M3 转矩均衡PI",
+            "M4 静态WLS[10]",
+            "M5 文献[7]方法"
+          ],
+          "rect_mm": [
+            19.17720488466757,
+            4.487903225806452,
+            24.3842605156038,
+            15.453629032258064
+          ]
+        },
+        {
+          "panel": "b",
+          "name": "Legend",
+          "entries": [
+            "配对平均差",
+            "95%置信区间"
+          ],
+          "rect_mm": [
+            130.9383989145183,
+            4.487903225806452,
+            20.53188602442334,
+            5.631048387096774
+          ]
+        }
+      ],
+      "raster_imports": false
+    },
+    {
+      "figure": 5,
+      "width_mm": 156.0,
+      "height_mm": 124,
+      "graph_name": "Fig5",
+      "native_page_inches": [
+        6.141666666666667,
+        4.881666666666667
+      ],
+      "layers": [
+        {
+          "rect_mm": [
+            15,
+            3,
+            53,
+            46
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 9.607,
+            "top_percent": 2.424,
+            "width_percent": 33.98,
+            "height_percent": 37.11,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 9.607,
+            "layer_x_top_percent": 2.424,
+            "layer_x_width_percent": 33.98,
+            "layer_x_height_percent": 37.11,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 9.607,
+            "bridge_top_percent": 2.424,
+            "bridge_width_percent": 33.98,
+            "bridge_height_percent": 37.11,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 0.0,
+            "x.to": 6.0,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "x.showAxes": 1.0,
+            "x.showLabels": 1.0,
+            "x.label.type": 1.0,
+            "y.from": -0.1,
+            "y.to": 4.6,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 1.0,
+            "y.showAxes": 1.0,
+            "y.showLabels": 1.0,
+            "y.label.type": 1.0
+          }
+        },
+        {
+          "rect_mm": [
+            94,
+            3,
+            53,
+            46
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 60.24,
+            "top_percent": 2.424,
+            "width_percent": 33.98,
+            "height_percent": 37.11,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 60.24,
+            "layer_x_top_percent": 2.424,
+            "layer_x_width_percent": 33.98,
+            "layer_x_height_percent": 37.11,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 60.24,
+            "bridge_top_percent": 2.424,
+            "bridge_width_percent": 33.98,
+            "bridge_height_percent": 37.11,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 0.0,
+            "x.to": 6.0,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "x.showAxes": 1.0,
+            "x.showLabels": 1.0,
+            "x.label.type": 1.0,
+            "y.from": -16.0,
+            "y.to": 100.0,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 1.0,
+            "y.showAxes": 1.0,
+            "y.showLabels": 1.0,
+            "y.label.type": 1.0
+          }
+        },
+        {
+          "rect_mm": [
+            15,
+            66,
+            53,
+            46
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 9.607,
+            "top_percent": 53.23,
+            "width_percent": 33.98,
+            "height_percent": 37.11,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 9.607,
+            "layer_x_top_percent": 53.23,
+            "layer_x_width_percent": 33.98,
+            "layer_x_height_percent": 37.11,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 9.607,
+            "bridge_top_percent": 53.23,
+            "bridge_width_percent": 33.98,
+            "bridge_height_percent": 37.11,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 0.0,
+            "x.to": 6.0,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "x.showAxes": 1.0,
+            "x.showLabels": 1.0,
+            "x.label.type": 1.0,
+            "y.from": 0.0,
+            "y.to": 10.0,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 1.0,
+            "y.showAxes": 1.0,
+            "y.showLabels": 1.0,
+            "y.label.type": 1.0
+          }
+        },
+        {
+          "rect_mm": [
+            94,
+            66,
+            53,
+            46
+          ],
+          "geometry": {
+            "layer_unit": 1.0,
+            "left_percent": 60.24,
+            "top_percent": 53.23,
+            "width_percent": 33.98,
+            "height_percent": 37.11,
+            "factor": 1.0,
+            "geometry_readback_source": "labtalk_crosscheck",
+            "layer_x_left_percent": 60.24,
+            "layer_x_top_percent": 53.23,
+            "layer_x_width_percent": 33.98,
+            "layer_x_height_percent": 37.11,
+            "bridge_layer_unit": 1.0,
+            "bridge_left_percent": 60.24,
+            "bridge_top_percent": 53.23,
+            "bridge_width_percent": 33.98,
+            "bridge_height_percent": 37.11,
+            "bridge_factor": 1.0,
+            "bridge_geometry_consistent": true
+          },
+          "axes": {
+            "x.from": 0.0,
+            "x.to": 6.0,
+            "x.type": 1.0,
+            "x.label.pt": 8.0,
+            "x.label.font": 368.0,
+            "x.ticks": 1.0,
+            "x.showAxes": 1.0,
+            "x.showLabels": 1.0,
+            "x.label.type": 1.0,
+            "y.from": -10.0,
+            "y.to": 500.0,
+            "y.type": 1.0,
+            "y.label.pt": 8.0,
+            "y.label.font": 368.0,
+            "y.ticks": 1.0,
+            "y.showAxes": 3.0,
+            "y.showLabels": 3.0,
+            "y.label.type": 1.0,
+            "y2.from": 0.0,
+            "y2.to": 1.4,
+            "y2.type": 1.0,
+            "y2.label.pt": 8.0,
+            "y2.label.font": 368.0,
+            "y2.ticks": 1.0
+          }
+        }
+      ],
+      "texts": [
+        {
+          "name": "XTitle1",
+          "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 846.0,
+          "top": 1260.0,
+          "width": 268.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle1",
+          "text": "桨距角 \\f:Times New Roman(\\i(β) / (°))",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 53.0,
+          "top": 416.0,
+          "width": 81.0,
+          "height": 396.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "Legend",
+          "text": "\\l(3) 原始参考 \\f:Times New Roman(\\i(β)\\-(ref))\n\\l(6) 折减参考 \\f:Times New Roman(\\i(β)\\-(g))\n\\l(4) 主从\\f:Times New Roman(PI)\n\\l(5) 动态预测分配法",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 979.0,
+          "top": 106.0,
+          "width": 591.0,
+          "height": 321.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "LoadText",
+          "text": "180 kN·m重载区间",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 710.0,
+          "top": 414.0,
+          "width": 469.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panela",
+          "text": "(a) 典型重载算例桨距角跟踪响应",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 498.0,
+          "top": 1378.0,
+          "width": 964.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "XTitle2",
+          "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 2712.0,
+          "top": 1260.0,
+          "width": 268.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle2",
+          "text": "叶片侧支路轴矩 \\f:Times New Roman(\\i(τ)\\-(i) / (kN·m))",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 1913.0,
+          "top": 215.0,
+          "width": 94.0,
+          "height": 797.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "Legend",
+          "text": "\\l(3) \\f:Times New Roman(\\i(τ)\\-(1)) 实际\n\\l(4) \\f:Times New Roman(\\i(τ)\\-(2)) 实际\n\\l(5) \\f:Times New Roman(\\i(τ)\\-(3)) 实际\n\\l(6) \\f:Times New Roman(\\i(ρ)\\-(1,2)Σ\\i(τ))\n\\l(7) \\f:Times New Roman(\\i(ρ)\\-(3)Σ\\i(τ))",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 3081.0,
+          "top": 106.0,
+          "width": 355.0,
+          "height": 444.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "DeratingText",
+          "text": "2 s降额",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 2658.0,
+          "top": 902.0,
+          "width": 185.0,
+          "height": 69.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panelb",
+          "text": "(b) 实际支路轴矩与目标比例",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 2429.0,
+          "top": 1378.0,
+          "width": 834.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "XTitle3",
+          "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 846.0,
+          "top": 2748.0,
+          "width": 268.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle3",
+          "text": "瞬时比例偏差 RMS / (kN·m)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 53.0,
+          "top": 1693.0,
+          "width": 81.0,
+          "height": 818.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "Legend",
+          "text": "\\l(3) 静态\\f:Times New Roman(WLS[10] (1263 N·m))\n\\l(4) 文献\\f:Times New Roman([12])方法\\f:Times New Roman( (936 N·m))\n\\l(5) 文献\\f:Times New Roman([13])方法\\f:Times New Roman( (872 N·m))\n\\l(6) 动态预测分配法\\f:Times New Roman( (694 N·m))",
+          "font": 408.0,
+          "fsize": 7.0,
+          "attach": 1.0,
+          "left": 758.0,
+          "top": 1594.0,
+          "width": 812.0,
+          "height": 291.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Panelc",
+          "text": "(c) 叶片侧瞬时转矩比例偏差对比",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 498.0,
+          "top": 2842.0,
+          "width": 964.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "XTitle4",
+          "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 2712.0,
+          "top": 2748.0,
+          "width": 268.0,
+          "height": 78.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "YTitle4",
+          "text": "总转矩指令 / (kN·m)",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 1920.0,
+          "top": 1806.0,
+          "width": 81.0,
+          "height": 592.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "Y2Title",
+          "text": "折减系数 \\f:Times New Roman(\\i(α)\\-(g))",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 3595.0,
+          "top": 1920.0,
+          "width": 94.0,
+          "height": 364.0,
+          "rotate": 90.0
+        },
+        {
+          "name": "Legend",
+          "text": "\\l(3) 请求 \\f:Times New Roman(\\i(U)\\-(req))\n\\l(4) 可行 \\f:Times New Roman(\\i(U)\\-(Σ))\n\\l(5) 折减 \\f:Times New Roman(\\i(α)\\-(g))",
+          "font": 408.0,
+          "fsize": 7.5,
+          "attach": 1.0,
+          "left": 3025.0,
+          "top": 1594.0,
+          "width": 411.0,
+          "height": 264.0,
+          "rotate": 0.0
+        },
+        {
+          "name": "Paneld",
+          "text": "(d) 转矩指令与参考折减系数",
+          "font": 408.0,
+          "fsize": 8.0,
+          "attach": 1.0,
+          "left": 2429.0,
+          "top": 2842.0,
+          "width": 834.0,
+          "height": 78.0,
+          "rotate": 0.0
+        }
+      ],
+      "series": [
+        {
+          "layer_index": 0,
+          "workbook": "Band5_1",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "High",
+          "rows": 2,
+          "sha256": "02f42c054062ddad4211bdcf3fc6666ac7299baed87b6d972eee5fe1128fc1b2",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "Band5_1",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Low",
+          "rows": 2,
+          "sha256": "e8783d14e218d1897a256b470ffc042fb56b54d9ea0ea7111c4e76f746b3f9aa",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Reference_deg",
+          "rows": 60001,
+          "sha256": "a91780d109f943a249b1d7887de89fad2a5018f763442c501e4fa54643581478",
+          "color": "#777777",
+          "dash": 2,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#777777",
+            "origin_color_code": 24606583.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Master_deg",
+          "rows": 60001,
+          "sha256": "3bf0a49ff7ef49410bb487c41b0386a123650b2c1e48c3a7fd692baea68ef003",
+          "color": "#444444",
+          "dash": 1,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#444444",
+            "origin_color_code": 21251140.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Dynamic_deg",
+          "rows": 60001,
+          "sha256": "e7520dfa2f404cbf5e2ad1bcbd93636612ec6c4a69720f9631a5e652e51c0b39",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 0,
+          "workbook": "HeavyControlP",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Governed_deg",
+          "rows": 6000,
+          "sha256": "207a3ce6410afc8e23086b5e04f24dff50ec9fb98417fa65b81147959584b885",
+          "color": "#777777",
+          "dash": 3,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#777777",
+            "origin_color_code": 24606583.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Band5_2",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "High",
+          "rows": 2,
+          "sha256": "c72288545dae257405bd0cb998ca73ec0307bc93793b28660814a19d50e8fc43",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "Band5_2",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Low",
+          "rows": 2,
+          "sha256": "8f5b3e0c43858efbc5d813f9754960114f3713eef99f033aa2e5de3f2cb1e668",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Tau1_Nm",
+          "rows": 60001,
+          "sha256": "82e31b7097ebf0c1ea1dea79d397c105d5f1ecf685d0f8f8aedb986986fe5632",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Tau2_Nm",
+          "rows": 60001,
+          "sha256": "f863d91ede4600753ef99248bc70f255b3ef84e28c955fc2d85247f7b662674f",
+          "color": "#444444",
+          "dash": 1,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#444444",
+            "origin_color_code": 21251140.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Tau3_Nm",
+          "rows": 60001,
+          "sha256": "a61480f36c00e08afcbfb7b8672a3ebe19aac6e5107a9b8b4350bc71676e073a",
+          "color": "#000000",
+          "dash": 3,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Target1_Nm",
+          "rows": 60001,
+          "sha256": "d14d3eed2e28e997595c40896280530d46dc526c2f35eefe55fb9c5014273193",
+          "color": "#777777",
+          "dash": 2,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#777777",
+            "origin_color_code": 24606583.0
+          }
+        },
+        {
+          "layer_index": 1,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Target3_Nm",
+          "rows": 60001,
+          "sha256": "1f5eb0b8496d8ab23212b6eb72dd7b40de2e28ba3422029a453474166371b24a",
+          "color": "#000000",
+          "dash": 2,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "Band5_3",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "High",
+          "rows": 2,
+          "sha256": "6d2c110c804affccb3b428d36d8904bca68270352a61440d6c2208d411e329f3",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "Band5_3",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Low",
+          "rows": 2,
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Share_2_Nm",
+          "rows": 60001,
+          "sha256": "06b806f8066980dccd6f655807078927c40f2386e7309cd5bc226d12f58028ad",
+          "color": "#444444",
+          "dash": 2,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#444444",
+            "origin_color_code": 21251140.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Share_3_Nm",
+          "rows": 60001,
+          "sha256": "3898dfabeafbf7f53749ee9b6ac851fda07fe31a34781206b0d708bcb0d039bc",
+          "color": "#777777",
+          "dash": 1,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#777777",
+            "origin_color_code": 24606583.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Share_4_Nm",
+          "rows": 60001,
+          "sha256": "d27915b58950d0fa428b58fe78847e4643c92f0ae4cdaf8817240655b11c9e67",
+          "color": "#444444",
+          "dash": 3,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#444444",
+            "origin_color_code": 21251140.0
+          }
+        },
+        {
+          "layer_index": 2,
+          "workbook": "HeavyStatePlo",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Share_5_Nm",
+          "rows": 60001,
+          "sha256": "a736028131c7bbe03a0c897f89a46bbfeeb73a021c7e2e7a179facb635e9c9a4",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 3,
+          "workbook": "Band5_4",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "High",
+          "rows": 2,
+          "sha256": "e5de792c17740371fc39080b72fe605bfcb439af6bdc1124e4e4957feda303ab",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 3,
+          "workbook": "Band5_4",
+          "worksheet": "Sheet1",
+          "x": "X",
+          "y": "Low",
+          "rows": 2,
+          "sha256": "184ce36c8b1169a1a0a746faa4975ad6a971e5116af12ba5d19af782056bc167",
+          "color": "#EFEFEF",
+          "dash": 0,
+          "kind": "l",
+          "role": "display-only heavy-load band",
+          "color_readback": {
+            "html": "#EFEFEF",
+            "origin_color_code": 32501743.0
+          }
+        },
+        {
+          "layer_index": 3,
+          "workbook": "HeavyControlP",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Request_Nm",
+          "rows": 6000,
+          "sha256": "7e8e8ee02e13d58270e1d6db3ea84092455d78751d7bb00aa4ba631984b721e5",
+          "color": "#444444",
+          "dash": 1,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#444444",
+            "origin_color_code": 21251140.0
+          }
+        },
+        {
+          "layer_index": 3,
+          "workbook": "HeavyControlP",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Feasible_Nm",
+          "rows": 6000,
+          "sha256": "819f999b5f2c0c11dabf75dc45f1947dbef7582433ec9e4d4df8234afb06a15c",
+          "color": "#000000",
+          "dash": 0,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        },
+        {
+          "layer_index": 3,
+          "workbook": "HeavyControlP",
+          "worksheet": "Sheet1",
+          "x": "Time",
+          "y": "Authority",
+          "rows": 6000,
+          "sha256": "adf3372d87d85e5439ff8efde02382ef2aa0e2a4bf2f3d596eeb8ece96ce7345",
+          "color": "#000000",
+          "dash": 3,
+          "kind": "l",
+          "role": "source",
+          "color_readback": {
+            "html": "#000000",
+            "origin_color_code": 16777216.0
+          }
+        }
+      ],
+      "guides": [
+        {
+          "layer": 2,
+          "name": "Derating_0",
+          "data_coordinates": [
+            [
+              2,
+              -16
+            ],
+            [
+              2,
+              100
+            ]
+          ],
+          "color": "#777777",
+          "dash": 2,
+          "width_pt": 0.5
+        }
+      ],
+      "legends": [
+        {
+          "panel": "a",
+          "name": "Legend",
+          "entries": [
+            "原始参考 \\f:Times New Roman(\\i(β)\\-(ref))",
+            "折减参考 \\f:Times New Roman(\\i(β)\\-(g))",
+            "主从PI",
+            "动态预测分配法"
+          ],
+          "rect_mm": [
+            41.44477611940299,
+            4.4875384090133155,
+            25.019267299864318,
+            13.589621031068624
+          ]
+        },
+        {
+          "panel": "b",
+          "name": "Legend",
+          "entries": [
+            "\\f:Times New Roman(\\i(τ)\\-(1)) 实际",
+            "\\f:Times New Roman(\\i(τ)\\-(2)) 实际",
+            "\\f:Times New Roman(\\i(τ)\\-(3)) 实际",
+            "\\f:Times New Roman(\\i(ρ)\\-(1,2)Σ\\i(τ))",
+            "\\f:Times New Roman(\\i(ρ)\\-(3)Σ\\i(τ))"
+          ],
+          "rect_mm": [
+            130.4303934871099,
+            4.4875384090133155,
+            15.028493894165537,
+            18.796858996244453
+          ]
+        },
+        {
+          "panel": "c",
+          "name": "Legend",
+          "entries": [
+            "静态WLS[10] (1263 N·m)",
+            "文献[12]方法 (936 N·m)",
+            "文献[13]方法 (872 N·m)",
+            "动态预测分配法 (694 N·m)"
+          ],
+          "rect_mm": [
+            32.089009497964724,
+            67.48241720723797,
+            34.37503392130258,
+            12.319562990781836
+          ]
+        },
+        {
+          "panel": "d",
+          "name": "Legend",
+          "entries": [
+            "请求 \\f:Times New Roman(\\i(U)\\-(req))",
+            "可行 \\f:Times New Roman(\\i(U)\\-(Σ))",
+            "折减 \\f:Times New Roman(\\i(α)\\-(g))"
+          ],
+          "rect_mm": [
+            128.05970149253733,
+            67.48241720723797,
+            17.399185888738128,
+            11.17651075452373
+          ]
+        }
+      ],
+      "raster_imports": false
+    }
+  ],
+  "project_file": "E:\\ChatGPT\\三电机驱动\\figures_kzsny\\Origin重绘_20261127\\工作记录\\右上图例\\build1\\Origin_可编辑图3至图5_图例修订.opju",
+  "baseline_sha256": "dfc0d9fa29d827187b97cc4019caf70968f07555465364a10683c8879f316795",
+  "visual_qa": "pending"
+}

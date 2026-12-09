@@ -1,0 +1,182 @@
+{
+  "smoke_test": true,
+  "capability_probe": {
+    "available_capabilities": [
+      "axis_readback",
+      "core_2d",
+      "editable_opju",
+      "pdf_export",
+      "png_export",
+      "text_readback",
+      "tif_export"
+    ],
+    "unavailable_capabilities": [],
+    "probe_complete": false
+  },
+  "program_path_readback": {
+    "detected": true,
+    "value_included": false
+  },
+  "origin_axis_state": {
+    "x": {
+      "limits": [
+        0.0,
+        3.0,
+        1.0
+      ],
+      "scale": 1
+    },
+    "y": {
+      "limits": [
+        0.0,
+        10.0,
+        2.0
+      ],
+      "scale": 1
+    }
+  },
+  "origin_style_state": {
+    "style_profile": {
+      "profile_name": "origin-compatibility-smoke",
+      "page_width_cm": 18.0,
+      "page_height_cm": 12.0,
+      "layer_left_percent": 17.0,
+      "layer_top_percent": 6.0,
+      "layer_width_percent": 78.0,
+      "layer_height_percent": 80.0,
+      "layer_fixed": 1,
+      "layer_factor": 1.0,
+      "font_family": "Arial",
+      "axis_title_size_pt": 18.0,
+      "tick_label_size_pt": 15.0,
+      "legend_size_pt": 15.0,
+      "plot_line_width_pt": 2.4,
+      "frame_line_width_pt": 1.6,
+      "major_tick_length_pt": 5.0,
+      "minor_tick_length_pt": 3.0,
+      "x_major_step": 2.0,
+      "x_minor_ticks_between_majors": 1,
+      "x_title_upshift_page_percent": 1.5,
+      "error_bar_width_pt": 1.8,
+      "bar_border_width_pt": 1.4,
+      "fill_transparency_percent": 12.0,
+      "palette_name": "comparison_family",
+      "heatmap_palette": "Viridis.PAL",
+      "inset_axis_title_size_pt": 15.0,
+      "inset_tick_label_size_pt": 13.0,
+      "inset_frame_line_width_pt": 1.3
+    },
+    "page_layer": {
+      "width_cm": 18.00098,
+      "height_cm": 12.0015,
+      "layer_unit": 1.0,
+      "left_percent": 17.0,
+      "top_percent": 5.996,
+      "width_percent": 78.01,
+      "height_percent": 80.0,
+      "factor": 1.0,
+      "geometry_readback_source": "labtalk_crosscheck",
+      "layer_x_left_percent": 17.0,
+      "layer_x_top_percent": 5.996,
+      "layer_x_width_percent": 78.01,
+      "layer_x_height_percent": 80.0,
+      "bridge_layer_unit": 1.0,
+      "bridge_left_percent": 17.0,
+      "bridge_top_percent": 5.996,
+      "bridge_width_percent": 78.01,
+      "bridge_height_percent": 80.0,
+      "bridge_factor": 1.0,
+      "bridge_geometry_consistent": true
+    },
+    "axis_style": {
+      "font_code_expected": 76,
+      "x.label.font": 76,
+      "x.label.pt": 15.0,
+      "x.label.rotate": 0.0,
+      "x.label.table": 0,
+      "x.minorTicks": 0,
+      "x.thickness": 1.6,
+      "y.label.font": 76,
+      "y.label.pt": 15.0,
+      "y.label.rotate": 0.0,
+      "y.label.table": 0,
+      "y.minorTicks": 0,
+      "y.thickness": 1.6
+    },
+    "title_sizes": {
+      "x_title.fsize": 18.0,
+      "y_title.fsize": 18.0
+    },
+    "title_fonts": {
+      "font_family_expected": "Arial",
+      "font_code_expected": 76,
+      "x_title.font_code": 76,
+      "y_title.font_code": 76
+    },
+    "title_objects": {
+      "x_title": {
+        "text": "\\b(Independent variable)",
+        "show": 1,
+        "attach": 1,
+        "color": 1
+      },
+      "y_title": {
+        "text": "\\b(Response)",
+        "show": 1,
+        "attach": 1,
+        "color": 1
+      }
+    },
+    "title_geometry": {
+      "page.width": 4252.0,
+      "page.height": 2835.0,
+      "x_title.attach": 1.0,
+      "x_title.left": 1631.0,
+      "x_title.top": 2548.0,
+      "x_title.width": 1500.0,
+      "x_title.height": 175.0,
+      "y_title.attach": 1.0,
+      "y_title.left": 98.0,
+      "y_title.top": 943.0,
+      "y_title.width": 178.0,
+      "y_title.height": 720.0
+    },
+    "plot_width": {
+      "smoke_line": {
+        "set_w_units": 1200.0,
+        "line_width_pt": 2.4
+      }
+    },
+    "plot_color": {
+      "html": "#245B9A",
+      "origin_color_code": 26893092.0
+    },
+    "line_style": 0.0,
+    "background_color_code": 0,
+    "legend_present_before": true,
+    "legend_absent_after": true
+  },
+  "exports": {
+    "png": true,
+    "pdf": true,
+    "tif": true
+  },
+  "required_artifacts": {
+    "result.opju": {
+      "generated": true,
+      "size_bytes": 40137
+    },
+    "result.png": {
+      "generated": true,
+      "size_bytes": 32420
+    },
+    "result.pdf": {
+      "generated": true,
+      "size_bytes": 1098461
+    },
+    "result.tif": {
+      "generated": true,
+      "size_bytes": 53614
+    }
+  }
+}

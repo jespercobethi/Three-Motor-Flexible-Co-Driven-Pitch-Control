@@ -1,0 +1,65 @@
+{
+  "project_sha256": "53dc1687d54f0a777b9f20d69b78ec7b88036feb51180df11e9cc41d4f8be548",
+  "figures": [
+    {
+      "figure": 3,
+      "plot_count_by_layer": [
+        5,
+        1,
+        5
+      ],
+      "all_plotted_worksheet_columns_exact": true,
+      "editable_legends_verified": []
+    },
+    {
+      "figure": 4,
+      "plot_count_by_layer": [
+        10,
+        14
+      ],
+      "all_plotted_worksheet_columns_exact": true,
+      "editable_legends_verified": [
+        [
+          "a",
+          "Legend"
+        ],
+        [
+          "a",
+          "LegendLeft"
+        ],
+        [
+          "b",
+          "Legend"
+        ]
+      ]
+    },
+    {
+      "figure": 5,
+      "plot_count_by_layer": [
+        6,
+        7,
+        6,
+        5
+      ],
+      "all_plotted_worksheet_columns_exact": true,
+      "editable_legends_verified": [
+        [
+          "a",
+          "Legend"
+        ],
+        [
+          "b",
+          "Legend"
+        ],
+        [
+          "c",
+          "Legend"
+        ],
+        [
+          "d",
+          "Legend"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "schema_version": "1.0",
+  "session_type": "beginner_start",
+  "ok": true,
+  "state": "awaiting_scientific_confirmation",
+  "source": {
+    "file_name": "branch_frequency_response.csv",
+    "sha256": "78dcc65b4420197e88e15d10ff1d67e82f71d230d50b0bb8f2752b932a115189",
+    "size_bytes": 64254,
+    "format": "csv",
+    "row_count": 400,
+    "column_count": 9,
+    "bytes_unchanged": true
+  },
+  "column_roles": [
+    {
+      "name": "w_rad_s",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "f_Hz",
+      "kind": "numeric",
+      "semantic_roles": [
+        "frequency"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "G_nom_mag",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "G_nom_deg",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "G_soft_mag",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "G_soft_deg",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "G_stiff_mag",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "G_stiff_deg",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    },
+    {
+      "name": "G_mismatch_mag",
+      "kind": "numeric",
+      "semantic_roles": [
+        "未识别，需结合科研语境确认"
+      ],
+      "missing_count": 0
+    }
+  ],
+  "detected_layouts": [
+    "numeric_xy",
+    "numeric_wide"
+  ],
+  "intent": "Faithful journal figure redraw; supplied precomputed values only",
+  "recommendation": {
+    "top_candidate": {
+      "template_id": "violin",
+      "template_name": "小提琴分布图",
+      "score": 0.7928,
+      "requires_column_confirmation": false,
+      "reasons": [
+        "模板内部数据校验通过，列识别置信度 0.98。",
+        "每组观测数量足以展示分布形状与箱线摘要。"
+      ],
+      "warnings": [
+        "series_count_high"
+      ]
+    },
+    "alternatives": [
+      {
+        "template_id": "raincloud",
+        "template_name": "Raincloud 原始分布图",
+        "score": 0.7328,
+        "requires_column_confirmation": false,
+        "reasons": [
+          "模板内部数据校验通过，列识别置信度 0.98。",
+          "纯数值宽表可用半小提琴、全部原始点与均值 ± 1 SD 展示分布。"
+        ],
+        "warnings": [
+          "series_count_high"
+        ]
+      },
+      {
+        "template_id": "raw_summary",
+        "template_name": "原始点汇总图",
+        "score": 0.6928,
+        "requires_column_confirmation": false,
+        "reasons": [
+          "模板内部数据校验通过，列识别置信度 0.98。",
+          "纯数值宽表可保留每个原始观测和组中位数。"
+        ],
+        "warnings": [
+          "series_count_high"
+        ]
+      }
+    ],
+    "auto_selection_gate": {
+      "allowed": false,
+      "selected_template_id": null,
+      "top_score": 0.7928,
+      "margin": 0.06,
+      "required_score": 0.84,
+      "required_margin": 0.13,
+      "gate_reasons": [
+        "top_score_below_threshold",
+        "candidate_margin_too_small"
+      ],
+      "meaning_zh": "不能自动选定模板，需要用户确认图表类型或列含义。"
+    }
+  },
+  "requires_scientific_confirmation": true,
+  "confirmation_questions": [
+    {
+      "id": "scientific_purpose",
+      "required": true,
+      "question_zh": "请用一句话说明这张图要传达的科学结论、比较目的或读图重点。"
+    },
+    {
+      "id": "template_choice",
+      "required": true,
+      "question_zh": "当前识别置信度不足，请从候选中确认图表类型：小提琴分布图（violin）、Raincloud 原始分布图（raincloud）、原始点汇总图（raw_summary）。"
+    },
+    {
+      "id": "column_meanings",
+      "required": true,
+      "question_zh": "请确认这些列在实验中的含义及 X/Y/分组角色：w_rad_s、G_nom_mag、G_nom_deg、G_soft_mag、G_soft_deg、G_stiff_mag、G_stiff_deg、G_mismatch_mag。"
+    },
+    {
+      "id": "semantic_element_checklist",
+      "required": true,
+      "question_zh": "请核对元素清单：每列的用途、哪些元素需要绘制、哪些列只用于计算或验证、哪些列保留但不显示；确认正确后才能冻结绘图方案。"
+    }
+  ],
+  "semantic_understanding": {
+    "schema_version": "1.0",
+    "ok": true,
+    "state": "awaiting_semantic_confirmation",
+    "source": {
+      "file_name": "branch_frequency_response.csv",
+      "sha256": "78dcc65b4420197e88e15d10ff1d67e82f71d230d50b0bb8f2752b932a115189",
+      "columns": [
+        "w_rad_s",
+        "f_Hz",
+        "G_nom_mag",
+        "G_nom_deg",
+        "G_soft_mag",
+        "G_soft_deg",
+        "G_stiff_mag",
+        "G_stiff_deg",
+        "G_mismatch_mag"
+      ],
+      "bytes_unchanged": true
+    },
+    "template": {
+      "id": "violin",
+      "name": "小提琴分布图"
+    },
+    "understanding": {
+      "domain": {
+        "family": "violin",
+        "mode": "wide_raw",
+        "confidence": 0.98,
+        "source_adapter_hint": "editaplot_violin"
+      },
+      "proposal_hash": "f4159983ad1a614dc1377515529cbd94345944008dba4ebe752f75af10336e46",
+      "column_decisions": [
+        {
+          "item_id": "source_000",
+          "item_type": "source_column",
+          "source_column": "w_rad_s",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_001",
+          "item_type": "source_column",
+          "source_column": "f_Hz",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_002",
+          "item_type": "source_column",
+          "source_column": "G_nom_mag",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_003",
+          "item_type": "source_column",
+          "source_column": "G_nom_deg",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_004",
+          "item_type": "source_column",
+          "source_column": "G_soft_mag",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_005",
+          "item_type": "source_column",
+          "source_column": "G_soft_deg",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_006",
+          "item_type": "source_column",
+          "source_column": "G_stiff_mag",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_007",
+          "item_type": "source_column",
+          "source_column": "G_stiff_deg",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        },
+        {
+          "item_id": "source_008",
+          "item_type": "source_column",
+          "source_column": "G_mismatch_mag",
+          "semantic_role": "series",
+          "disposition": "render_primary",
+          "confidence": 0.98,
+          "evidence_codes": [
+            "template_role_inference"
+          ],
+          "alternatives": [],
+          "decision_zh": "主要图形元素：默认绘制"
+        }
+      ],
+      "derived_items": [],
+      "figure_elements": [
+        {
+          "element_id": "series_000",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_000"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "w_rad_s"
+        },
+        {
+          "element_id": "series_001",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_001"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "f_Hz"
+        },
+        {
+          "element_id": "series_002",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_002"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "G_nom_mag"
+        },
+        {
+          "element_id": "series_003",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_003"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "G_nom_deg"
+        },
+        {
+          "element_id": "series_004",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_004"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "G_soft_mag"
+        },
+        {
+          "element_id": "series_005",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_005"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "G_soft_deg"
+        },
+        {
+          "element_id": "series_006",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_006"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "G_stiff_mag"
+        },
+        {
+          "element_id": "series_007",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_007"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "G_stiff_deg"
+        },
+        {
+          "element_id": "series_008",
+          "element_kind": "violin",
+          "data_item_ids": [
+            "source_008"
+          ],
+          "required": true,
+          "visible_by_default": true,
+          "axis": "left",
+          "legend_label": "G_mismatch_mag"
+        }
+      ],
+      "ambiguities": []
+    },
+    "confirmation_gate": {
+      "required": true,
+      "can_confirm_now": true,
+      "uncertain_item_ids": [],
+      "blocking_ambiguity_ids": [],
+      "message_zh": "请核对：数据类型、每列用途、需要画出的元素、只用于计算/验证的列，以及明确不画的列。确认无误后，再把下面的确认对象交给 plan。",
+      "confirmation_payload_template": {
+        "proposal_hash": "f4159983ad1a614dc1377515529cbd94345944008dba4ebe752f75af10336e46",
+        "confirmed": true,
+        "approved_derived_item_ids": [],
+        "resolved_ambiguities": {}
+      }
+    },
+    "execution": {
+      "plan_created": false,
+      "render_started": false,
+      "origin_called": false
+    }
+  },
+  "professional_precomputed_notice": null,
+  "safe_defaults": {
+    "source_data": "只读检查；不修改、不补列、不覆盖原始文件。",
+    "helper_columns": "如绘图确有需要，只能在 Origin 工作簿内部创建 helper columns。",
+    "palette": "配色暂不锁定；模板和科学目的确认后再选择或接受色盲友好默认值。",
+    "origin": "数据识别阶段不调用 Origin；render 时直接测试本机 Automation 连接，失败只报告技术错误。",
+    "analysis_boundary": "不推断统计检验、误差语义、拟合参数或模型输出。"
+  },
+  "execution": {
+    "plan_created": false,
+    "render_started": false,
+    "origin_called": false
+  },
+  "next_step": {
+    "action": "collect_scientific_confirmations",
+    "message_zh": "请先回答上述确认问题；确认后 Skill 才能冻结绘图方案，随后再单独请求 Origin 渲染。"
+  }
+}
+

@@ -1,0 +1,166 @@
+[
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step1_theory\\branch_frequency_response.csv",
+    "copy": "data\\branch_frequency_response.csv",
+    "sha256": "78dcc65b4420197e88e15d10ff1d67e82f71d230d50b0bb8f2752b932a115189",
+    "rows": 400,
+    "columns": [
+      "w_rad_s",
+      "f_Hz",
+      "G_nom_mag",
+      "G_nom_deg",
+      "G_soft_mag",
+      "G_soft_deg",
+      "G_stiff_mag",
+      "G_stiff_deg",
+      "G_mismatch_mag"
+    ]
+  },
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step1_theory\\error_decomposition_summary.csv",
+    "copy": "data\\error_decomposition_summary.csv",
+    "sha256": "089f522f37dc6709400ae2f5ac9c1544d35fb53f0079a79294c3610acb27155e",
+    "rows": 5,
+    "columns": [
+      "group",
+      "n",
+      "obs_total_rms_Nm",
+      "obs_common_rms_Nm",
+      "obs_diff_rms_Nm",
+      "diff_to_total_pct",
+      "pred30_total_rms_Nm",
+      "pred30_diff_k_rms_Nm",
+      "pred30_diff_k30_rms_Nm",
+      "zoh30_diff_k_rms_Nm",
+      "actual_share_rms_Nm"
+    ]
+  },
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step2_dynamic_v2_tuning\\grid_v2_lam060.csv",
+    "copy": "data\\grid_v2_lam060.csv",
+    "sha256": "fb5d35b99b3cf5efb0a62f0dec57f39b6978de09e42ba0d0eefa1736f9d1bd26",
+    "rows": 8,
+    "columns": [
+      "lambda",
+      "Tp_ms",
+      "tr_cost",
+      "tr_share",
+      "tr_peak",
+      "tr_angle",
+      "tr_ex",
+      "tr_fail",
+      "va_cost",
+      "va_share",
+      "va_peak",
+      "va_angle",
+      "va_ex",
+      "va_fail"
+    ]
+  },
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step2_dynamic_v2_tuning\\grid_v2_lam090.csv",
+    "copy": "data\\grid_v2_lam090.csv",
+    "sha256": "b1e452d614e46cf53bd603ffa9696b062fa7adbc2d7a94d80f1c4fe2e457d61e",
+    "rows": 8,
+    "columns": [
+      "lambda",
+      "Tp_ms",
+      "tr_cost",
+      "tr_share",
+      "tr_peak",
+      "tr_angle",
+      "tr_ex",
+      "tr_fail",
+      "va_cost",
+      "va_share",
+      "va_peak",
+      "va_angle",
+      "va_ex",
+      "va_fail"
+    ]
+  },
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step2_dynamic_v2_tuning\\grid_v2_lam120.csv",
+    "copy": "data\\grid_v2_lam120.csv",
+    "sha256": "1f52a9a1ef5244d7951e635b8bb59b007c9dcbf72755cfb21a2ed11a7399ee7a",
+    "rows": 8,
+    "columns": [
+      "lambda",
+      "Tp_ms",
+      "tr_cost",
+      "tr_share",
+      "tr_peak",
+      "tr_angle",
+      "tr_ex",
+      "tr_fail",
+      "va_cost",
+      "va_share",
+      "va_peak",
+      "va_angle",
+      "va_ex",
+      "va_fail"
+    ]
+  },
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step2_dynamic_v2_tuning\\grid_v2_lam160.csv",
+    "copy": "data\\grid_v2_lam160.csv",
+    "sha256": "f5a5642982536d4f2280e2ca83c349dd5adae273e4e2aaf0cc493ee79b575648",
+    "rows": 8,
+    "columns": [
+      "lambda",
+      "Tp_ms",
+      "tr_cost",
+      "tr_share",
+      "tr_peak",
+      "tr_angle",
+      "tr_ex",
+      "tr_fail",
+      "va_cost",
+      "va_share",
+      "va_peak",
+      "va_angle",
+      "va_ex",
+      "va_fail"
+    ]
+  },
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step5_fresh_n200\\summary_10methods_fresh_N200.csv",
+    "copy": "data\\summary_10methods_fresh_N200.csv",
+    "sha256": "60771a84b13dd135274821c48b01da352cb30c4124a949aed6cfed8ed4d1153b",
+    "rows": 10,
+    "columns": [
+      "method_id",
+      "label",
+      "n",
+      "angle_rmse_mean_deg",
+      "angle_rmse_std_deg",
+      "share_rms_mean_Nm",
+      "share_rms_std_Nm",
+      "tau_peak_mean_kNm",
+      "tau_peak_max_kNm",
+      "excess_peak_A",
+      "excess_post_A",
+      "excess_int_As",
+      "failures"
+    ]
+  },
+  {
+    "path": "E:\\Three_motors_journal_recovery_20261124\\restored_project\\revision_20261126\\step5_fresh_n200\\paired_comparisons_v2_holm_fresh_N200.csv",
+    "copy": "data\\paired_comparisons_v2_holm_fresh_N200.csv",
+    "sha256": "a0a07eb99467b15b45a03979b5e332ef36d6dc5e411b84b06ab4539a45406c19",
+    "rows": 27,
+    "columns": [
+      "comparator",
+      "metric",
+      "mean_diff",
+      "std_diff",
+      "rel_change_pct",
+      "ci_lo_95",
+      "ci_hi_95",
+      "cohens_dz",
+      "worsened_of_200",
+      "wilcoxon_p",
+      "holm_p"
+    ]
+  }
+]

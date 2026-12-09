@@ -1,0 +1,21 @@
+{
+  "visual_check": "Reviewed actual exported PNG for all six panels, including legend clearance and Fig4b categorical axis.",
+  "reopened_native_project": true,
+  "reference_origin_api": [
+    "https://docs.originlab.com/labtalk/ref/axis-cmd/",
+    "https://docs.originlab.com/labtalk/ref/legend-cmd/"
+  ],
+  "published_file_sha256": {
+    "成图/Fig4_Origin.png": "35a1855838e43266d948cbfd53c02435552e26124366d172ccf9b56b901e17ff",
+    "成图/Fig4_Origin.pdf": "51ae241d4daea8ea2cea3a3c622d961cf7f32d9aa451f21afac6ea749cc6455b",
+    "成图/Fig4_Origin.svg": "71837ab0306d5c5b6477d53c7d851e48feb5030bba2757cb4792bbd776ca4279",
+    "成图/Fig4_Origin.tif": "9d6763a10adeed89fb25ed2941a75e6668075d0a6b237b8779d5cccb30106f8d",
+    "成图/Fig4_Origin_preview.png": "7ecc1fc36c4416d5cd83bc9560010f20fb9c8e7396731b883b1ffaf328964e43",
+    "成图/Fig5_Origin.png": "61a40c1a07d04ced9d34167a3296157da56668c22642fad0274d094e28eee9e4",
+    "成图/Fig5_Origin.pdf": "cfc28bffc3d9868a2dd3520c363e9ec285dbe6bfdc5e0e4aeb8981396fc4082c",
+    "成图/Fig5_Origin.svg": "dec76817795ac5fd1be5694b766b4908ec156d64b700a951bffa92753966f4ce",
+    "成图/Fig5_Origin.tif": "b6562d50cccaea556e534f3769cba1fb99056109ae32a08495af997e73c3fabd",
+    "成图/Fig5_Origin_preview.png": "3ac9463c98f8fb1f82e4e785dd0836b504c822f7060620efd58337277a4c948d",
+    "Origin_可编辑图3至图5_图例修订.opju": "53dc1687d54f0a777b9f20d69b78ec7b88036feb51180df11e9cc41d4f8be548"
+  }
+}
