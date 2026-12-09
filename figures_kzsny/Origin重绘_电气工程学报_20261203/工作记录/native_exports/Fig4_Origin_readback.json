@@ -1,0 +1,1081 @@
+{
+  "figure": 4,
+  "width_mm": 156.0,
+  "height_mm": 125.0,
+  "graph_name": "Fig4",
+  "native_page_inches": [
+    6.141666666666667,
+    4.92
+  ],
+  "layers": [
+    {
+      "rect_mm": [
+        15,
+        3,
+        53,
+        46
+      ],
+      "geometry": {
+        "layer_unit": 1.0,
+        "left_percent": 9.607,
+        "top_percent": 2.405,
+        "width_percent": 33.98,
+        "height_percent": 36.79,
+        "factor": 1.0,
+        "geometry_readback_source": "labtalk_crosscheck",
+        "layer_x_left_percent": 9.607,
+        "layer_x_top_percent": 2.405,
+        "layer_x_width_percent": 33.98,
+        "layer_x_height_percent": 36.79,
+        "bridge_layer_unit": 1.0,
+        "bridge_left_percent": 9.607,
+        "bridge_top_percent": 2.405,
+        "bridge_width_percent": 33.98,
+        "bridge_height_percent": 36.79,
+        "bridge_factor": 1.0,
+        "bridge_geometry_consistent": true
+      },
+      "axes": {
+        "x.from": 0.0,
+        "x.to": 6.0,
+        "x.type": 1.0,
+        "x.label.pt": 8.0,
+        "x.label.font": 368.0,
+        "x.ticks": 1.0,
+        "x.showAxes": 1.0,
+        "x.showLabels": 1.0,
+        "x.label.type": 1.0,
+        "y.from": -0.1,
+        "y.to": 3.55,
+        "y.type": 1.0,
+        "y.label.pt": 8.0,
+        "y.label.font": 368.0,
+        "y.ticks": 1.0,
+        "y.showAxes": 1.0,
+        "y.showLabels": 1.0,
+        "y.label.type": 1.0
+      }
+    },
+    {
+      "rect_mm": [
+        94,
+        3,
+        53,
+        46
+      ],
+      "geometry": {
+        "layer_unit": 1.0,
+        "left_percent": 60.24,
+        "top_percent": 2.405,
+        "width_percent": 33.98,
+        "height_percent": 36.79,
+        "factor": 1.0,
+        "geometry_readback_source": "labtalk_crosscheck",
+        "layer_x_left_percent": 60.24,
+        "layer_x_top_percent": 2.405,
+        "layer_x_width_percent": 33.98,
+        "layer_x_height_percent": 36.79,
+        "bridge_layer_unit": 1.0,
+        "bridge_left_percent": 60.24,
+        "bridge_top_percent": 2.405,
+        "bridge_width_percent": 33.98,
+        "bridge_height_percent": 36.79,
+        "bridge_factor": 1.0,
+        "bridge_geometry_consistent": true
+      },
+      "axes": {
+        "x.from": 0.0,
+        "x.to": 6.0,
+        "x.type": 1.0,
+        "x.label.pt": 8.0,
+        "x.label.font": 368.0,
+        "x.ticks": 1.0,
+        "x.showAxes": 1.0,
+        "x.showLabels": 1.0,
+        "x.label.type": 1.0,
+        "y.from": -15.0,
+        "y.to": 110.0,
+        "y.type": 1.0,
+        "y.label.pt": 8.0,
+        "y.label.font": 368.0,
+        "y.ticks": 1.0,
+        "y.showAxes": 1.0,
+        "y.showLabels": 1.0,
+        "y.label.type": 1.0
+      }
+    },
+    {
+      "rect_mm": [
+        128.0,
+        7.5,
+        18.0,
+        16.5
+      ],
+      "geometry": {
+        "layer_unit": 1.0,
+        "left_percent": 82.06,
+        "top_percent": 5.996,
+        "width_percent": 11.53,
+        "height_percent": 13.21,
+        "factor": 1.0,
+        "geometry_readback_source": "labtalk_crosscheck",
+        "layer_x_left_percent": 82.06,
+        "layer_x_top_percent": 5.996,
+        "layer_x_width_percent": 11.53,
+        "layer_x_height_percent": 13.21,
+        "bridge_layer_unit": 1.0,
+        "bridge_left_percent": 82.06,
+        "bridge_top_percent": 5.996,
+        "bridge_width_percent": 11.53,
+        "bridge_height_percent": 13.21,
+        "bridge_factor": 1.0,
+        "bridge_geometry_consistent": true
+      },
+      "axes": {
+        "x.from": 1.96,
+        "x.to": 2.18,
+        "x.type": 1.0,
+        "x.label.pt": 6.0,
+        "x.label.font": 368.0,
+        "x.ticks": 1.0,
+        "x.showAxes": 3.0,
+        "x.showLabels": 1.0,
+        "x.label.type": 1.0,
+        "y.from": 16.0,
+        "y.to": 44.0,
+        "y.type": 1.0,
+        "y.label.pt": 6.0,
+        "y.label.font": 368.0,
+        "y.ticks": 1.0,
+        "y.showAxes": 3.0,
+        "y.showLabels": 1.0,
+        "y.label.type": 1.0
+      }
+    },
+    {
+      "rect_mm": [
+        15,
+        67,
+        53,
+        46
+      ],
+      "geometry": {
+        "layer_unit": 1.0,
+        "left_percent": 9.607,
+        "top_percent": 53.59,
+        "width_percent": 33.98,
+        "height_percent": 36.79,
+        "factor": 1.0,
+        "geometry_readback_source": "labtalk_crosscheck",
+        "layer_x_left_percent": 9.607,
+        "layer_x_top_percent": 53.59,
+        "layer_x_width_percent": 33.98,
+        "layer_x_height_percent": 36.79,
+        "bridge_layer_unit": 1.0,
+        "bridge_left_percent": 9.607,
+        "bridge_top_percent": 53.59,
+        "bridge_width_percent": 33.98,
+        "bridge_height_percent": 36.79,
+        "bridge_factor": 1.0,
+        "bridge_geometry_consistent": true
+      },
+      "axes": {
+        "x.from": 0.0,
+        "x.to": 6.0,
+        "x.type": 1.0,
+        "x.label.pt": 8.0,
+        "x.label.font": 368.0,
+        "x.ticks": 1.0,
+        "x.showAxes": 1.0,
+        "x.showLabels": 1.0,
+        "x.label.type": 1.0,
+        "y.from": 0.0,
+        "y.to": 9.8,
+        "y.type": 1.0,
+        "y.label.pt": 8.0,
+        "y.label.font": 368.0,
+        "y.ticks": 1.0,
+        "y.showAxes": 1.0,
+        "y.showLabels": 1.0,
+        "y.label.type": 1.0
+      }
+    },
+    {
+      "rect_mm": [
+        94,
+        67,
+        53,
+        46
+      ],
+      "geometry": {
+        "layer_unit": 1.0,
+        "left_percent": 60.24,
+        "top_percent": 53.59,
+        "width_percent": 33.98,
+        "height_percent": 36.79,
+        "factor": 1.0,
+        "geometry_readback_source": "labtalk_crosscheck",
+        "layer_x_left_percent": 60.24,
+        "layer_x_top_percent": 53.59,
+        "layer_x_width_percent": 33.98,
+        "layer_x_height_percent": 36.79,
+        "bridge_layer_unit": 1.0,
+        "bridge_left_percent": 60.24,
+        "bridge_top_percent": 53.59,
+        "bridge_width_percent": 33.98,
+        "bridge_height_percent": 36.79,
+        "bridge_factor": 1.0,
+        "bridge_geometry_consistent": true
+      },
+      "axes": {
+        "x.from": 0.0,
+        "x.to": 6.0,
+        "x.type": 1.0,
+        "x.label.pt": 8.0,
+        "x.label.font": 368.0,
+        "x.ticks": 1.0,
+        "x.showAxes": 1.0,
+        "x.showLabels": 1.0,
+        "x.label.type": 1.0,
+        "y.from": -10.0,
+        "y.to": 500.0,
+        "y.type": 1.0,
+        "y.label.pt": 8.0,
+        "y.label.font": 368.0,
+        "y.ticks": 1.0,
+        "y.showAxes": 3.0,
+        "y.showLabels": 3.0,
+        "y.label.type": 1.0,
+        "y2.from": 0.0,
+        "y2.to": 1.4,
+        "y2.type": 1.0,
+        "y2.label.pt": 8.0,
+        "y2.label.font": 368.0,
+        "y2.ticks": 1.0
+      }
+    }
+  ],
+  "texts": [
+    {
+      "name": "XTitle1",
+      "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 846.0,
+      "top": 1259.0,
+      "width": 268.0,
+      "height": 78.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "YTitle1",
+      "text": "桨距角 \\f:Times New Roman(\\i(β) / (°))",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 53.0,
+      "top": 416.0,
+      "width": 81.0,
+      "height": 396.0,
+      "rotate": 90.0
+    },
+    {
+      "name": "Legend",
+      "text": "\\l(3) 原始参考 \\f:Times New Roman(\\i(β)\\-(ref))\n\\l(4) 折减参考 \\f:Times New Roman(\\i(β)\\-(g))\n\\l(5) 主从\\f:Times New Roman(PI)\n\\l(6) 动态预测分配法",
+      "font": 408.0,
+      "fsize": 7.0,
+      "attach": 1.0,
+      "left": 1020.0,
+      "top": 819.0,
+      "width": 553.0,
+      "height": 305.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "LoadText",
+      "text": "180 kN·m重载",
+      "font": 408.0,
+      "fsize": 7.0,
+      "attach": 1.0,
+      "left": 798.0,
+      "top": 134.0,
+      "width": 353.0,
+      "height": 69.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "Panela",
+      "text": "(a) 典型重载算例桨距角跟踪响应",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 498.0,
+      "top": 1389.0,
+      "width": 964.0,
+      "height": 78.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "XTitle2",
+      "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 2712.0,
+      "top": 1259.0,
+      "width": 268.0,
+      "height": 78.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "YTitle2",
+      "text": "叶片侧支路轴转矩 \\f:Times New Roman(\\i(τ)\\-(i) / (kN·m))",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 1913.0,
+      "top": 182.0,
+      "width": 94.0,
+      "height": 864.0,
+      "rotate": 90.0
+    },
+    {
+      "name": "Legend",
+      "text": "\\l(3) \\f:Times New Roman(\\i(τ)\\-(1)) 实际\n\\l(4) \\f:Times New Roman(\\i(τ)\\-(2)) 实际\n\\l(5) \\f:Times New Roman(\\i(τ)\\-(3)) 实际\n\\l(6) \\f:Times New Roman(\\i(ρ)\\-(1,2)Σ\\i(τ)\\-(m))\n\\l(7) \\f:Times New Roman(\\i(ρ)\\-(3)Σ\\i(τ)\\-(m))",
+      "font": 408.0,
+      "fsize": 6.5,
+      "attach": 1.0,
+      "left": 2248.0,
+      "top": 94.0,
+      "width": 310.0,
+      "height": 390.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "DeratingText",
+      "text": "2 s降额",
+      "font": 408.0,
+      "fsize": 7.0,
+      "attach": 1.0,
+      "left": 2654.0,
+      "top": 1044.0,
+      "width": 185.0,
+      "height": 69.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "Panelb",
+      "text": "(b) 实际支路轴转矩与目标比例",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 2395.0,
+      "top": 1389.0,
+      "width": 901.0,
+      "height": 78.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "ZoomTitle",
+      "text": "2 s降额放大",
+      "font": 408.0,
+      "fsize": 6.5,
+      "attach": 1.0,
+      "left": 3096.0,
+      "top": 98.0,
+      "width": 280.0,
+      "height": 63.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "XTitle4",
+      "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 846.0,
+      "top": 2771.0,
+      "width": 268.0,
+      "height": 78.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "YTitle4",
+      "text": "瞬时比例偏差 \\f:Times New Roman(\\i(e)\\-(share,k) / (kN·m))",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 47.0,
+      "top": 1698.0,
+      "width": 94.0,
+      "height": 854.0,
+      "rotate": 90.0
+    },
+    {
+      "name": "Legend",
+      "text": "\\l(3) 静态\\f:Times New Roman(WLS[9] (RMS 1.26 kN·m))\n\\l(4) 文献\\f:Times New Roman([11])适配法\\f:Times New Roman( (RMS 0.94 kN·m))\n\\l(5) 文献\\f:Times New Roman([12])适配法\\f:Times New Roman( (RMS 0.87 kN·m))\n\\l(6) 动态预测分配法\\f:Times New Roman( (RMS 0.69 kN·m))",
+      "font": 408.0,
+      "fsize": 6.5,
+      "attach": 1.0,
+      "left": 652.0,
+      "top": 1610.0,
+      "width": 925.0,
+      "height": 264.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "Panelc",
+      "text": "(c) 叶片侧瞬时转矩比例偏差对比",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 498.0,
+      "top": 2865.0,
+      "width": 964.0,
+      "height": 78.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "XTitle5",
+      "text": "时间 \\f:Times New Roman(\\i(t) / s)",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 2712.0,
+      "top": 2771.0,
+      "width": 268.0,
+      "height": 78.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "YTitle5",
+      "text": "总转矩指令 / (kN·m)",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 1920.0,
+      "top": 1829.0,
+      "width": 81.0,
+      "height": 592.0,
+      "rotate": 90.0
+    },
+    {
+      "name": "Y2Title",
+      "text": "折减系数 \\f:Times New Roman(\\i(α)\\-(g))",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 3595.0,
+      "top": 1943.0,
+      "width": 94.0,
+      "height": 364.0,
+      "rotate": 90.0
+    },
+    {
+      "name": "Legend",
+      "text": "\\l(3) 请求 \\f:Times New Roman(\\i(U)\\-(req))\n\\l(4) 可行 \\f:Times New Roman(\\i(U)\\-(Σ))\n\\l(5) 折减 \\f:Times New Roman(\\i(α)\\-(g))",
+      "font": 408.0,
+      "fsize": 7.0,
+      "attach": 1.0,
+      "left": 3055.0,
+      "top": 1610.0,
+      "width": 384.0,
+      "height": 252.0,
+      "rotate": 0.0
+    },
+    {
+      "name": "Paneld",
+      "text": "(d) 重载转矩缺口与参考折减系数响应",
+      "font": 408.0,
+      "fsize": 8.0,
+      "attach": 1.0,
+      "left": 2295.0,
+      "top": 2865.0,
+      "width": 1102.0,
+      "height": 78.0,
+      "rotate": 0.0
+    }
+  ],
+  "series": [
+    {
+      "layer_index": 0,
+      "workbook": "Band4_1",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "High",
+      "rows": 2,
+      "sha256": "11a7370a911c50ffa92094d6bae541f943c1faeaa60572ab2d398cdbab93bb7b",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 0,
+      "workbook": "Band4_1",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "Low",
+      "rows": 2,
+      "sha256": "e8783d14e218d1897a256b470ffc042fb56b54d9ea0ea7111c4e76f746b3f9aa",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 0,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Reference_deg",
+      "rows": 60001,
+      "sha256": "a91780d109f943a249b1d7887de89fad2a5018f763442c501e4fa54643581478",
+      "color": "#757575",
+      "dash": 2,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#757575",
+        "origin_color_code": 24474997.0
+      }
+    },
+    {
+      "layer_index": 0,
+      "workbook": "HeavyControlP",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Governed_deg",
+      "rows": 6000,
+      "sha256": "207a3ce6410afc8e23086b5e04f24dff50ec9fb98417fa65b81147959584b885",
+      "color": "#404040",
+      "dash": 3,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#404040",
+        "origin_color_code": 20987968.0
+      }
+    },
+    {
+      "layer_index": 0,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Master_deg",
+      "rows": 60001,
+      "sha256": "3bf0a49ff7ef49410bb487c41b0386a123650b2c1e48c3a7fd692baea68ef003",
+      "color": "#404040",
+      "dash": 1,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#404040",
+        "origin_color_code": 20987968.0
+      }
+    },
+    {
+      "layer_index": 0,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Dynamic_deg",
+      "rows": 60001,
+      "sha256": "e7520dfa2f404cbf5e2ad1bcbd93636612ec6c4a69720f9631a5e652e51c0b39",
+      "color": "#000000",
+      "dash": 0,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 1,
+      "workbook": "Band4_2",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "High",
+      "rows": 2,
+      "sha256": "69ae33bc462559bb296a60cbbefe5d26fc6a1c610b52b253682d17db4fc23e55",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 1,
+      "workbook": "Band4_2",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "Low",
+      "rows": 2,
+      "sha256": "0e7d05118c1bb9a85bc0b8c463a6a001342ff6a0d221a0e8f7a449716b882beb",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 1,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Tau1_Nm",
+      "rows": 60001,
+      "sha256": "82e31b7097ebf0c1ea1dea79d397c105d5f1ecf685d0f8f8aedb986986fe5632",
+      "color": "#000000",
+      "dash": 0,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 1,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Tau2_Nm",
+      "rows": 60001,
+      "sha256": "f863d91ede4600753ef99248bc70f255b3ef84e28c955fc2d85247f7b662674f",
+      "color": "#404040",
+      "dash": 1,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#404040",
+        "origin_color_code": 20987968.0
+      }
+    },
+    {
+      "layer_index": 1,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Tau3_Nm",
+      "rows": 60001,
+      "sha256": "a61480f36c00e08afcbfb7b8672a3ebe19aac6e5107a9b8b4350bc71676e073a",
+      "color": "#000000",
+      "dash": 3,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 1,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Target1_Nm",
+      "rows": 60001,
+      "sha256": "d14d3eed2e28e997595c40896280530d46dc526c2f35eefe55fb9c5014273193",
+      "color": "#757575",
+      "dash": 2,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#757575",
+        "origin_color_code": 24474997.0
+      }
+    },
+    {
+      "layer_index": 1,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Target3_Nm",
+      "rows": 60001,
+      "sha256": "1f5eb0b8496d8ab23212b6eb72dd7b40de2e28ba3422029a453474166371b24a",
+      "color": "#000000",
+      "dash": 2,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 2,
+      "workbook": "HeavyZoom2s",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Tau1_Nm",
+      "rows": 2201,
+      "sha256": "41e6172aa2d334659ed46a0a7891df77845d15774111a2bace77cba525dd78c8",
+      "color": "#000000",
+      "dash": 0,
+      "kind": "l",
+      "role": "zoom inset 2 s derating",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 2,
+      "workbook": "HeavyZoom2s",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Tau2_Nm",
+      "rows": 2201,
+      "sha256": "8b74297d1c3eb455ff6abb9a9d297af5e46159f1475bfc9337cc63828e2f0070",
+      "color": "#404040",
+      "dash": 1,
+      "kind": "l",
+      "role": "zoom inset 2 s derating",
+      "color_readback": {
+        "html": "#404040",
+        "origin_color_code": 20987968.0
+      }
+    },
+    {
+      "layer_index": 2,
+      "workbook": "HeavyZoom2s",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Tau3_Nm",
+      "rows": 2201,
+      "sha256": "b66d3102a72e101b234344ed463d00c79f8bc3ec057f09c8158b5e7beca80da3",
+      "color": "#000000",
+      "dash": 3,
+      "kind": "l",
+      "role": "zoom inset 2 s derating",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 2,
+      "workbook": "HeavyZoom2s",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Target1_Nm",
+      "rows": 2201,
+      "sha256": "18d6680798a68e7f1f02f9d27839ff9ccceed6aa82a5584861ec31d6c6eeef06",
+      "color": "#757575",
+      "dash": 2,
+      "kind": "l",
+      "role": "zoom inset 2 s derating",
+      "color_readback": {
+        "html": "#757575",
+        "origin_color_code": 24474997.0
+      }
+    },
+    {
+      "layer_index": 2,
+      "workbook": "HeavyZoom2s",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Target3_Nm",
+      "rows": 2201,
+      "sha256": "cbce41010baf960e158e813d4e9978f1a9cead44bc53a4415b960c39c6188190",
+      "color": "#000000",
+      "dash": 2,
+      "kind": "l",
+      "role": "zoom inset 2 s derating",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 3,
+      "workbook": "Band4_4",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "High",
+      "rows": 2,
+      "sha256": "18dbec38c4171693a5a224210c98a1cb4b874e906e79a2d3163e9c9de851df3d",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 3,
+      "workbook": "Band4_4",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "Low",
+      "rows": 2,
+      "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 3,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Share_2_Nm",
+      "rows": 60001,
+      "sha256": "06b806f8066980dccd6f655807078927c40f2386e7309cd5bc226d12f58028ad",
+      "color": "#404040",
+      "dash": 2,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#404040",
+        "origin_color_code": 20987968.0
+      }
+    },
+    {
+      "layer_index": 3,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Share_3_Nm",
+      "rows": 60001,
+      "sha256": "3898dfabeafbf7f53749ee9b6ac851fda07fe31a34781206b0d708bcb0d039bc",
+      "color": "#757575",
+      "dash": 1,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#757575",
+        "origin_color_code": 24474997.0
+      }
+    },
+    {
+      "layer_index": 3,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Share_4_Nm",
+      "rows": 60001,
+      "sha256": "d27915b58950d0fa428b58fe78847e4643c92f0ae4cdaf8817240655b11c9e67",
+      "color": "#404040",
+      "dash": 3,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#404040",
+        "origin_color_code": 20987968.0
+      }
+    },
+    {
+      "layer_index": 3,
+      "workbook": "HeavyStatePlo",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Share_5_Nm",
+      "rows": 60001,
+      "sha256": "a736028131c7bbe03a0c897f89a46bbfeeb73a021c7e2e7a179facb635e9c9a4",
+      "color": "#000000",
+      "dash": 0,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 4,
+      "workbook": "Band4_5",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "High",
+      "rows": 2,
+      "sha256": "e5de792c17740371fc39080b72fe605bfcb439af6bdc1124e4e4957feda303ab",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 4,
+      "workbook": "Band4_5",
+      "worksheet": "Sheet1",
+      "x": "X",
+      "y": "Low",
+      "rows": 2,
+      "sha256": "184ce36c8b1169a1a0a746faa4975ad6a971e5116af12ba5d19af782056bc167",
+      "color": "#EFEFEF",
+      "dash": 0,
+      "kind": "l",
+      "role": "display-only shaded band",
+      "color_readback": {
+        "html": "#EFEFEF",
+        "origin_color_code": 32501743.0
+      }
+    },
+    {
+      "layer_index": 4,
+      "workbook": "HeavyControlP",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Request_Nm",
+      "rows": 6000,
+      "sha256": "7e8e8ee02e13d58270e1d6db3ea84092455d78751d7bb00aa4ba631984b721e5",
+      "color": "#404040",
+      "dash": 1,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#404040",
+        "origin_color_code": 20987968.0
+      }
+    },
+    {
+      "layer_index": 4,
+      "workbook": "HeavyControlP",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Feasible_Nm",
+      "rows": 6000,
+      "sha256": "819f999b5f2c0c11dabf75dc45f1947dbef7582433ec9e4d4df8234afb06a15c",
+      "color": "#000000",
+      "dash": 0,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    },
+    {
+      "layer_index": 4,
+      "workbook": "HeavyControlP",
+      "worksheet": "Sheet1",
+      "x": "Time",
+      "y": "Authority",
+      "rows": 6000,
+      "sha256": "adf3372d87d85e5439ff8efde02382ef2aa0e2a4bf2f3d596eeb8ece96ce7345",
+      "color": "#000000",
+      "dash": 3,
+      "kind": "l",
+      "role": "source",
+      "color_readback": {
+        "html": "#000000",
+        "origin_color_code": 16777216.0
+      }
+    }
+  ],
+  "guides": [
+    {
+      "layer": 2,
+      "name": "Derating_0",
+      "data_coordinates": [
+        [
+          2.0,
+          -15
+        ],
+        [
+          2.0,
+          110
+        ]
+      ],
+      "color": "#757575",
+      "dash": 2,
+      "width_pt": 0.5
+    }
+  ],
+  "legends": [
+    {
+      "panel": "a",
+      "name": "Legend",
+      "entries": [
+        "原始参考 \\f:Times New Roman(\\i(β)\\-(ref))",
+        "折减参考 \\f:Times New Roman(\\i(β)\\-(g))",
+        "主从PI",
+        "动态预测分配法"
+      ],
+      "rect_mm": [
+        43.180461329715065,
+        34.67987804878049,
+        23.410583446404342,
+        12.914972899728996
+      ]
+    },
+    {
+      "panel": "b",
+      "name": "Legend",
+      "entries": [
+        "\\f:Times New Roman(\\i(τ)\\-(1)) 实际",
+        "\\f:Times New Roman(\\i(τ)\\-(2)) 实际",
+        "\\f:Times New Roman(\\i(τ)\\-(3)) 实际",
+        "\\f:Times New Roman(\\i(ρ)\\-(1,2)Σ\\i(τ)\\-(m))",
+        "\\f:Times New Roman(\\i(ρ)\\-(3)Σ\\i(τ)\\-(m))"
+      ],
+      "rect_mm": [
+        95.16635006784261,
+        3.980352303523035,
+        13.12347354138399,
+        16.514227642276424
+      ]
+    },
+    {
+      "panel": "d",
+      "name": "Legend",
+      "entries": [
+        "静态WLS[9] (RMS 1.26 kN·m)",
+        "文献[11]适配法 (RMS 0.94 kN·m)",
+        "文献[12]适配法 (RMS 0.87 kN·m)",
+        "动态预测分配法 (RMS 0.69 kN·m)"
+      ],
+      "rect_mm": [
+        27.601628222523747,
+        68.17411924119241,
+        39.15875169606513,
+        11.178861788617887
+      ]
+    },
+    {
+      "panel": "e",
+      "name": "Legend",
+      "entries": [
+        "请求 \\f:Times New Roman(\\i(U)\\-(req))",
+        "可行 \\f:Times New Roman(\\i(U)\\-(Σ))",
+        "折减 \\f:Times New Roman(\\i(α)\\-(g))"
+      ],
+      "rect_mm": [
+        129.32971506105835,
+        68.17411924119241,
+        16.2561736770692,
+        10.670731707317074
+      ]
+    }
+  ],
+  "raster_imports": false
+}
